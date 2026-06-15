@@ -31,8 +31,8 @@ Pool cleaning robots sold from Chinese factories divide into three mechanical pl
 ## Further reading
 
 - [Shenzhen sourcing agent](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [LiDAR robot vacuum](https://china-sourcing-agents.com/products/home-appliances/robot-vacuum/)
 - [sourcing engagement](https://china-sourcing-agents.com/services/sourcing/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
-- [factory audit engagement](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/pool-cleaning-robot/)
 

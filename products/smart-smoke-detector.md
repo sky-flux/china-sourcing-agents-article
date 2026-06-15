@@ -34,7 +34,7 @@ These three standards govern the same product category but test for different th
 
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
+- [Zigbee water leak sensor](https://china-sourcing-agents.com/products/smart-home/water-leak-sensor/)
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
-- [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-smoke-detector/)
 

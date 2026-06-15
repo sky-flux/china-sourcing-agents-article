@@ -33,8 +33,8 @@ Protocol selection locks in your chipset, your certification scope, and which fa
 ## Further reading
 
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
+- [multi-mode smart home gateway](https://china-sourcing-agents.com/products/smart-home/multi-mode-gateway/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [guide to sourcing electronics from China](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
-- [smart home industry page](https://china-sourcing-agents.com/industries/smart-home/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-thermostat/)
 

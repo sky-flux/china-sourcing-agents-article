@@ -26,14 +26,15 @@ ONVIF (Open Network Video Interface Forum) profiles define interoperability laye
 - Low-Light Performance: Sony Starvis vs. Generic CMOS Sensors
 - PoE Budget Planning for Outdoor PTZ Camera Deployments
 - Sourcing OEM PTZ IP Cameras for Saudi Arabia & the GCC Market
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
+- [network video recorders](https://china-sourcing-agents.com/products/security-systems/nvr-system/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/ptz-ip-camera-oem/)
 

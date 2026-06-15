@@ -12,11 +12,11 @@ How to source IIoT hardware from China — industrial gateways, DIN rail devices
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Written by Martin Wang, founder and sourcing engineer at Sky Flux.
 
 Industrial IoT hardware sourcing is materially different from sourcing consumer electronics. The compliance bar is higher, the product lifecycle is measured in decades rather than months, and a field failure doesn't mean a customer returns a gadget — it means a factory line goes down or a substation loses monitoring. This guide covers the four areas where industrial buyers consistently run into trouble: compliance verification, temperature-range validation, protocol documentation, and long-term supply security.
-
-If you're sourcing industrial IoT gateways, DIN rail controllers, or Modbus converters from Chinese manufacturers, these are the checks you need to do before placing a production order. The same sourcing discipline applies to outdoor robotics such as wire-free robotic lawn mowers; see our robotic lawn mower OEM China guide. For the wireless edge nodes that feed data into these gateways — LoRaWAN sensor nodes, BLE beacons, NB-IoT trackers — see our IoT modules sourcing page, which covers the RF certification and long-term supply issues specific to those components.
 
 ---
 

@@ -12,7 +12,7 @@ Source premium plug-and-play LED headlight conversion kits direct from China. Ou
 
 ---
 
-LED headlight conversion kits replace traditional halogen bulbs in H4, H7, H11, 9005, or 9006 sockets with LED chips, drivers, and heat-dissipation hardware. They are sold in the automotive aftermarket for brighter, whiter light output and are one of the highest-volume lighting products sourced from China.
+LED headlight conversion kits replace traditional halogen bulbs in H4, H7, H11, 9005, or 9006 sockets with LED chips, drivers, and heat-dissipation hardware. They are sold in the automotive aftermarket for brighter, whiter light output and are one of the highest-volume lighting products sourced from China — alongside other high-volume aftermarket parts like OBD2 diagnostic scanners.
 
 LED headlight conversions are one of the highest-volume automotive aftermarket categories sourced from China, and also one of the highest for false specifications and safety violations. The E-Mark certification question decides EU market legality — a key consideration when sourcing automotive electronics directly from China manufacturers. Many export-oriented factories are based in Guangzhou and the surrounding Pearl River Delta, where both LED component supply chains and automotive lighting tooling are concentrated.
 
@@ -33,9 +33,9 @@ LED headlight conversions are one of the highest-volume automotive aftermarket c
 
 ## Further reading
 
+- [OBD2 diagnostic scanners](https://china-sourcing-agents.com/products/automotive/obd2-scanner/)
 - [sourcing automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [Guangzhou](https://china-sourcing-agents.com/cities/guangzhou-sourcing-agent/)
 - [FCC and CE EMC compliance issues](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
-- [quality inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/led-headlights/)
 

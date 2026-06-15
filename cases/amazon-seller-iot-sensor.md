@@ -18,7 +18,7 @@ US Amazon seller launches private-label Zigbee/Matter IoT sensor from China in 9
 
 ---
 
-The client was a US-based Amazon seller running a private-label brand in the smart home category. For two years their best-selling SKU had been a generic Zigbee temperature/humidity IoT sensor bought through an Alibaba reseller. The product sold steadily until three new sellers listed what appeared to be the same white-label unit at a $3 lower landed cost. Within one quarter the client's gross margin collapsed from roughly 18% to 6%, and their buy-box share began to slip.
+The client was a US-based Amazon seller running a private-label brand in the smart home category. For two years their best-selling SKU had been a generic Zigbee temperature/humidity sensor, an IoT module product bought through an Alibaba reseller. The product sold steadily until three new sellers listed what appeared to be the same white-label unit at a $3 lower landed cost. Within one quarter the client's gross margin collapsed from roughly 18% to 6%, and their buy-box share began to slip.
 
 They had a clear strategy: move upmarket with a differentiated sensor that added CO2 monitoring, supported Matter over Thread, and carried a brand experience rather than a no-name white-label look. Their constraints were equally clear: a $28,000 budget for the initial 2,000-unit run, no in-house hardware engineer, and a hard launch window tied to an Amazon Prime Day submission. They engaged us to handle technical specification, factory identification, audit, and quality control.
 
@@ -41,9 +41,9 @@ The Alibaba reseller model had three weaknesses that became visible once competi
 
 ## Further reading
 
-- [IoT sensor](https://china-sourcing-agents.com/industries/iot-modules/)
+- [temperature/humidity sensor](https://china-sourcing-agents.com/products/smart-home/temp-humidity-sensor/)
+- [IoT module](https://china-sourcing-agents.com/industries/iot-modules/)
+- [Matter certification](https://china-sourcing-agents.com/wiki/matter-certification/)
 - [Supplier sourcing](https://china-sourcing-agents.com/services/sourcing/)
-- [Factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cases/amazon-seller-iot-sensor/)
 

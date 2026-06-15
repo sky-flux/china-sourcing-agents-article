@@ -27,6 +27,7 @@ CRRC Times Electric (listed on the Hong Kong Stock Exchange as 3898.HK) manufact
 - Non-Ferrous Metals and Minor Metals
 - Aerospace Components
 - Zhuzhou–Changsha Metropolitan Linkage
+- What we watch when sourcing here
 - Practical Notes
 
 ---
@@ -34,8 +35,8 @@ CRRC Times Electric (listed on the Hong Kong Stock Exchange as 3898.HK) manufact
 ## Further reading
 
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
-- [250 kW industrial VFD](https://china-sourcing-agents.com/products/vfd-frequency-inverter/)
-- [NEMA stepper motors](https://china-sourcing-agents.com/products/nema-stepper-motor/)
-- [CNC router machines](https://china-sourcing-agents.com/products/cnc-router-machine/)
+- [industrial IoT deployments](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [250 kW industrial VFD](https://china-sourcing-agents.com/products/industrial-iot/vfd-frequency-inverter/)
+- [NEMA stepper motors](https://china-sourcing-agents.com/products/machinery-equipment/nema-stepper-motor/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/zhuzhou-sourcing-agent/)
 

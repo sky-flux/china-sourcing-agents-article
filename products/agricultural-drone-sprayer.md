@@ -37,7 +37,7 @@ Agricultural drone sprayers occupy a distinct regulatory category from consumer 
 
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
 - [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
+- [manual backpack sprayers](https://china-sourcing-agents.com/products/agricultural-machinery/backpack-sprayer/)
 - [industrial IoT sourcing channel](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/agricultural-drone-sprayer/)
 

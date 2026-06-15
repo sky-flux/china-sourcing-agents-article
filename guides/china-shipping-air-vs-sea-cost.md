@@ -12,11 +12,11 @@ Real cost ranges for express, air freight, LCL, and FCL shipping from China — 
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Most buyers compare air and sea shipping options by looking at the headline rate per kilogram and stopping there. That comparison misses at least 30–50% of the actual cost. Here's how the modes actually stack up when you include everything.
 
 There are effectively four options when shipping from China, not two:
-
-1. **Express courier** (DHL, FedEx, UPS door-to-door)
 
 ---
 
@@ -38,6 +38,6 @@ There are effectively four options when shipping from China, not two:
 - [Q4 electronics sourcing timeline](https://china-sourcing-agents.com/guides/q4-holiday-electronics-sourcing-timeline/)
 - [import electronics from China to EU guide](https://china-sourcing-agents.com/guides/import-electronics-china-eu/)
 - [import electronics from China to the US guide](https://china-sourcing-agents.com/guides/import-electronics-china-usa/)
-- [China payment terms guide](https://china-sourcing-agents.com/guides/china-payment-terms-explained/)
+- [Ningbo](https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/china-shipping-air-vs-sea-cost/)
 

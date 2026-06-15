@@ -25,6 +25,7 @@ Emission certification requirements differ substantially by destination market, 
 - Motorcycle Emission Compliance: Euro 5, EPA, and CCC Requirements for OEM Imports
 - 150cc Engine Quality Tiers: Zongshen, Loncin, Lifan vs. Generic Motorcycle Engines
 - CKD vs. CBU Motorcycle Import: Maximizing Margins for Wholesale Distributors
+- Sourcing notes from the floor
 
 ---
 
@@ -32,7 +33,7 @@ Emission certification requirements differ substantially by destination market, 
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [automotive electronics and vehicle components](https://china-sourcing-agents.com/industries/automotive-electronics/)
+- [OEM electric motorcycles](https://china-sourcing-agents.com/products/motorcycles/electric-motorcycle-oem/)
 - [Chongqing sourcing region](https://china-sourcing-agents.com/cities/chongqing-sourcing-agent/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/petrol-motorcycle-oem/)
 

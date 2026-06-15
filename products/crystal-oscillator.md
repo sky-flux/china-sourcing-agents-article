@@ -26,14 +26,15 @@ This is the most common misunderstanding among engineers specifying crystals for
 - Optimizing Load Capacitance Matching and PCB Layout for SMD Crystals
 - Navigating the Chinese Supplier Landscape and Mitigating Counterfeit Risks
 - Securing AEC-Q200 Qualified Crystal Oscillators for Automotive Electronics
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
+- [multilayer ceramic capacitors](https://china-sourcing-agents.com/products/electronics/mlcc-capacitor/)
 - [quality inspection services](https://china-sourcing-agents.com/services/inspection/)
+- [guide to sourcing electronics from China](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
 - [component sourcing strategy](https://china-sourcing-agents.com/services/sourcing/)
-- [automotive electronics sourcing](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [industrial IoT hardware](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/crystal-oscillator/)
 

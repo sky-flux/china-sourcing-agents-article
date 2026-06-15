@@ -28,14 +28,15 @@ Products that typically require grid operator approval:
 - NA protection (grid and plant protection)
 - Challenges with Chinese suppliers
 - Practical guide for buyers
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
 - [CE marking](https://china-sourcing-agents.com/wiki/ce-marking/)
-- [battery storage](https://china-sourcing-agents.com/products/home-energy-storage-system/)
+- [Inverters and power converters](https://china-sourcing-agents.com/products/power-electronics/solar-inverter/)
+- [battery storage](https://china-sourcing-agents.com/products/power-electronics/home-energy-storage-system/)
 - [EV onboard charger](https://china-sourcing-agents.com/wiki/ev-onboard-charger/)
-- [multi-market certification guide](https://china-sourcing-agents.com/guides/multi-market-certification-electronics/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/netzbetreiberzulassungen/)
 

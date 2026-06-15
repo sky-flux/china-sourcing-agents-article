@@ -33,8 +33,8 @@ BTB connectors split into three functional categories:
 ## Further reading
 
 - [wearables](https://china-sourcing-agents.com/industries/wearables/)
-- [smartwatches](https://china-sourcing-agents.com/products/smartwatch-oem/)
-- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
+- [smartwatches](https://china-sourcing-agents.com/products/wearables/smartwatch-oem/)
+- [Sourcing BTB connectors from China](https://china-sourcing-agents.com/services/sourcing/)
+- [reflow soldering](https://china-sourcing-agents.com/wiki/reflow-soldering/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/board-to-board-connectors/)
 

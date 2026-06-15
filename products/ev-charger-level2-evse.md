@@ -25,6 +25,7 @@ The connector standard is not a styling choice — it determines which vehicles 
 - EV Charging Connector Standards for Global Markets: Type 2 vs J1772 vs GB/T
 - Ensuring OCPP 1.6 & 2.0.1 Implementation Quality for Commercial EVSE
 - IEC 61851-1 Mode 3 Compliance and Control Pilot Signal Verification
+- Sourcing notes from the floor
 - Dynamic Load Balancing (DLB) and Grid Connection Requirements for EV Chargers
 
 ---
@@ -33,7 +34,7 @@ The connector standard is not a styling choice — it determines which vehicles 
 
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [power electronics for China sourcing](https://china-sourcing-agents.com/industries/power-electronics/)
 - [audit service](https://china-sourcing-agents.com/services/factory-audit/)
-- [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/ev-charger-level2-evse/)
 

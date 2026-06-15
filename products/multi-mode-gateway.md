@@ -29,6 +29,7 @@ The action item: demand a demo of scenes and device control running with the WAN
 - Buyer profile: KSA smart-home system integrator
 - Recommended next steps
 - Supply-chain and inspection notes
+- Sourcing notes from the floor
 
 ---
 
@@ -37,6 +38,6 @@ The action item: demand a demo of scenes and device control running with the WAN
 - [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
 - [Tuya reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
 - [Matter certification](https://china-sourcing-agents.com/wiki/matter-certification/)
-- [Shenzhen electronics hub](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [IoT module sourcing](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/multi-mode-gateway/)
 

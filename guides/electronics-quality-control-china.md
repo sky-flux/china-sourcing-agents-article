@@ -12,11 +12,11 @@ QC for electronics goes beyond AQL sampling — component substitution, counterf
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Standard pre-shipment inspection catches scratched housings, incorrect carton labels, and missing accessories. It does not catch the IC swap the factory made six weeks ago when their approved component went on allocation. Those two failure modes have very different consequences, and most buyers don't realize the second one exists until they're dealing with field returns.
 
 This guide covers what standard electronics QC processes miss, why they miss it, and what an engineering-level QC review looks like in practice.
-
-Third-party inspection firms like QIMA, Bureau Veritas, and V-Trust offer reliable, professionally executed pre-shipment inspections. The standard process works well for what it's designed to do: verify that a random sample of units matches a reference sample, passes basic functional tests, and ships in correct packaging.
 
 ---
 
@@ -36,8 +36,8 @@ Third-party inspection firms like QIMA, Bureau Veritas, and V-Trust offer reliab
 ## Further reading
 
 - [AQL sampling](https://china-sourcing-agents.com/wiki/aql-sampling/)
+- [approved BOM](https://china-sourcing-agents.com/wiki/bom-management/)
 - [a production run of 3,000 IoT sensor units](https://china-sourcing-agents.com/cases/amazon-seller-iot-sensor/)
 - [X-ray](https://china-sourcing-agents.com/wiki/x-ray-inspection/)
-- [IoT modules and components](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/electronics-quality-control-china/)
 

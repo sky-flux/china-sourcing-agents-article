@@ -33,6 +33,6 @@ Chinese compact tractor factories source engines from three distinct supply tier
 - [sourcing engagement](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [automotive electronics sourcing standards](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [air vs. sea freight guide](https://china-sourcing-agents.com/guides/china-shipping-air-vs-sea-cost/)
+- [Cat I/II rotary tiller](https://china-sourcing-agents.com/products/agricultural-machinery/rotary-tiller-cultivator/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/compact-tractor-oem/)
 

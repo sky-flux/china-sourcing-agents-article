@@ -32,7 +32,7 @@ The global IP network camera market is fundamentally dominated by a few core ISP
 
 - [sourcing smart home](https://china-sourcing-agents.com/industries/smart-home/)
 - [quality inspection](https://china-sourcing-agents.com/services/inspection/)
-- [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
+- [NVR recording system](https://china-sourcing-agents.com/products/security-systems/nvr-system/)
+- [outdoor bullet camera](https://china-sourcing-agents.com/products/security-systems/outdoor-bullet-camera/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/ip-camera/)
 

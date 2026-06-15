@@ -12,7 +12,7 @@ OEM robot vacuum cleaners with LiDAR navigation and high-suction motors. CE/FCC-
 
 ---
 
-A robot vacuum cleaner is an autonomous floor-care appliance that combines a suction motor, brush roll, navigation sensors, lithium battery, and microcontroller in a self-docking disc-shaped chassis. For OEM and private-label buyers, it sits at the intersection of smart home hardware and small-appliance manufacturing: the bill of materials spans motors, LiDAR or camera modules, cells, HEPA filtration, and optional app connectivity. Typical buyers are Amazon sellers launching a private-label line, European distributors replacing a retiring SKU, or smart-home brands adding cleaning robots to an existing ecosystem. Most sourcing starts in Shenzhen, Dongguan, and Foshan, where the Shenzhen electronics manufacturing corridor offers the densest concentration of motor, sensor, and plastic-injection suppliers.
+A robot vacuum cleaner is an autonomous floor-care appliance that combines a suction motor, brush roll, navigation sensors, lithium battery, and microcontroller in a self-docking disc-shaped chassis. For OEM and private-label buyers, it sits at the intersection of smart home hardware and small-appliance manufacturing: the bill of materials spans motors, LiDAR or camera modules, cells, HEPA filtration, and optional app connectivity. Typical buyers are Amazon sellers launching a private-label line, European distributors replacing a retiring SKU, or smart-home brands adding cleaning robots to an existing ecosystem — many of whom also source an OEM air purifier from the same supplier base. Most sourcing starts in Shenzhen, Dongguan, and Foshan, where the Shenzhen electronics manufacturing corridor offers the densest concentration of motor, sensor, and plastic-injection suppliers.
 
 LiDAR-based navigation uses a spinning time-of-flight sensor to build a real-time map — typically accurate to within 2–3 cm in flat environments. vSLAM (visual simultaneous localization and mapping) uses a downward or upward-facing camera plus accelerometer data. For smart home device sourcing, LiDAR is the preferred navigation technology for consistent performance in real-world conditions. In practice, LiDAR performs more consistently in low-light environments and returns to base reliably. vSLAM is cost-competitive ($8–12 less per unit) but struggles in rooms with repeating floor patterns.
 
@@ -36,8 +36,8 @@ For the EU market, verify the LiDAR sensor's laser class: Class 1 (eye-safe) is 
 ## Further reading
 
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
+- [OEM air purifier](https://china-sourcing-agents.com/products/home-appliances/air-purifier/)
 - [Shenzhen electronics manufacturing corridor](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [sourcing robot vacuums](https://china-sourcing-agents.com/services/sourcing/)
-- [factory audits](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/robot-vacuum/)
 

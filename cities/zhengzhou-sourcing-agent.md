@@ -28,6 +28,7 @@ Foxconn's Zhengzhou campus in the Airport Economic Zone is the world's largest i
 - Food Processing Equipment
 - Aluminum and Metal Processing
 - Zhengzhou as China's Geographic Logistics Hub
+- What we watch when sourcing here
 - Practical Notes
 
 ---
@@ -35,8 +36,8 @@ Foxconn's Zhengzhou campus in the Airport Economic Zone is the world's largest i
 ## Further reading
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [air purifiers](https://china-sourcing-agents.com/products/air-purifier/)
-- [electric kettles](https://china-sourcing-agents.com/products/electric-kettle-oem/)
-- [LED digital clocks](https://china-sourcing-agents.com/products/led-digital-clock-oem/)
+- [air purifiers](https://china-sourcing-agents.com/products/home-appliances/air-purifier/)
+- [electric kettles](https://china-sourcing-agents.com/products/home-appliances/electric-kettle-oem/)
+- [LED digital clocks](https://china-sourcing-agents.com/products/watches-clocks/led-digital-clock-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/zhengzhou-sourcing-agent/)
 

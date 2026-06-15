@@ -28,6 +28,7 @@ The processing chain starts with raw magnesite ore (magnesium carbonate, MgCO3) 
 - Aluminum Profile Manufacturing
 - Yingkou Port vs. Dalian: An Honest Comparison
 - Yingkou in the Shenyang–Dalian Corridor
+- What we watch when sourcing here
 - Practical Notes for Buyers
 
 ---
@@ -35,8 +36,8 @@ The processing chain starts with raw magnesite ore (magnesium carbonate, MgCO3) 
 ## Further reading
 
 - [sourcing services](https://china-sourcing-agents.com/services/sourcing/)
-- [silicone sealant](https://china-sourcing-agents.com/products/silicone-sealant/)
-- [stainless bolts sets](https://china-sourcing-agents.com/products/stainless-bolts-set/)
-- [aluminum extrusion profiles](https://china-sourcing-agents.com/products/aluminum-extrusion-profile/)
+- [silicone sealant](https://china-sourcing-agents.com/products/building-materials/silicone-sealant/)
+- [stainless bolts sets](https://china-sourcing-agents.com/products/hardware-fasteners/stainless-bolts-set/)
+- [aluminum extrusion profiles](https://china-sourcing-agents.com/products/building-materials/aluminum-extrusion-profile/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/yingkou-sourcing-agent/)
 

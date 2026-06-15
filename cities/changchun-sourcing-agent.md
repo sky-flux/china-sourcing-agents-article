@@ -35,9 +35,9 @@ Because Changchun is dominated by massive state-owned enterprises (FAW, CRRC) an
 
 ## Further reading
 
+- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
+- [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [agricultural drone sprayers](https://china-sourcing-agents.com/products/agricultural-machinery/agricultural-drone-sprayer/)
-- [backpack sprayers](https://china-sourcing-agents.com/products/agricultural-machinery/backpack-sprayer/)
-- [compact tractors](https://china-sourcing-agents.com/products/agricultural-machinery/compact-tractor-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/changchun-sourcing-agent/)
 

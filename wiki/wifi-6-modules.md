@@ -36,8 +36,8 @@ Wi-Fi 6E extends the band to 6 GHz (5.925–7.125 GHz in the US; 5.945–6.425 G
 ## Further reading
 
 - [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
-- [Wi-Fi 6 access points](https://china-sourcing-agents.com/products/wifi6-access-point/)
-- [managed PoE switches for AP backhaul](https://china-sourcing-agents.com/products/managed-poe-switch/)
-- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
+- [ESP32-C5](https://china-sourcing-agents.com/wiki/esp32-modules/)
+- [ESP32 WiFi + BLE module](https://china-sourcing-agents.com/products/iot-modules/wifi-module-esp32/)
+- [Wi-Fi 6 access points](https://china-sourcing-agents.com/products/electronics/wifi6-access-point/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/wifi-6-modules/)
 

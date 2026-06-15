@@ -27,14 +27,15 @@ Buyers come to Shanghai for categories where documentation, traceability, and fi
 - Sourcing advantages and caveats
 - Typical client profile
 - How we work in Shanghai
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [collaborative robot cobots](https://china-sourcing-agents.com/products/collaborative-robot-cobot/)
-- [machine vision cameras](https://china-sourcing-agents.com/products/machine-vision-camera/)
-- [commercial treadmills](https://china-sourcing-agents.com/products/commercial-treadmill/)
-- [standing desks](https://china-sourcing-agents.com/products/standing-desk/)
+- [Suzhou](https://china-sourcing-agents.com/cities/suzhou-sourcing-agent/)
+- [Ningbo](https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/)
+- [Hangzhou](https://china-sourcing-agents.com/cities/hangzhou-sourcing-agent/)
+- [collaborative robot cobots](https://china-sourcing-agents.com/products/industrial-iot/collaborative-robot-cobot/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/shanghai-sourcing-agent/)
 

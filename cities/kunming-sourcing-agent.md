@@ -29,14 +29,15 @@ Yunnan's flower dominance is geographic and climatic. The province sits between 
 - Electronics Manufacturing and Renewable Energy
 - Kunming: Southwest China's Trade Gateway
 - Practical B2B Procurement Operations
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
+- [air versus sea freight cost](https://china-sourcing-agents.com/guides/china-shipping-air-vs-sea-cost/)
+- [freight and logistics coordination](https://china-sourcing-agents.com/services/logistics/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
-- [Dongguan](https://china-sourcing-agents.com/cities/dongguan-sourcing-agent/)
-- [Suzhou](https://china-sourcing-agents.com/cities/suzhou-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/kunming-sourcing-agent/)
 

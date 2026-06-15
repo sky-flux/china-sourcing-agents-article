@@ -16,7 +16,7 @@ M8, M16, and M23 designate circular connectors by shell thread diameter (8mm, 16
 
 The M8 standard is defined by IEC 61076-2-104. M16 has no single governing IEC standard (manufacturers follow DIN 45323 or proprietary dimensional specifications), while M23 is governed by IEC 61076-2-107. All three share the screw-lock thread convention and circular contact arrangement. IP67 is the baseline sealing requirement for field-deployed variants; IP68 is available from selected manufacturers. Operating temperature for standard-grade units is −25°C to +85°C; industrial grade extends to −40°C.
 
-3-pin M8 connectors carry +V, 0V, and signal output — used with 2-wire and 3-wire PNP/NPN proximity sensors. 4-pin adds a second signal pin or alarm output (common on photoelectric sensors). 6-pin M8 exists for combined power + 2-channel output (e.g., dual-output distance sensors) but is less common. The key dimensional constraint is the 8mm shell, which requires 5mm× diameter cable — M8 connectors with M12 cables are a common sourcing error.
+3-pin M8 connectors carry +V, 0V, and signal output — used with 2-wire and 3-wire PNP/NPN inductive proximity sensors. 4-pin adds a second signal pin or alarm output (common on photoelectric sensors). 6-pin M8 exists for combined power + 2-channel output (e.g., dual-output distance sensors) but is less common. The key dimensional constraint is the 8mm shell, which requires 5mm× diameter cable — M8 connectors with M12 cables are a common sourcing error.
 
 ---
 
@@ -27,14 +27,15 @@ The M8 standard is defined by IEC 61076-2-104. M16 has no single governing IEC s
 - Main Variants
 - Sourcing from China: What to Look For
 - Common Issues
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [servo drives](https://china-sourcing-agents.com/products/servo-drive-motor/)
-- [industrial gateways](https://china-sourcing-agents.com/products/industrial-iot-gateway/)
+- [servo drives](https://china-sourcing-agents.com/products/industrial-iot/servo-drive-motor/)
+- [industrial gateways](https://china-sourcing-agents.com/products/industrial-iot/industrial-iot-gateway/)
 - [sourced](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/m8-m16-circular-connectors/)
 

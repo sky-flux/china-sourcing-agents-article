@@ -28,9 +28,9 @@ note: 'Engineering review matters most when your product has custom specs, RF co
 
 ## Further reading
 
+- [best China sourcing agent lists](https://china-sourcing-agents.com/guides/best-china-sourcing-agents-electronics/)
 - [electronics sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [product development](https://china-sourcing-agents.com/services/product-development/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [three-stage quality inspection](https://china-sourcing-agents.com/services/inspection/)
+- [BLE or IoT module](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/alternatives/owlsourcing-vs-china-sourcing-agent/)
 

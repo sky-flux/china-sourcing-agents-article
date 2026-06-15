@@ -37,7 +37,7 @@ A 48–72W ceiling fixture runs the LED engine hot. Two failure modes specific t
 
 - [SASO 2902:2023](https://china-sourcing-agents.com/wiki/saso-2902-lighting-efficiency/)
 - [Tuya reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
-- [Zhongshan](https://china-sourcing-agents.com/cities/zhongshan-sourcing-agent/)
+- [smart downlight](https://china-sourcing-agents.com/products/lighting/smart-downlight/)
+- [LED lighting sourcing](https://china-sourcing-agents.com/industries/led-lighting/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-ceiling-light/)
 

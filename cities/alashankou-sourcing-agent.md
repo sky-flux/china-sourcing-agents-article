@@ -26,14 +26,15 @@ While Alashankou itself is a logistics hub rather than a factory epicenter, havi
 - Alashankou Freight Logistics & China-Europe Rail Trade Flows
 - Key Logistics Corridors & Global Transit Routes
 - Practical Notes for Sourcing & Procurement via Alashankou
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
+- [air vs sea shipping cost guide](https://china-sourcing-agents.com/guides/china-shipping-air-vs-sea-cost/)
 - [logistics management](https://china-sourcing-agents.com/services/logistics/)
 - [sourcing electronics from China](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
-- [industrial temperature sensors](https://china-sourcing-agents.com/products/industrial-iot/industrial-temperature-sensor/)
-- [photoelectric sensors](https://china-sourcing-agents.com/products/industrial-iot/photoelectric-sensor/)
+- [Horgos](https://china-sourcing-agents.com/cities/horgos-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/alashankou-sourcing-agent/)
 

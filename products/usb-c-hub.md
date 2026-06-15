@@ -27,6 +27,7 @@ The chipset combination determines real-world performance ceilings for consumer 
 - HDMI Bandwidth Limits and 4K@60Hz Claims
 - Common Issues with USB-C Hub & Docking Stations
 - What to Confirm Before Ordering a USB-C Hub from China
+- Sourcing notes from the floor
 
 ---
 
@@ -34,7 +35,7 @@ The chipset combination determines real-world performance ceilings for consumer 
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [WiFi 6 access point](https://china-sourcing-agents.com/products/electronics/wifi6-access-point/)
 - [CE and FCC certification guide](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
-- [sourcing USB-C hubs](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/usb-c-hub/)
 

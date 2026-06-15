@@ -29,7 +29,7 @@ The dominant element in budget-tier wholesale air fryers is nichrome (NiCr 80/20
 - Common Pitfall: Weak Door Hinges and Cheap Thermostats
 - Use Case: Amazon Seller Launching a 5L Digital Air Fryer
 - Smart & App-Connected OEM Air Fryers (IoT Integration)
-- Recommended Next Steps
+- Sourcing notes from the floor
 
 ---
 

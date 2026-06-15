@@ -31,8 +31,8 @@ Cameras that rely on a proprietary SDK for USB output — common in some NDI-pri
 ## Further reading
 
 - [sourcing conference cameras](https://china-sourcing-agents.com/services/sourcing/)
+- [managed PoE switch](https://china-sourcing-agents.com/products/electronics/managed-poe-switch/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
 - [consumer electronics sourcing](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/conference-camera-usb/)
 

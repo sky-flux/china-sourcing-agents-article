@@ -30,9 +30,9 @@ When sourcing wholesale medical devices, three nebulizer technologies are availa
 
 ## Further reading
 
+- [fingertip pulse oximeter OEM](https://china-sourcing-agents.com/products/medical-devices/pulse-oximeter-oem/)
+- [how to verify a Chinese supplier](https://china-sourcing-agents.com/guides/how-to-verify-chinese-supplier/)
 - [Shenzhen sourcing agent](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [medical device sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [wearable and health device sourcing expertise](https://china-sourcing-agents.com/industries/wearables/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/mesh-nebulizer-oem/)
 

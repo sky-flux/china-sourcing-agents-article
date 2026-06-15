@@ -16,7 +16,7 @@ The most expensive mistake in China sourcing is wiring a deposit to a trader who
 
 **Business license**: the registered business scope must explicitly include manufacturing. A company licensed only for "trading" or "import/export" cannot legally operate a production line as its primary business. This rules out a large number of Alibaba Gold Suppliers immediately.
 
-**Equipment ownership**: is the SMT line actually theirs? We ask to see the equipment purchase records or leasing contracts. A factory that sends your PCBs to a subcontractor has no control over that subcontractor's quality standards or lead time. We've found factories where the only owned equipment was a packaging line.
+**Equipment ownership**: is the SMT line actually theirs? We ask to see the equipment purchase records or leasing contracts. A factory that sends your PCBs to a subcontractor has no control over that subcontractor's quality standards or lead time — this is the single most common gap we find when auditing PCB assembly suppliers. We've found factories where the only owned equipment was a packaging line.
 
 ---
 
@@ -35,9 +35,9 @@ The most expensive mistake in China sourcing is wiring a deposit to a trader who
 
 ## Further reading
 
+- [PCB assembly suppliers](https://china-sourcing-agents.com/industries/pcb-assembly/)
 - [China electronics market websites](https://china-sourcing-agents.com/guides/china-electronics-market-websites/)
 - [top Chinese electronics manufacturers](https://china-sourcing-agents.com/guides/top-chinese-electronics-manufacturers/)
 - [a LoRa gateway sourcing project for a Japanese distributor](https://china-sourcing-agents.com/cases/jp-distributor-lora-gateway/)
-- [what a factory audit actually looks like](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/services/factory-audit/)
 

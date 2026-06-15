@@ -25,6 +25,7 @@ NiMH (nickel-metal hydride) cells have been the default for consumer solar garde
 - NiMH vs Li-ion Battery Packs for Outdoor Solar Lights
 - Solar Panel Sizing and Real-World Outdoor Performance
 - IP65 vs. IP67 Wire Assemblies for Waterproof String Lights
+- Sourcing notes from the floor
 
 ---
 

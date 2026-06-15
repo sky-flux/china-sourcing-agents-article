@@ -29,6 +29,7 @@ A standard PIR sensor detects *movement* via infrared change; it loses a person 
 - Typical specs to confirm before sampling
 - Buyer profile: office automation integrator
 - Recommended next steps
+- Sourcing notes from the floor
 
 ---
 
@@ -36,7 +37,7 @@ A standard PIR sensor detects *movement* via infrared change; it loses a person 
 
 - [SASO](https://china-sourcing-agents.com/wiki/saso-certification/)
 - [PIR sensor](https://china-sourcing-agents.com/products/smart-home/smart-pir-sensor/)
+- [multi-mode smart hub](https://china-sourcing-agents.com/products/smart-home/multi-mode-gateway/)
 - [Tuya platform reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
-- [Shenzhen electronics hub](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/mmwave-presence-sensor/)
 

@@ -16,7 +16,7 @@ Guangzhou is China's oldest foreign trade city and the permanent home of the Can
 
 What makes Guangzhou unusual among Chinese manufacturing hubs is the breadth of its output. Unlike Shenzhen (deep-tech electronics) or Foshan (building materials and appliances), Guangzhou simultaneously hosts world-scale clusters in apparel, leather goods, beauty and personal care, watches, toys, gifts, stationery, food/health, home decor, garden supplies, and electronics. The Canton Fair reflects this: its three phases cover nearly every consumer goods category exported from China.
 
-Partnering with an experienced **Guangzhou sourcing agent** is highly recommended to manage the vast supplier networks, ensure rigorous quality control, and streamline logistics.
+Partnering with an experienced **Guangzhou sourcing agent** is highly recommended to manage the vast supplier networks, ensure rigorous quality control, and reduce consolidation and shipping errors by keeping suppliers within 30–60 minutes of Nansha Port.
 
 ---
 
@@ -35,9 +35,9 @@ Partnering with an experienced **Guangzhou sourcing agent** is highly recommende
 
 ## Further reading
 
+- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [Foshan](https://china-sourcing-agents.com/cities/foshan-sourcing-agent/)
+- [Dongguan](https://china-sourcing-agents.com/cities/dongguan-sourcing-agent/)
 - [Automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [Consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [smart home](https://china-sourcing-agents.com/industries/smart-home/)
-- [Industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/guangzhou-sourcing-agent/)
 

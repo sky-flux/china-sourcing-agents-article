@@ -28,6 +28,7 @@ The product range covers the full spectrum of rod construction: carbon fiber bla
 - Seafood Processing: Cold-Water Coastal Production
 - The Korea Ferry Connection
 - Weihai as Part of the Shandong Sourcing Circuit
+- What we watch when sourcing here
 - Practical Notes
 
 ---
@@ -35,8 +36,8 @@ The product range covers the full spectrum of rod construction: carbon fiber bla
 ## Further reading
 
 - [sourcing services](https://china-sourcing-agents.com/services/sourcing/)
-- [blood glucose meters](https://china-sourcing-agents.com/products/blood-glucose-meter-oem/)
-- [pulse oximeters](https://china-sourcing-agents.com/products/pulse-oximeter-oem/)
-- [infrared thermometers](https://china-sourcing-agents.com/products/infrared-thermometer-oem/)
+- [blood glucose meters](https://china-sourcing-agents.com/products/medical-devices/blood-glucose-meter-oem/)
+- [pulse oximeters](https://china-sourcing-agents.com/products/medical-devices/pulse-oximeter-oem/)
+- [infrared thermometers](https://china-sourcing-agents.com/products/medical-devices/infrared-thermometer-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/weihai-sourcing-agent/)
 

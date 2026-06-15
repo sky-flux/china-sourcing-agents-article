@@ -16,7 +16,7 @@ Engineer-led sourcing via Ürümqi. China–Europe rail gateway, Central Asia tr
 
 Understanding Ürümqi requires separating two distinct roles. As a **manufacturing city**, Ürümqi is a secondary player — its industrial base focuses on petroleum equipment, construction materials, and agricultural processing that serve regional needs. As a **logistics and trade hub**, Ürümqi is irreplaceable for buyers serving Central Asian markets or managing rail freight flows from western China to Europe.
 
-**China–Europe rail aggregation** is Ürümqi's most significant function for electronics supply chains. Trains originating in Ürümqi, or aggregating cargo from western China at the Ürümqi rail logistics hub, depart west through two border crossings: Alashankou (the primary crossing) and Horgos. From there, routes continue through Kazakhstan, Russia (or alternative routing via Belarus), and into Eastern Europe. For electronics buyers shipping from Xinjiang-adjacent provinces or consolidating cargo from multiple western China suppliers, Ürümqi offers rail departure services with competitive frequency and is 2–3 days closer to the border than inland hubs like Chengdu or Wuhan.
+**China–Europe rail aggregation** is Ürümqi's most significant function for electronics supply chains, and it is where our freight and logistics coordination does the most for buyers. Trains originating in Ürümqi, or aggregating cargo from western China at the Ürümqi rail logistics hub, depart west through two border crossings: Alashankou (the primary crossing) and Horgos. From there, routes continue through Kazakhstan, Russia (or alternative routing via Belarus), and into Eastern Europe. For electronics buyers shipping from Xinjiang-adjacent provinces or consolidating cargo from multiple western China suppliers, Ürümqi offers rail departure services with competitive frequency and is 2–3 days closer to the border than inland hubs like Chengdu or Wuhan.
 
 ---
 
@@ -24,15 +24,16 @@ Understanding Ürümqi requires separating two distinct roles. As a **manufactur
 
 - Trade Flows Through Ürümqi
 - Logistics Corridors & Transit Routes
+- What we watch when sourcing here
 - Practical Notes
 
 ---
 
 ## Further reading
 
+- [freight and logistics coordination](https://china-sourcing-agents.com/services/logistics/)
 - [Consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [solar water heaters](https://china-sourcing-agents.com/products/solar-water-heater/)
-- [submersible pumps](https://china-sourcing-agents.com/products/submersible-pump/)
-- [agricultural drone sprayers](https://china-sourcing-agents.com/products/agricultural-drone-sprayer/)
+- [solar water heaters](https://china-sourcing-agents.com/products/home-appliances/solar-water-heater/)
+- [submersible pumps](https://china-sourcing-agents.com/products/agricultural-machinery/submersible-pump/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/urumqi-sourcing-agent/)
 

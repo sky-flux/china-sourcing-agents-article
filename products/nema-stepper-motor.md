@@ -31,9 +31,9 @@ Dynamic torque drops with increasing speed due to two electrical phenomena. Firs
 
 ## Further reading
 
+- [FDM 3D printer](https://china-sourcing-agents.com/products/machinery-equipment/fdm-3d-printer/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/nema-stepper-motor/)
 

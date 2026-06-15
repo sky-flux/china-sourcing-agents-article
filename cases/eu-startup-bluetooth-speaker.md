@@ -43,6 +43,6 @@ The immediate problem was not just cost. The previous agent had priced the speak
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [Bluetooth speaker manufacturers in China](https://china-sourcing-agents.com/guides/bluetooth-speaker-manufacturers-china/)
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
-- [audits](https://china-sourcing-agents.com/services/factory-audit/)
+- [BLE module sourcing guide](https://china-sourcing-agents.com/guides/ble-module-china-sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cases/eu-startup-bluetooth-speaker/)
 

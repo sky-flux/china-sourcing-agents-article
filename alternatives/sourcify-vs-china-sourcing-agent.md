@@ -30,7 +30,7 @@ note: 'Matters most when your product has non-standard specs, custom firmware, o
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [product development](https://china-sourcing-agents.com/services/product-development/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [QC process](https://china-sourcing-agents.com/services/inspection/)
+- [IoT module sourcing](https://china-sourcing-agents.com/industries/iot-modules/)
+- [FCC and CE certification](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/alternatives/sourcify-vs-china-sourcing-agent/)
 

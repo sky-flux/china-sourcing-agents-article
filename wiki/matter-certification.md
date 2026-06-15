@@ -12,11 +12,11 @@ Matter smart home certification for China-sourced devices: CSA process, costs, D
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Matter is the application-layer smart home protocol developed by the Connectivity Standards Alliance (CSA), designed to enable interoperability across Apple Home, Google Home, Amazon Alexa, SmartThings, and other platforms over a single standard. Products marketed as "Works with Matter" or "Matter-certified" must pass CSA's certification program. There is no self-declaration path — Matter certification requires formal testing at a CSA-authorized test lab and issuance of a Certification Declaration by the CSA.
 
 The CSA (formerly the Zigbee Alliance) published Matter 1.0 in October 2022. Subsequent releases — 1.1, 1.2, 1.3 — have added new device types and improved the specification. The SDK is open-source and available at github.com/project-chip/connectedhomeip.
-
-Matter uses a layered trust model built on Public Key Infrastructure (PKI):
 
 ---
 
@@ -28,14 +28,15 @@ Matter uses a layered trust model built on Public Key Infrastructure (PKI):
 - Process & Timeline
 - Getting It Done from China
 - Common Mistakes
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [ESP32 OEM sourcing guide](https://china-sourcing-agents.com/guides/esp32-sourcing-china/)
-- [Tuya](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
-- [FCC Certification](https://china-sourcing-agents.com/wiki/fcc-certification/)
-- [CE Marking for Electronics](https://china-sourcing-agents.com/wiki/ce-marking/)
+- [smart home](https://china-sourcing-agents.com/industries/smart-home/)
+- [Matter smart thermostat](https://china-sourcing-agents.com/products/smart-home/smart-thermostat/)
+- [Matter implementation](https://china-sourcing-agents.com/services/product-development/)
+- [Chinese ODMs](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/matter-certification/)
 

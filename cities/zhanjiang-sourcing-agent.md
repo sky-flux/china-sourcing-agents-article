@@ -28,6 +28,7 @@ The processing industry is structured around large integrated facilities that ha
 - Bao-Wu Steel: The Donghai Island Mill
 - Zhanjiang Port in South China Logistics
 - Scope Assessment: When to Visit Zhanjiang
+- What we watch when sourcing here
 - Practical Notes
 
 ---
@@ -35,8 +36,8 @@ The processing industry is structured around large integrated facilities that ha
 ## Further reading
 
 - [sourcing services](https://china-sourcing-agents.com/services/sourcing/)
-- [waterproofing membranes](https://china-sourcing-agents.com/products/waterproofing-membrane/)
-- [epoxy floor coatings](https://china-sourcing-agents.com/products/epoxy-floor-coating/)
-- [silicone sealant](https://china-sourcing-agents.com/products/silicone-sealant/)
+- [waterproofing membranes](https://china-sourcing-agents.com/products/building-materials/waterproofing-membrane/)
+- [epoxy floor coatings](https://china-sourcing-agents.com/products/building-materials/epoxy-floor-coating/)
+- [silicone sealant](https://china-sourcing-agents.com/products/building-materials/silicone-sealant/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/zhanjiang-sourcing-agent/)
 

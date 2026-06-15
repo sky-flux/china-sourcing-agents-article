@@ -27,6 +27,7 @@ TPMS is a safety-critical product — a failure to alert on a low-pressure tire 
 - Typical Specs to Confirm for TPMS
 - Common Pitfall: Inaccurate Budget Sensors
 - Buyer Profile: European Auto-Parts Distributor
+- Sourcing notes from the floor
 - Recommended Next Steps
 - Common Issues with TPMS
 

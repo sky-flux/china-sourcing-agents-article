@@ -28,14 +28,15 @@ The district's international profile is anchored by Anta (安踏), Xtep (特步)
 - Bathroom Products and Baby Goods
 - Quanzhou vs. Wenzhou for Footwear
 - Practical Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [custom tote bags](https://china-sourcing-agents.com/products/custom-tote-bag/)
-- [canvas backpacks](https://china-sourcing-agents.com/products/canvas-backpack-oem/)
-- [camping tents](https://china-sourcing-agents.com/products/camping-tent-wholesale/)
-- [hardshell spinner luggage](https://china-sourcing-agents.com/products/hardshell-spinner-luggage-oem/)
+- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
+- [wearable device manufacturing](https://china-sourcing-agents.com/industries/wearables/)
+- [custom tote bags](https://china-sourcing-agents.com/products/gifts-promotional/custom-tote-bag/)
+- [canvas backpacks](https://china-sourcing-agents.com/products/bags-luggage/canvas-backpack-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/quanzhou-sourcing-agent/)
 

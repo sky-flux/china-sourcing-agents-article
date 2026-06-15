@@ -29,14 +29,15 @@ Because Lianyungang’s primary industries—chemical APIs and heavy rail logist
 - Quartz Crystal and Mineral Materials Sourcing
 - Honest Assessment: Logistics Hub vs. Sourcing Destination
 - Practical Notes for Procurement & Logistics
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [explosion-proof lights](https://china-sourcing-agents.com/products/explosion-proof-light/)
-- [flow meters](https://china-sourcing-agents.com/products/flow-meter-industrial/)
-- [gas detector transmitters](https://china-sourcing-agents.com/products/gas-detector-transmitter/)
-- [industrial temperature sensors](https://china-sourcing-agents.com/products/industrial-temperature-sensor/)
+- [on-site factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [freight forwarding coordination](https://china-sourcing-agents.com/services/logistics/)
+- [explosion-proof lights](https://china-sourcing-agents.com/products/lighting/explosion-proof-light/)
+- [flow meters](https://china-sourcing-agents.com/products/industrial-iot/flow-meter-industrial/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/lianyungang-sourcing-agent/)
 

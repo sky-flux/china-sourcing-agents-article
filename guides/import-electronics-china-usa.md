@@ -12,11 +12,11 @@ A practical guide to importing electronics from China to the US — Section 301 
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Importing electronics from China to the US in 2026 involves three distinct compliance layers you need to get right before your first shipment: Section 301 tariffs (which directly affect your unit economics), FCC certification (required for any wireless device, strictly enforced by Amazon and major retailers), and US Customs clearance (where classification errors cause delays and unexpected duty bills at the port).
 
 Get all three right and importing from China is a repeatable, predictable process. Miss one and you're looking at delayed shipments, unexpected costs, or Amazon listing suspensions.
-
-This guide covers each layer in plain terms, with actual numbers. For the upstream process of finding and qualifying a supplier in the first place, see our full sourcing guide.
 
 ---
 
@@ -38,6 +38,6 @@ This guide covers each layer in plain terms, with actual numbers. For the upstre
 - [FCC certification](https://china-sourcing-agents.com/wiki/fcc-certification/)
 - [full sourcing guide](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
 - [power supplies](https://china-sourcing-agents.com/industries/power-electronics/)
-- [sourcing partner](https://china-sourcing-agents.com/services/sourcing/)
+- [Bluetooth speaker](https://china-sourcing-agents.com/products/electronics/bluetooth-speaker-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/import-electronics-china-usa/)
 

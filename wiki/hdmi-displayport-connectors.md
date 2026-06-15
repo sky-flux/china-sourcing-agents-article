@@ -27,14 +27,15 @@ HDMI and DisplayPort are the two dominant video interfaces in consumer and profe
 - Main Variants
 - Sourcing from China: What to Look For
 - Common Issues
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [TV boxes](https://china-sourcing-agents.com/products/android-tv-box-oem/)
-- [mini projectors](https://china-sourcing-agents.com/products/mini-projector/)
+- [TV boxes](https://china-sourcing-agents.com/products/electronics/android-tv-box-oem/)
+- [mini projectors](https://china-sourcing-agents.com/products/electronics/mini-projector/)
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/hdmi-displayport-connectors/)
 

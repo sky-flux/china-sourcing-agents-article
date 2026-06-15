@@ -27,6 +27,7 @@ Hangzhou is not a generic manufacturing city. It is a trade-and-technology hub w
 - Sourcing Advantages and Caveats
 - Typical Client Profile
 - How We Work in Hangzhou
+- What we watch when sourcing here
 
 ---
 

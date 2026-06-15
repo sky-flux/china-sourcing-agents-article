@@ -12,11 +12,11 @@ Master CE marking for electronics imported from China. Understand RED, LVD, and 
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 CE marking is a non-negotiable legal requirement for electronics placed on the European Union market. Whether you are importing Bluetooth speakers or smart TVs from China, the CE mark signifies that a product complies with applicable EU health, safety, and environmental protection directives.
 
 Unlike the US FCC or Japan's TELEC, CE is **not** a certification issued by a third-party body for most consumer electronics: it is a self-declaration by the manufacturer or importer (the "responsible person" under EU law). Understanding this critical distinction matters operationally — there is no magical "CE certificate" to request from a Chinese factory, only a comprehensive technical file and a signed Declaration of Conformity (DoC).
-
-CE marking derives from the New Legislative Framework (NLF). Multiple EU directives can apply simultaneously to the same product; the responsible person must identify which directives apply and comply with all of them. The CE mark on a product declares conformity with all applicable directives.
 
 ---
 
@@ -28,14 +28,15 @@ CE marking derives from the New Legislative Framework (NLF). Multiple EU directi
 - Step-by-Step CE Self-Declaration Process and Timeline
 - How to Manage CE Compliance When Sourcing from China
 - Common CE Compliance Pitfalls to Avoid
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [Bluetooth speakers](https://china-sourcing-agents.com/products/bluetooth-speaker-oem/)
-- [smart TVs](https://china-sourcing-agents.com/products/android-tv-box-oem/)
-- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
+- [Bluetooth speakers](https://china-sourcing-agents.com/products/electronics/bluetooth-speaker-oem/)
+- [smart TVs](https://china-sourcing-agents.com/products/electronics/android-tv-box-oem/)
+- [FCC](https://china-sourcing-agents.com/wiki/fcc-certification/)
+- [RoHS 2](https://china-sourcing-agents.com/wiki/rohs-compliance/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/ce-marking/)
 

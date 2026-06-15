@@ -28,14 +28,15 @@ The laser source is the highest-value component in a CNC laser cutter and the mo
 - Cutting Gas Selection: Nitrogen vs. Oxygen
 - Preventive Maintenance Schedule for Fiber Delivery
 - What to Confirm Before Ordering a Fiber Laser Cutter
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
+- [diode laser engraver](https://china-sourcing-agents.com/products/machinery-equipment/diode-laser-engraver/)
 - [industrial IoT hardware sourcing](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/fiber-laser-cutter/)
 

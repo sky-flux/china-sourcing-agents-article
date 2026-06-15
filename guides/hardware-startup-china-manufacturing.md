@@ -12,11 +12,11 @@ What happens after crowdfunding succeeds — a sourcing agent's breakdown of eve
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Written by Martin Wang, founder and sourcing engineer at Sky Flux.
 
 Most hardware crowdfunding campaigns don't fail at the fundraising stage. They fail in the four to eight months that follow — specifically in the transition from "working prototype" to "factory-ready design." A sourcing agent with an engineering background changes this equation because they catch design-for-manufacture (DFM) issues before tooling is cut, before the money is committed.
-
-This guide covers what actually happens between a Kickstarter closing and a shipping container leaving Shenzhen — the stages, the costs, what can go wrong at each, and where an experienced hand makes a measurable difference.
 
 ---
 
@@ -35,9 +35,9 @@ This guide covers what actually happens between a Kickstarter closing and a ship
 
 ## Further reading
 
+- [sourcing agent](https://china-sourcing-agents.com/services/sourcing/)
 - [FCC](https://china-sourcing-agents.com/wiki/fcc-certification/)
 - [CE](https://china-sourcing-agents.com/wiki/ce-marking/)
 - [compared with Leeline Sourcing](https://china-sourcing-agents.com/alternatives/leelinesourcing-vs-china-sourcing-agent/)
-- [compared with Owlsourcing](https://china-sourcing-agents.com/alternatives/owlsourcing-vs-china-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/hardware-startup-china-manufacturing/)
 

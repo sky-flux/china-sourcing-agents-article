@@ -27,15 +27,16 @@ Wenling has been officially designated "China Capital of Small Air Compressors" 
 - Garden and irrigation products
 - Taizhou vs. Wenzhou
 - Practical notes
+- What we watch when sourcing here
 - FAQs
 
 ---
 
 ## Further reading
 
-- [Submersible pumps](https://china-sourcing-agents.com/products/submersible-pump/)
-- [Cordless drill sets](https://china-sourcing-agents.com/products/cordless-drill-set/)
-- [angle grinders](https://china-sourcing-agents.com/products/angle-grinder/)
-- [backpack sprayers](https://china-sourcing-agents.com/products/backpack-sprayer/)
+- [Submersible pumps](https://china-sourcing-agents.com/products/agricultural-machinery/submersible-pump/)
+- [power electronics sourcing](https://china-sourcing-agents.com/industries/power-electronics/)
+- [Cordless drill sets](https://china-sourcing-agents.com/products/power-tools/cordless-drill-set/)
+- [angle grinders](https://china-sourcing-agents.com/products/power-tools/angle-grinder/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/taizhou-sourcing-agent/)
 

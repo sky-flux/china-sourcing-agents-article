@@ -27,6 +27,7 @@ Chery's headquarters and primary manufacturing campus are located in Wuhu's Econ
 - BOE Display Ecosystem
 - Yangtze River Port Logistics
 - Wuhu in Anhui's Automotive Cluster
+- What we watch when sourcing here
 - Practical Notes for Buyers
 
 ---
@@ -35,7 +36,7 @@ Chery's headquarters and primary manufacturing campus are located in Wuhu's Econ
 
 - [PCB assemblies](https://china-sourcing-agents.com/industries/pcb-assembly/)
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [Android car head units](https://china-sourcing-agents.com/products/android-car-head-unit/)
-- [car air purifiers](https://china-sourcing-agents.com/products/car-air-purifier/)
+- [Android car head units](https://china-sourcing-agents.com/products/automotive/android-car-head-unit/)
+- [car air purifiers](https://china-sourcing-agents.com/products/automotive/car-air-purifier/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/wuhu-sourcing-agent/)
 

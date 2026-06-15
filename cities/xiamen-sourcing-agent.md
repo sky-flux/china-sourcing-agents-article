@@ -26,15 +26,16 @@ Xiamen is not merely a large fitness equipment city — it is the dominant globa
 - Consumer Electronics and Wearables
 - Taiwan Ecosystem: Structural Advantages
 - Xiamen vs. Shenzhen: When to Choose Each
+- What we watch when sourcing here
 - Practical Notes
 
 ---
 
 ## Further reading
 
-- [commercial treadmill](https://china-sourcing-agents.com/products/commercial-treadmill/)
-- [commercial blenders](https://china-sourcing-agents.com/products/commercial-blender/)
+- [commercial treadmill](https://china-sourcing-agents.com/products/sports-outdoor/commercial-treadmill/)
+- [commercial blenders](https://china-sourcing-agents.com/products/kitchenware/commercial-blender/)
 - [Wearables](https://china-sourcing-agents.com/industries/wearables/)
-- [electric toothbrushes](https://china-sourcing-agents.com/products/electric-toothbrush-oem/)
+- [electric toothbrushes](https://china-sourcing-agents.com/products/personal-care/electric-toothbrush-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/xiamen-sourcing-agent/)
 

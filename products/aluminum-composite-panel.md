@@ -31,9 +31,9 @@ Aluminum composite panel (often referred to as ACP sheets or alucobond panels) i
 
 ## Further reading
 
+- [silicone edge sealant](https://china-sourcing-agents.com/products/building-materials/silicone-sealant/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
+- [custom aluminum extrusion profiles](https://china-sourcing-agents.com/products/building-materials/aluminum-extrusion-profile/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
-- [smart home sourcing practice](https://china-sourcing-agents.com/industries/smart-home/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/aluminum-composite-panel/)
 

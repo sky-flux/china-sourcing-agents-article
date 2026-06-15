@@ -26,6 +26,7 @@ The three detection modes have fundamentally different operating principles and 
 - PNP vs. NPN Sensor Outputs: The Wiring Mistake That Kills Automation Sensors
 - EMI Susceptibility: Modulation Frequency and Ambient Light Rejection
 - IP67 vs. IP69K Waterproof Sensors for Wash-down Environments
+- Sourcing notes from the floor
 - Sourcing Next Steps
 
 ---
@@ -33,7 +34,7 @@ The three detection modes have fundamentally different operating principles and 
 ## Further reading
 
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [VFDs](https://china-sourcing-agents.com/products/vfd-frequency-inverter/)
+- [VFDs](https://china-sourcing-agents.com/products/industrial-iot/vfd-frequency-inverter/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/photoelectric-sensor/)

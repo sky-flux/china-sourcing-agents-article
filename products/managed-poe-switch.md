@@ -12,7 +12,7 @@ Source custom OEM managed PoE+ gigabit switches direct from China manufacturers.
 
 ---
 
-When sourcing custom OEM managed PoE switches, understanding real-world power limits is critical. A 24-port switch rated at 400W PoE budget does not deliver 400W simultaneously at full ambient temperature. That distinction matters when you are specifying a wholesale networking equipment order for a deployment of 24 WiFi 6 APs or PTZ cameras.
+When sourcing custom OEM managed PoE switches, understanding real-world power limits is critical. A 24-port switch rated at 400W PoE budget does not deliver 400W simultaneously at full ambient temperature. That distinction matters when you are specifying a wholesale networking equipment order for a deployment of 24 WiFi 6 access points or PTZ cameras.
 
 **How PoE budget is calculated.** The rated budget is the maximum the internal PSU can sustain. Individual port power draw is negotiated during the 802.3at/bt handshake — the powered device (PD) declares its class (0–8), and the switch allocates that reservation from the pool. With 802.3at (PoE+), a Class 4 device reserves 30W even if it is only drawing 18W at idle. Budget is consumed by reservation, not actual draw. On a 400W switch with 24 Class 4 ports fully populated, the theoretical reservation is 720W — well over budget. The switch enforces priority-based port shutdown when reservations exceed the budget ceiling.
 
@@ -30,9 +30,9 @@ When sourcing custom OEM managed PoE switches, understanding real-world power li
 
 ## Further reading
 
+- [WiFi 6 access points](https://china-sourcing-agents.com/products/electronics/wifi6-access-point/)
 - [sourcing team](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
-- [industrial IoT deployments](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [TCXO/OCXO oscillators](https://china-sourcing-agents.com/products/electronics/crystal-oscillator/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/managed-poe-switch/)
 

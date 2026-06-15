@@ -25,15 +25,16 @@ Dongfeng Motor Group's headquarters and primary R&D facilities are in Wuhan, and
 - Dongfeng Automotive Ecosystem
 - Optics Valley: China's Optoelectronics Cluster
 - Wuhan vs. Changzhou and Hefei for NEV Supply Chain
+- What we watch when sourcing here
 - Practical Notes
 
 ---
 
 ## Further reading
 
-- [gas detector transmitters](https://china-sourcing-agents.com/products/gas-detector-transmitter/)
-- [VFD frequency inverters](https://china-sourcing-agents.com/products/vfd-frequency-inverter/)
+- [gas detector transmitters](https://china-sourcing-agents.com/products/industrial-iot/gas-detector-transmitter/)
+- [VFD frequency inverters](https://china-sourcing-agents.com/products/industrial-iot/vfd-frequency-inverter/)
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [machine vision cameras](https://china-sourcing-agents.com/products/machine-vision-camera/)
+- [machine vision cameras](https://china-sourcing-agents.com/products/industrial-iot/machine-vision-camera/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/wuhan-sourcing-agent/)
 

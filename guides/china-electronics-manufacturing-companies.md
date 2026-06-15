@@ -12,11 +12,11 @@ A practical guide to finding legitimate China electronics manufacturers — not 
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 The central problem with finding China electronics manufacturing companies is that most listings you'll find on Alibaba, Global Sources, and Made-in-China.com are not manufacturers. They're trading companies — intermediaries who buy from factories and resell to you at a markup. Understanding this distinction, and knowing how to verify it, is the most important sourcing skill you can develop.
 
 This guide covers how to identify the three types of operations you'll encounter, where to actually find real manufacturers, what to verify before placing an order, and when it makes more sense to use a sourcing agent instead of doing this yourself.
-
-The difference isn't just about price — though a trader typically adds 20–40% on top of the factory price. The more consequential issues are quality control and problem resolution.
 
 ---
 
@@ -35,9 +35,9 @@ The difference isn't just about price — though a trader typically adds 20–40
 
 ## Further reading
 
+- [China electronics manufacturing companies](https://china-sourcing-agents.com/guides/top-chinese-electronics-manufacturers/)
 - [Alibaba](https://china-sourcing-agents.com/guides/alibaba-vs-1688/)
 - [use a sourcing agent](https://china-sourcing-agents.com/guides/when-to-use-sourcing-agent-vs-alibaba/)
 - [SMT line](https://china-sourcing-agents.com/wiki/smt-process/)
-- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/china-electronics-manufacturing-companies/)
 

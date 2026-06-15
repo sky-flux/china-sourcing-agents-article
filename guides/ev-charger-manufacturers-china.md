@@ -12,11 +12,11 @@ Compare 8 Chinese EV charger manufacturers for AC Level 2 and DC fast chargers. 
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 The EV charger supply chain in China splits into two layers: large charging-network operators like Star Charge that also manufacture hardware, and OEM-focused factories that build wallboxes and DC units for brands, distributors, and charge-point operators. If you are sourcing EV chargers for the US or Europe, you are usually talking to the second layer.
 
 The hard part is not finding a factory; it is matching the factory's certification and software stack to your market. A charger can look identical on the outside but carry a UL 2594 report for one market and a CE report for another — or no valid report at all. This list focuses on manufacturers that can deliver cert-ready AC Level 2 and entry-to-mid DC fast chargers.
-
-For a broader view of electronics sourcing in this sector, see our power electronics sourcing and automotive electronics sourcing pages.
 
 ---
 
@@ -35,7 +35,7 @@ For a broader view of electronics sourcing in this sector, see our power electro
 
 - [power electronics sourcing](https://china-sourcing-agents.com/industries/power-electronics/)
 - [automotive electronics sourcing](https://china-sourcing-agents.com/industries/automotive-electronics/)
+- [evaluate](https://china-sourcing-agents.com/services/factory-audit/)
 - [Changzhou](https://china-sourcing-agents.com/cities/changzhou-sourcing-agent/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/ev-charger-manufacturers-china/)
 

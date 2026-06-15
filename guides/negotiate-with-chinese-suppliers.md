@@ -12,11 +12,11 @@ How to negotiate price with Chinese suppliers without killing quality: MOQ lever
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 To negotiate price with Chinese suppliers, start with the BOM, not the unit price — factories pad quotes where buyers can't read the cost breakdown. The buyer who opens with "can you do better than $12?" gets a token discount and a worse product. The buyer who opens with "walk me through the BOM" finds out which line items are real, which are margin, and where cost can actually come out without touching quality.
 
 This guide is about the second kind of negotiation: structural, technical, and built on a long relationship rather than a one-time squeeze. It assumes you've already found and vetted a legitimate factory — if you haven't, read how to verify a Chinese supplier first, because negotiating hard with a trading company just means you're haggling with a middleman over someone else's price.
-
-The single biggest mistake in supplier negotiation is treating the quote as one number. A finished-goods price is a stack: components (the bill of materials, or BOM), PCB and assembly, tooling amortization, labor, testing, packaging, the factory's overhead, and margin. When you negotiate the unit price directly, the factory protects its margin by quietly swapping cheaper components — a no-name capacitor for the spec'd one, thinner copper, a lower-grade connector. You "won" 8% and lost it back in field failures.
 
 ---
 

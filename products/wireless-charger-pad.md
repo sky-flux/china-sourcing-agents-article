@@ -31,9 +31,9 @@ For Android-only or mixed-market products, Qi 1.x EPP at 10W covers most of the 
 
 ## Further reading
 
+- [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
+- [portable power bank](https://china-sourcing-agents.com/products/electronics/portable-power-bank/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/wireless-charger-pad/)
 

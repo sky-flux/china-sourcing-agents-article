@@ -33,8 +33,8 @@ Choosing the wrong meter type for the process medium is the most common specific
 ## Further reading
 
 - [industrial IoT sector](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [RS485-to-Ethernet converter](https://china-sourcing-agents.com/products/industrial-iot/rs485-ethernet-converter/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
-- [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/flow-meter-industrial/)
 

@@ -27,6 +27,7 @@ Maximum Power Point Tracking (MPPT) efficiency claims (typically "98% MPPT effic
 - Typical Specifications Buyers Should Confirm
 - Common Pitfall: LiFePO4 Profile Locked to Lead-Acid
 - Concrete Use Case: Off-Grid Cabin Kit Builder
+- Sourcing notes from the floor
 - Recommended Next Steps
 
 ---

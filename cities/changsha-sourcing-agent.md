@@ -26,6 +26,7 @@ While the Yangtze River Delta and Pearl River Delta manufacturing clusters draw 
 - Changsha's Manufacturing Hubs & Industrial Zones
 - Engineering Machinery Electronics: What Buyers Need to Know
 - Practical Notes for Your Sourcing Strategy
+- What we watch when sourcing here
 
 ---
 

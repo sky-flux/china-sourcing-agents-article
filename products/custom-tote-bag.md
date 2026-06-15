@@ -28,6 +28,7 @@ The certification requires all components to be tested — not just the base fab
 - Verifying RPET Recycled Content and Ensuring Screen Print Durability
 - Common Quality Red Flag: Inconsistent Print Registration and Subcontracting
 - Buyer Profile: Marketing Teams and Retail Chains Need Consistent Color
+- Sourcing notes from the floor
 - Recommended Next Steps
 
 ---

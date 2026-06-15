@@ -12,7 +12,7 @@ Source premium all-in-one solar street lights from China. Featuring integrated m
 
 ---
 
-An all-in-one solar street light integrates the photovoltaic panel, lithium battery, LED module, charge controller, and motion sensor into a single sealed housing that mounts on top of a pole. The 30W–100W LED power range serves rural roads, car parks, perimeter paths, and off-grid sites where trenching grid power is uneconomical. Because the product is a closed system, the real-world performance depends almost entirely on battery capacity, solar charging efficiency, and LED efficacy — all of which are commonly misrepresented in supplier catalogues.
+An all-in-one solar street light integrates the photovoltaic panel, lithium battery, LED module, charge controller, and motion sensor into a single sealed housing that mounts on top of a pole. The 30W–100W LED power range serves rural roads, car parks, perimeter paths, and off-grid sites where trenching grid power is uneconomical. Where grid power is available, a conventional grid-powered LED street light delivers higher output for less per fixture, so the all-in-one format only makes sense off-grid. Because the product is a closed system, the real-world performance depends almost entirely on battery capacity, solar charging efficiency, and LED efficacy — all of which are commonly misrepresented in supplier catalogues.
 
 All-in-one solar street lights (also known as integrated solar street lights) often look identical across varying price points; the true difference lies in battery capacity (frequently misrepresented), LED efficacy, and charge controller quality. Our sourcing service helps you cut through the noise and identify reliable OEM manufacturers with verifiable performance data for commercial solar lighting projects. For products with integrated lithium batteries and power management, our power electronics expertise extends to evaluating BMS quality and charge controller design.
 
@@ -27,15 +27,16 @@ All-in-one solar street lights (also known as integrated solar street lights) of
 - Typical Specifications Buyers Should Confirm
 - Common Quality Issues with Integrated Solar Street Lights
 - Concrete Use Case: Rural Road Off-Grid Project
+- Sourcing notes from the floor
 - Recommended Next Steps
 
 ---
 
 ## Further reading
 
+- [grid-powered LED street light](https://china-sourcing-agents.com/products/lighting/street-light/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [power electronics expertise](https://china-sourcing-agents.com/industries/power-electronics/)
-- [Zhongshan](https://china-sourcing-agents.com/cities/zhongshan-sourcing-agent/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [LED lighting sourcing](https://china-sourcing-agents.com/industries/led-lighting/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/all-in-one-solar-light/)
 

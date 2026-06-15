@@ -28,6 +28,7 @@ Factories in Kaiping (Guangdong), Wenzhou, and Yuyao that export heavily to Euro
 - Key specifications to confirm before ordering
 - Common pitfall: a shared approval that does not cover your SKU
 - Typical buyer profile: EU plumbing merchant expanding its own-label range
+- Sourcing notes from the floor
 - Recommended next steps
 
 ---

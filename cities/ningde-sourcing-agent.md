@@ -28,6 +28,7 @@ CATL's scale has pulled over 100 tier-1 and tier-2 suppliers into the Ningde are
 - Supply Chain Logistics: Sandu'ao Port and Hazmat Export
 - Quality Control and Inspection for Ningde Batteries
 - Practical Sourcing Notes and Quality Control
+- What we watch when sourcing here
 
 ---
 
@@ -36,6 +37,6 @@ CATL's scale has pulled over 100 tier-1 and tier-2 suppliers into the Ningde are
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [electric bicycles](https://china-sourcing-agents.com/products/electric-bicycle/)
+- [electric bicycles](https://china-sourcing-agents.com/products/bicycles-ebikes/electric-bicycle/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/ningde-sourcing-agent/)
 

@@ -31,6 +31,6 @@ note: "You can't size the markup until it's named. Ask for the factory's VAT exp
 - [electronics sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [product development](https://china-sourcing-agents.com/services/product-development/)
 - [on-site factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [industrial flow meters](https://china-sourcing-agents.com/products/industrial-iot/flow-meter-industrial/)
+- [three-stage QC inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/alternatives/china-sourcing-agent-vs-hk-trader/)
 

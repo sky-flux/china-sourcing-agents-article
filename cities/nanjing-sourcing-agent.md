@@ -29,14 +29,15 @@ Partnering with a specialized **Nanjing sourcing agent** provides the necessary 
 - Leveraging Nanjing's R&D and University Ecosystem
 - Comparing Nanjing vs. Suzhou for Electronics Sourcing
 - Practical Procurement and Quality Control Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [machine vision cameras](https://china-sourcing-agents.com/products/machine-vision-camera/)
-- [VFD frequency inverters](https://china-sourcing-agents.com/products/vfd-frequency-inverter/)
-- [NEMA stepper motors](https://china-sourcing-agents.com/products/nema-stepper-motor/)
+- [Suzhou](https://china-sourcing-agents.com/cities/suzhou-sourcing-agent/)
+- [Shanghai](https://china-sourcing-agents.com/cities/shanghai-sourcing-agent/)
+- [machine vision cameras](https://china-sourcing-agents.com/products/industrial-iot/machine-vision-camera/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/nanjing-sourcing-agent/)
 

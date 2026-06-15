@@ -12,7 +12,7 @@ Source premium OEM folding bicycles from China. Featuring lightweight aluminium 
 
 ---
 
-An OEM folding bicycle is a compact, hinge-frame bicycle built for commuters, fleet operators, or urban mobility brands that need a bike that packs down for storage or transit. China manufacturers typically produce 20-inch aluminum folding bikes with branded or generic drivetrains, then apply custom colors, logos, and minor component changes. First orders usually run 100–300 units, with 35–50 day lead times after order confirmation. A folded envelope around 80 × 60 × 32 cm is the practical threshold for train luggage racks and car trunks, so confirm folded dimensions on the production sample rather than the CAD drawing.
+An OEM folding bicycle is a compact, hinge-frame bicycle built for commuters, fleet operators, or urban mobility brands that need a bike that packs down for storage or transit. Brands that also want a motorized line often pair this with an OEM electric bicycle from the same supplier cluster. China manufacturers typically produce 20-inch aluminum folding bikes with branded or generic drivetrains, then apply custom colors, logos, and minor component changes. First orders usually run 100–300 units, with 35–50 day lead times after order confirmation. A folded envelope around 80 × 60 × 32 cm is the practical threshold for train luggage racks and car trunks, so confirm folded dimensions on the production sample rather than the CAD drawing.
 
 Confirm wheel size (20 inch 406 ETRTO), frame material (6061-T6 aluminum), folded dimensions, weight (10–13 kg target), gear system (Shimano Tourney or Altus 6/7-speed), brake type (V-brake or mechanical disc), max rider weight (≥100 kg), hinge quick-release torque, and paint/coatings for salt-spray corrosion resistance. Also request the EN 14764 fatigue test report for the specific frame and hinge combination you will sell; a report for a different model does not transfer liability. Folding bicycles are consumer durables, so the same quality controls we apply to consumer electronics manufacturing apply here: documented specs, verified suppliers, and measured samples.
 
@@ -33,9 +33,9 @@ The hinge joint is the critical failure point. Factories that skip full-penetrat
 
 ## Further reading
 
+- [OEM electric bicycle](https://china-sourcing-agents.com/products/bicycles-ebikes/electric-bicycle/)
 - [consumer electronics manufacturing](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [Tianjin](https://china-sourcing-agents.com/cities/tianjin-sourcing-agent/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/folding-bicycle/)
 

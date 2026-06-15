@@ -16,7 +16,7 @@ Bluetooth speaker factories cluster heavily around **Shenzhen (Longhua and Baoan
 
 **Acoustic tuning vs. spec sheet performance:** Frequency response graphs on factory datasheets are typically measured in anechoic chambers at 1 meter with the speaker driven at 1W. Real-world loudness, bass response, and distortion levels depend entirely on enclosure volume, passive radiator port tuning, and DSP equalization. We recommend requesting pink noise test files and comparing pre-production samples side by side at identical SPL (Sound Pressure Level) limits.
 
-**Firmware customization scope:** Most custom Bluetooth speaker manufacturers run a shared firmware stack using Airoha, Jieli, or Qualcomm chipset SDKs. Custom button mapping, pairing behavior, EQ presets, and voice prompt replacement are standard NRE (Non-Recurring Engineering) items — expect $500–2,000 for basic customization. Because source code access is rarely granted, clarify upfront whether you will receive binary OTA (Over-The-Air) files or a private firmware branch.
+**Firmware customization scope:** Most custom Bluetooth speaker manufacturers run a shared firmware stack using Airoha, Jieli, or Qualcomm chipset SDKs. Custom button mapping, pairing behavior, EQ presets, and voice prompt replacement are standard NRE (Non-Recurring Engineering) items — expect $500–2,000 for basic customization. Buyers building a fuller audio lineup often pair this with a soundbar OEM program, which shares many of the same chipset and DSP tuning considerations. Because source code access is rarely granted, clarify upfront whether you will receive binary OTA (Over-The-Air) files or a private firmware branch.
 
 ---
 
@@ -26,6 +26,7 @@ Bluetooth speaker factories cluster heavily around **Shenzhen (Longhua and Baoan
 - IPX vs. IP Certification for Wireless Speakers
 - Common Pitfalls When Sourcing OEM Bluetooth Speakers
 - What to Define Before Sourcing a Bluetooth Speaker OEM
+- Sourcing notes from the floor
 
 ---
 
@@ -33,7 +34,7 @@ Bluetooth speaker factories cluster heavily around **Shenzhen (Longhua and Baoan
 
 - [consumer electronics sourcing expertise](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [guide to sourcing electronics from China](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
+- [soundbar OEM program](https://china-sourcing-agents.com/products/electronics/soundbar-oem/)
 - [quality inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [Bluetooth speaker OEM case study](https://china-sourcing-agents.com/cases/eu-startup-bluetooth-speaker/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/bluetooth-speaker-oem/)
 

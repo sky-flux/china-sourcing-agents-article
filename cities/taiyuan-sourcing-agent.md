@@ -29,14 +29,15 @@ Shanxi's coal mining industry creates sustained, technically demanding procureme
 - Shanxi's Energy Transition and Emerging Opportunities
 - Logistics via Tianjin Port
 - Practical Notes for Factory Visits
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [explosion-proof lights](https://china-sourcing-agents.com/products/explosion-proof-light/)
-- [gas detector transmitters](https://china-sourcing-agents.com/products/gas-detector-transmitter/)
-- [industrial temperature sensors](https://china-sourcing-agents.com/products/industrial-temperature-sensor/)
-- [flow meters](https://china-sourcing-agents.com/products/flow-meter-industrial/)
+- [explosion-proof lights](https://china-sourcing-agents.com/products/lighting/explosion-proof-light/)
+- [gas detector transmitters](https://china-sourcing-agents.com/products/industrial-iot/gas-detector-transmitter/)
+- [industrial temperature sensors](https://china-sourcing-agents.com/products/industrial-iot/industrial-temperature-sensor/)
+- [flow meters](https://china-sourcing-agents.com/products/industrial-iot/flow-meter-industrial/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/taiyuan-sourcing-agent/)
 

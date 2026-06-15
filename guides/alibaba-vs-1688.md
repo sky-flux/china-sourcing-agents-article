@@ -12,11 +12,11 @@ The real differences between Alibaba, 1688, and going direct to factory — pric
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Use Alibaba when you need English-language suppliers and payment protection for early orders. Use 1688 when you want factory-gate pricing (typically 15–40% cheaper) and can navigate Chinese or work with an agent. Go direct to factory when you have volume, a verified relationship, and want to eliminate every layer of markup.
 
 Those are the headline answers. The nuances below are where most buyers lose money.
-
-Alibaba.com is a B2B marketplace — not a manufacturer. This distinction matters more than most buyers realize.
 
 ---
 
@@ -36,8 +36,8 @@ Alibaba.com is a B2B marketplace — not a manufacturer. This distinction matter
 ## Further reading
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [BLE nRF52840 module](https://china-sourcing-agents.com/products/ble-module-nrf52840/)
-- [WiFi 6 module](https://china-sourcing-agents.com/products/wifi-module-esp32/)
+- [BLE nRF52840 module](https://china-sourcing-agents.com/products/iot-modules/ble-module-nrf52840/)
+- [WiFi 6 module](https://china-sourcing-agents.com/products/iot-modules/wifi-module-esp32/)
 - [JST connector](https://china-sourcing-agents.com/wiki/jst-connectors/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/alibaba-vs-1688/)
 

@@ -28,6 +28,7 @@ Samsung Semiconductor Xi'an operates two NAND flash wafer fabrication plants in 
 - China-Europe Rail Logistics from Xi'an
 - Shaanxi Agricultural Products and Food Supply Chain
 - Xi'an vs. Chengdu for Western China Sourcing
+- What we watch when sourcing here
 - Practical Notes
 
 ---
@@ -35,8 +36,8 @@ Samsung Semiconductor Xi'an operates two NAND flash wafer fabrication plants in 
 ## Further reading
 
 - [PCB assembly](https://china-sourcing-agents.com/industries/pcb-assembly/)
-- [machine vision cameras](https://china-sourcing-agents.com/products/machine-vision-camera/)
-- [industrial temperature sensors](https://china-sourcing-agents.com/products/industrial-temperature-sensor/)
-- [digital clamp meters](https://china-sourcing-agents.com/products/digital-clamp-meter/)
+- [industrial IoT hardware sourcing guide](https://china-sourcing-agents.com/guides/industrial-iot-hardware-sourcing/)
+- [machine vision cameras](https://china-sourcing-agents.com/products/industrial-iot/machine-vision-camera/)
+- [industrial temperature sensors](https://china-sourcing-agents.com/products/industrial-iot/industrial-temperature-sensor/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/xian-sourcing-agent/)
 

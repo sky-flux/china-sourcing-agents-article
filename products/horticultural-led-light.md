@@ -25,14 +25,15 @@ The three metrics that matter are PPF, PPFD, and PPE. PPF (Photosynthetic Photon
 - Understanding Horticultural LED Grow Lights for Commercial Cultivation
 - Key Specifications When Sourcing Commercial LED Grow Lights
 - Common Issues and Pitfalls When Importing LED Grow Lights
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
+- [COB LED emitters](https://china-sourcing-agents.com/products/lighting/cob-led-module/)
+- [top LED and solar imports from China](https://china-sourcing-agents.com/guides/led-solar-products-import-china-summer-2026/)
 - [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [LED lighting](https://china-sourcing-agents.com/industries/led-lighting/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/horticultural-led-light/)
 

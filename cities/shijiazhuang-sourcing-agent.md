@@ -25,14 +25,15 @@ For electronics sourcing specifically, Shijiazhuang is not a destination in the 
 - What We Source in Shijiazhuang
 - Shijiazhuang's Industrial Zones
 - Practical Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
 - [sourcing services](https://china-sourcing-agents.com/services/sourcing/)
-- [E40 LED retrofit lamps](https://china-sourcing-agents.com/products/e40-led-retrofit-lamp/)
-- [LED emergency lights](https://china-sourcing-agents.com/products/led-emergency-light/)
-- [photoelectric sensors](https://china-sourcing-agents.com/products/photoelectric-sensor/)
+- [E40 LED retrofit lamps](https://china-sourcing-agents.com/products/lighting/e40-led-retrofit-lamp/)
+- [LED emergency lights](https://china-sourcing-agents.com/products/lighting/led-emergency-light/)
+- [photoelectric sensors](https://china-sourcing-agents.com/products/industrial-iot/photoelectric-sensor/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/shijiazhuang-sourcing-agent/)
 

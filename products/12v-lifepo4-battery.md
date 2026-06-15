@@ -31,8 +31,8 @@ The single largest quality variable in Chinese 12V LiFePO4 packs is **cell grade
 ## Further reading
 
 - [Huizhou](https://china-sourcing-agents.com/cities/huizhou-sourcing-agent/)
+- [EV BMS module](https://china-sourcing-agents.com/products/automotive/ev-bms-module/)
+- [automotive electronics sourcing](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [sourcing and supplier matching](https://china-sourcing-agents.com/services/sourcing/)
-- [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/12v-lifepo4-battery/)
 

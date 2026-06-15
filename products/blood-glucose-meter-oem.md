@@ -25,6 +25,7 @@ Strip lot-to-lot consistency is, in practice, the harder manufacturing challenge
 - ISO 15197 Accuracy & Test Strip Consistency for OEM Glucose Meters
 - FDA 510(k) vs CE-IVD for China-Manufactured Blood Glucose Monitors
 - Smart Bluetooth Sync & Custom App Integration for Private Label Meters
+- Sourcing notes from the floor
 
 ---
 
@@ -33,6 +34,6 @@ Strip lot-to-lot consistency is, in practice, the harder manufacturing challenge
 - [sourcing diagnostic medical devices](https://china-sourcing-agents.com/industries/wearables/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
-- [Shenzhen sourcing agent](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [private label blood pressure monitor](https://china-sourcing-agents.com/products/medical-devices/blood-pressure-monitor-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/blood-glucose-meter-oem/)
 

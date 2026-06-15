@@ -33,8 +33,8 @@ EN 1838 (Lighting applications — Emergency lighting) defines the minimum illum
 ## Further reading
 
 - [sourcing process](https://china-sourcing-agents.com/services/sourcing/)
+- [DALI-2 LED driver](https://china-sourcing-agents.com/products/lighting/dali-led-driver/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [inspection team](https://china-sourcing-agents.com/services/inspection/)
-- [Zhongshan](https://china-sourcing-agents.com/cities/zhongshan-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/led-emergency-light/)
 

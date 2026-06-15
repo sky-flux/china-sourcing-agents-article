@@ -29,14 +29,15 @@ The city of approximately 6.5 million sits on the Gan River in central-eastern C
 - Pharmaceutical Manufacturing Context
 - Logistics: Jiujiang Port and Yangtze River Shipping
 - Practical Procurement and Sourcing Tips
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [LED PAR stage lights](https://china-sourcing-agents.com/products/led-par-stage-light/)
-- [machine vision cameras](https://china-sourcing-agents.com/products/machine-vision-camera/)
-- [NEMA stepper motors](https://china-sourcing-agents.com/products/nema-stepper-motor/)
-- [aluminum extrusion profiles](https://china-sourcing-agents.com/products/aluminum-extrusion-profile/)
+- [pre-shipment quality inspection](https://china-sourcing-agents.com/services/inspection/)
+- [LED PAR stage lights](https://china-sourcing-agents.com/products/lighting/led-par-stage-light/)
+- [machine vision cameras](https://china-sourcing-agents.com/products/industrial-iot/machine-vision-camera/)
+- [NEMA stepper motors](https://china-sourcing-agents.com/products/machinery-equipment/nema-stepper-motor/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/nanchang-sourcing-agent/)
 

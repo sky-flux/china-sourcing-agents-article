@@ -35,9 +35,9 @@ The action item: confirm the actual wiring at the installation before ordering, 
 
 ## Further reading
 
+- [smart scene panel](https://china-sourcing-agents.com/products/smart-home/smart-scene-panel/)
 - [Tuya reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
 - [Foshan hardware hub](https://china-sourcing-agents.com/cities/foshan-sourcing-agent/)
 - [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
-- [SASO](https://china-sourcing-agents.com/wiki/saso-certification/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-wall-switch/)
 

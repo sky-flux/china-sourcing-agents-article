@@ -27,6 +27,7 @@ When sourcing mini projectors from an OEM manufacturer in China, demand a photom
 - Auto-Keystone Accuracy & Image Correction
 - Lumen Decay Testing & LED Light Source Lifespan
 - What to Lock Down Before Sourcing a Mini Projector OEM
+- Sourcing notes from the floor
 
 ---
 

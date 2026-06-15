@@ -35,9 +35,9 @@ For buyers in the power electronics sector, heat-stabilized PA66 with a V-0 rati
 
 ## Further reading
 
+- [automotive wire harnesses](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [audit service](https://china-sourcing-agents.com/services/factory-audit/)
-- [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/cable-ties-nylon/)
 

@@ -12,11 +12,11 @@ An overview of China's electronics sector — scale, geography, product categori
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 China produces roughly 40% of the world's electronics by value. Its electronics exports exceeded $800 billion in 2025. The country has more than 400,000 registered electronics manufacturers, ranging from 10-person component shops to factories with 50,000+ employees. If you're importing electronics — whether Bluetooth speakers, IoT sensors, PCBs, or industrial controllers — understanding how this industry is structured will save you time, money, and a lot of avoidable mistakes. Specific product pages like Bluetooth speaker OEM, smartwatch OEM, LED grow lights, and home energy storage systems show what this ecosystem produces at volume.
 
 This article is a reference overview. It covers the scale, geography, product categories, supply chain structure, and the trends that matter most for importers in 2026. It is updated annually; this version reflects conditions as of mid-2026.
-
-China's electronics manufacturing dominance is the result of 40 years of deliberate industrial policy, infrastructure investment, and ecosystem development — not just cheap labor. The cost advantage from labor alone largely disappeared a decade ago. What remains is an ecosystem advantage that no country has replicated at comparable scale.
 
 ---
 
@@ -35,8 +35,8 @@ China's electronics manufacturing dominance is the result of 40 years of deliber
 ## Further reading
 
 - [Bluetooth speakers](https://china-sourcing-agents.com/guides/bluetooth-speaker-manufacturers-china/)
-- [Bluetooth speaker OEM](https://china-sourcing-agents.com/products/bluetooth-speaker-oem/)
-- [smartwatch OEM](https://china-sourcing-agents.com/products/smartwatch-oem/)
-- [LED grow lights](https://china-sourcing-agents.com/products/led-grow-light/)
+- [Bluetooth speaker OEM](https://china-sourcing-agents.com/products/electronics/bluetooth-speaker-oem/)
+- [smartwatch OEM](https://china-sourcing-agents.com/products/wearables/smartwatch-oem/)
+- [LED grow lights](https://china-sourcing-agents.com/products/agricultural-machinery/led-grow-light/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/china-electronics-industry-overview/)
 

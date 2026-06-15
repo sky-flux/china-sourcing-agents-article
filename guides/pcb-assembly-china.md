@@ -12,11 +12,11 @@ How to source PCB assembly from China — choosing factories, reading Gerbers, u
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Chinese PCBA factories can produce high-quality boards at 30–50% lower cost than equivalent European or North American shops — but only if you give them a clean package and know how to qualify the factory. The difference between a smooth run and a costly disaster is almost always in the preparation, not the factory itself.
 
 This guide covers what a buyer needs to know before placing a PCBA order in China: how to read a quote, how to qualify a factory, what IPC class actually means for your product, and where inspection fits in.
-
-This confusion wastes weeks. **PCB fabrication** (often just called "PCB fab") is the process of producing the bare board: the laminated substrate, etched copper traces, drilled holes, solder mask, and silkscreen. **PCB assembly** (PCBA) is what happens next: components are placed and soldered onto the fabricated board.
 
 ---
 
@@ -36,8 +36,8 @@ This confusion wastes weeks. **PCB fabrication** (often just called "PCB fab") i
 ## Further reading
 
 - [PCBA / SMT assembly sourcing](https://china-sourcing-agents.com/products/pcb-assembly/pcba-smt/)
+- [IoT nodes](https://china-sourcing-agents.com/industries/iot-modules/)
 - [multilayer PCB fabrication](https://china-sourcing-agents.com/products/pcb-assembly/multilayer-pcb/)
 - [Flexible PCB (FPC) sourcing](https://china-sourcing-agents.com/products/pcb-assembly/flexible-pcb/)
-- [aluminum MCPCB for LED boards](https://china-sourcing-agents.com/products/pcb-assembly/aluminum-pcb-mcpcb/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/pcb-assembly-china/)
 

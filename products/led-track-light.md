@@ -31,7 +31,7 @@ Track lighting systems use three competing mechanical and electrical standards. 
 
 ## Further reading
 
-- [DALI-2 LED driver reference](https://china-sourcing-agents.com/products/dali-led-driver/)
+- [DALI-2 LED driver reference](https://china-sourcing-agents.com/products/lighting/dali-led-driver/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [LED lighting](https://china-sourcing-agents.com/industries/led-lighting/)
 - [Zhongshan](https://china-sourcing-agents.com/cities/zhongshan-sourcing-agent/)

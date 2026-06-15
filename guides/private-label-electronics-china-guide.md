@@ -12,11 +12,11 @@ How private label electronics from China works: ODM spectrum, tooling costs, rea
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Most people who say they want to "private label electronics from China" don't actually want true private label. They want something that looks like their product, carries their brand, and doesn't require them to design hardware from scratch. That's ODM, and understanding the distinction — see our OEM vs ODM guide — is the first thing that separates realistic projects from expensive misunderstandings.
 
 It helps to think of customization as a spectrum rather than a binary:
-
-**White-label** (lowest cost, fastest): You take an existing product, put your logo on it, maybe change the packaging. The product is identical to what the factory sells under their own brand or supplies to other buyers. No tooling involved. Timeline: 3–6 weeks. This works for accessories and commodity items where differentiation doesn't matter much. It fails when you need meaningful product differentiation or when you're competing against sellers sourcing from the same factory.
 
 ---
 

@@ -36,8 +36,8 @@ The primary action item for buyers: demand the official IEC 60898/61009 test rep
 ## Further reading
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
+- [Type G smart socket](https://china-sourcing-agents.com/products/smart-home/smart-socket-type-g/)
 - [Tuya platform reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
-- [multi-mode gateway](https://china-sourcing-agents.com/products/smart-home/multi-mode-gateway/)
-- [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
+- [industrial IoT hardware sourcing](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/din-rail-smart-breaker/)
 

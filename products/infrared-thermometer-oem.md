@@ -32,7 +32,7 @@ Non-contact infrared thermometers in both medical device and industrial categori
 
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
+- [pulse oximeter OEM](https://china-sourcing-agents.com/products/medical-devices/pulse-oximeter-oem/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [consumer electronics industry overview](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/infrared-thermometer-oem/)
 

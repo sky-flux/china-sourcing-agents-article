@@ -27,15 +27,16 @@ Yantai's food industry identity rests on three pillars: fruit processing, seafoo
 - Seafood Processing: Export Infrastructure
 - Wine and Beverage Equipment (Niche)
 - Manufacturing Zones
+- What we watch when sourcing here
 - Practical Notes
 
 ---
 
 ## Further reading
 
-- [stainless cookware sets](https://china-sourcing-agents.com/products/stainless-cookware-set/)
-- [ceramic mugs](https://china-sourcing-agents.com/products/ceramic-mug-oem/)
-- [borosilicate bottles](https://china-sourcing-agents.com/products/borosilicate-bottle-oem/)
-- [vacuum-insulated bottles](https://china-sourcing-agents.com/products/vacuum-insulated-bottle-oem/)
+- [freight forwarding coordination](https://china-sourcing-agents.com/services/logistics/)
+- [air versus sea freight comparison](https://china-sourcing-agents.com/guides/china-shipping-air-vs-sea-cost/)
+- [stainless cookware sets](https://china-sourcing-agents.com/products/kitchenware/stainless-cookware-set/)
+- [ceramic mugs](https://china-sourcing-agents.com/products/ceramics-glassware/ceramic-mug-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/yantai-sourcing-agent/)
 

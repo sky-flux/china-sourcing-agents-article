@@ -27,14 +27,15 @@ As your dedicated sourcing agent in Chongqing, we oversee the entire procurement
 - Chongqing's Logistics Advantage: Yangtze River Plus Rail
 - Chongqing vs. Jiangmen for Motorcycle Sourcing and Procurement
 - Practical Sourcing Notes and Quality Control
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
+- [Automotive components and electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [PCB assembly](https://china-sourcing-agents.com/industries/pcb-assembly/)
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
 - [android car head units](https://china-sourcing-agents.com/products/automotive/android-car-head-unit/)
-- [car air purifiers](https://china-sourcing-agents.com/products/automotive/car-air-purifier/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/chongqing-sourcing-agent/)
 

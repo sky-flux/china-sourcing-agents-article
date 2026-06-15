@@ -28,14 +28,15 @@ J1939 is **not** a replacement for OBD-II in passenger cars. It is a separate ec
 - Sourcing from China: What to Look For
 - Common Issues
 - Certifications Required
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [4G vehicle trackers for fleet telematics](https://china-sourcing-agents.com/products/gps-4g-vehicle-tracker/)
-- [OBD2 diagnostic hardware](https://china-sourcing-agents.com/products/obd2-scanner/)
-- [D-Sub DB9 connector](https://china-sourcing-agents.com/wiki/dsub-connectors/)
-- [4G/5G industrial routers for CAN backhaul](https://china-sourcing-agents.com/products/4g-5g-industrial-router/)
+- [4G vehicle trackers for fleet telematics](https://china-sourcing-agents.com/products/automotive/gps-4g-vehicle-tracker/)
+- [CAN ISO 11898](https://china-sourcing-agents.com/wiki/can-bus-modules/)
+- [OBD-II port](https://china-sourcing-agents.com/wiki/obd2-modules/)
+- [OBD2 diagnostic hardware](https://china-sourcing-agents.com/products/automotive/obd2-scanner/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/j1939-protocol/)
 

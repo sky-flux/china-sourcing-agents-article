@@ -35,9 +35,9 @@ Because Hainan operates under a unique regulatory framework and specializes in f
 
 ## Further reading
 
+- [on-site factory audits](https://china-sourcing-agents.com/services/factory-audit/)
+- [export logistics](https://china-sourcing-agents.com/services/logistics/)
+- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [drip irrigation controllers](https://china-sourcing-agents.com/products/garden-outdoor/drip-irrigation-controller/)
-- [LED grow lights](https://china-sourcing-agents.com/products/agricultural-machinery/led-grow-light/)
-- [camping tents](https://china-sourcing-agents.com/products/sports-outdoor/camping-tent-wholesale/)
-- [folding bicycles](https://china-sourcing-agents.com/products/bicycles-ebikes/folding-bicycle/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/haikou-sourcing-agent/)
 

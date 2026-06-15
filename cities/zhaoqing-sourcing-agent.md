@@ -27,15 +27,16 @@ For foreign buyers, the commercially accessible layer is the tier-2 and tier-3 s
 - Ceramics and Building Materials
 - Aluminum Processing and Fabrication
 - Zhaoqing as a Western PRD Manufacturing Base
+- What we watch when sourcing here
 - Practical Notes
 
 ---
 
 ## Further reading
 
-- [electric kettles](https://china-sourcing-agents.com/products/electric-kettle-oem/)
-- [LED emergency lights](https://china-sourcing-agents.com/products/led-emergency-light/)
-- [aluminum extrusion profiles](https://china-sourcing-agents.com/products/aluminum-extrusion-profile/)
-- [aluminum window profiles](https://china-sourcing-agents.com/products/aluminum-window-profile/)
+- [automotive electronics supply chain](https://china-sourcing-agents.com/industries/automotive-electronics/)
+- [EV charger manufacturer guide](https://china-sourcing-agents.com/guides/ev-charger-manufacturers-china/)
+- [industrial IoT hardware](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [electric kettles](https://china-sourcing-agents.com/products/home-appliances/electric-kettle-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/zhaoqing-sourcing-agent/)
 

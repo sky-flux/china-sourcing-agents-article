@@ -27,6 +27,7 @@ EM4100 (125kHz) is a legacy, clone-vulnerable technology — anyone with an inex
 - Typical specs buyers should confirm
 - Common pitfall: firmware that cannot integrate
 - Typical buyer profile
+- Sourcing notes from the floor
 
 ---
 

@@ -26,14 +26,15 @@ The power take-off (PTO) shaft and 3-point hitch category are the two mechanical
 - Blade Type and Geometry: L-Blade vs C-Blade Performance
 - Gearbox Design: Center Drive vs Side Chain Drive
 - CE Marking for Agricultural Machinery (EU Market)
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
+- [compact tractor](https://china-sourcing-agents.com/products/agricultural-machinery/compact-tractor-oem/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
-- [Chongqing](https://china-sourcing-agents.com/cities/chongqing-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/rotary-tiller-cultivator/)
 

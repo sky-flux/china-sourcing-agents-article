@@ -26,6 +26,7 @@ These ranges reflect variation across sensor designs — coil geometry, oscillat
 - NPN vs PNP Output: Matching Your Inductive Sensor to the PLC
 - Choosing the Right Output: IO-Link vs Analog vs Switching
 - Evaluating Inductive Sensor Manufacturers in China: Quality Indicators
+- Sourcing notes from the floor
 - Sourcing Next Steps
 
 ---
@@ -33,8 +34,8 @@ These ranges reflect variation across sensor designs — coil geometry, oscillat
 ## Further reading
 
 - [sourcing inductive sensors](https://china-sourcing-agents.com/services/sourcing/)
+- [industrial photoelectric sensor](https://china-sourcing-agents.com/products/industrial-iot/photoelectric-sensor/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/inductive-proximity-sensor/)
 

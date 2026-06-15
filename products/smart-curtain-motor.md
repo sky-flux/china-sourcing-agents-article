@@ -37,7 +37,7 @@ The action item: test the motor with a representative heavy curtain on the actua
 
 - [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
 - [Tuya reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
+- [tubular shade motor](https://china-sourcing-agents.com/products/smart-home/smart-tubular-motor/)
 - [scene panel](https://china-sourcing-agents.com/products/smart-home/smart-scene-panel/)
-- [Foshan hardware hub](https://china-sourcing-agents.com/cities/foshan-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-curtain-motor/)
 

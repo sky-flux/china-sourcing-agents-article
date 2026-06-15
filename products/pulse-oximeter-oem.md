@@ -32,7 +32,7 @@ The Unique Device Identification (UDI) requirement under MDR is also new: every 
 
 - [sourcing medical wearable devices](https://china-sourcing-agents.com/industries/wearables/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [OEM blood pressure monitor](https://china-sourcing-agents.com/products/medical-devices/blood-pressure-monitor-oem/)
 - [sourcing OEM oximeters](https://china-sourcing-agents.com/services/sourcing/)
-- [CE and FCC certification guide](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/pulse-oximeter-oem/)
 

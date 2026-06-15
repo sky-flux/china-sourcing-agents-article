@@ -35,9 +35,9 @@ The cathode chemistry determines the energy density ceiling, cycle life, and the
 
 ## Further reading
 
-- [portable power banks](https://china-sourcing-agents.com/products/portable-power-bank/)
-- [electric scooters](https://china-sourcing-agents.com/products/electric-scooter/)
+- [portable power banks](https://china-sourcing-agents.com/products/electronics/portable-power-bank/)
+- [electric scooters](https://china-sourcing-agents.com/products/electric-vehicles/electric-scooter/)
 - [wearables](https://china-sourcing-agents.com/industries/wearables/)
-- [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
+- [LiFePO4 battery manufacturers](https://china-sourcing-agents.com/guides/lifepo4-battery-manufacturers-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/lipo-battery-cells/)
 

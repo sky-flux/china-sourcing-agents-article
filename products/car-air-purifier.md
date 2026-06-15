@@ -12,7 +12,7 @@ Source premium 12V in-car air purifiers with HEPA, carbon filters, and ionizers 
 
 ---
 
-A 12V car air purifier is a compact cabin device that pulls air through a HEPA filter and activated-carbon layer, often supplemented by a negative-ion generator, to reduce PM2.5, VOCs, and odors. It is sold as an OEM accessory, private-label consumer product, or fleet add-on for markets where in-cabin air quality is a purchasing consideration.
+A 12V car air purifier is a compact cabin device that pulls air through a HEPA filter and activated-carbon layer, often supplemented by a negative-ion generator, to reduce PM2.5, VOCs, and odors. It is sold as an OEM accessory, private-label consumer product, or fleet add-on for markets where in-cabin air quality is a purchasing consideration. Brands bundling it with other cabin electronics often pair it with a 4K dash cam in the same accessory line.
 
 Wholesale car air purifiers and portable auto air cleaners are a high-competition, marketing-heavy category. The cabin volume of a typical car (2–3m³) means even a modest CADR of 15 m³/h delivers effective air changes, but ozone generation from ionizers is a genuine safety concern. For more on sourcing automotive electronics from China, including certification requirements specific to in-vehicle devices, see our automotive industry page. Guangzhou and Shenzhen host many factories that assemble these units, making on-site inspection practical once samples pass chamber testing.
 
@@ -34,9 +34,9 @@ Wholesale car air purifiers and portable auto air cleaners are a high-competitio
 
 ## Further reading
 
+- [4K dash cam](https://china-sourcing-agents.com/products/automotive/dash-cam/)
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [Guangzhou](https://china-sourcing-agents.com/cities/guangzhou-sourcing-agent/)
-- [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
-- [CE and FCC certification guide](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
+- [guide to sourcing electronics from China](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/car-air-purifier/)
 

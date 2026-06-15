@@ -28,14 +28,15 @@ LiDAR (Light Detection and Ranging) sensors measure distance by timing the round
 - Sourcing from China: What to Look For
 - Common Issues
 - Certifications Required
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [industrial IoT gateways](https://china-sourcing-agents.com/products/industrial-iot-gateway/)
+- [industrial IoT gateways](https://china-sourcing-agents.com/products/industrial-iot/industrial-iot-gateway/)
 - [77GHz FMCW radar](https://china-sourcing-agents.com/wiki/adas-77ghz-radar/)
-- [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [inspection](https://china-sourcing-agents.com/services/inspection/)
+- [NXP TEF810x radar transceivers](https://china-sourcing-agents.com/wiki/tef810x-radar-transceiver/)
+- [LiDAR-navigation robot vacuum](https://china-sourcing-agents.com/products/home-appliances/robot-vacuum/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/lidar-sensor-modules/)
 

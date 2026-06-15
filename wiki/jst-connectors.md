@@ -27,14 +27,15 @@ Each series consists of two mating halves: a housing (the connector body with re
 - Main Variants
 - Sourcing from China: What to Look For
 - Common Issues
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
 - [wearables](https://china-sourcing-agents.com/industries/wearables/)
-- [fitness bands](https://china-sourcing-agents.com/products/fitness-band-oem/)
+- [fitness bands](https://china-sourcing-agents.com/products/wearables/fitness-band-oem/)
+- [FPV drone builds](https://china-sourcing-agents.com/products/electronics/fpv-drone-oem/)
 - [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
-- [inspect 100% of incoming battery assemblies](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/jst-connectors/)
 

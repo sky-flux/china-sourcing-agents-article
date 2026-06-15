@@ -35,9 +35,9 @@ From a sourcing standpoint, the plug is a safety-critical component. We treat it
 
 ## Further reading
 
-- [air fryers](https://china-sourcing-agents.com/products/air-fryer-oem/)
-- [electric kettles](https://china-sourcing-agents.com/products/electric-kettle-oem/)
+- [air fryers](https://china-sourcing-agents.com/products/home-appliances/air-fryer-oem/)
+- [electric kettles](https://china-sourcing-agents.com/products/home-appliances/electric-kettle-oem/)
 - [SASO](https://china-sourcing-agents.com/wiki/saso-certification/)
-- [IEC 60335](https://china-sourcing-agents.com/wiki/iec-60335-appliance-safety/)
+- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/type-g-plug-bs1363/)
 

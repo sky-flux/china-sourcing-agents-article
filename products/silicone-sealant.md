@@ -31,9 +31,9 @@ The two dominant silicone sealant cure systems release different byproducts duri
 
 ## Further reading
 
+- [waterproofing membrane](https://china-sourcing-agents.com/products/building-materials/waterproofing-membrane/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [smart home sourcing team](https://china-sourcing-agents.com/industries/smart-home/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/silicone-sealant/)
 

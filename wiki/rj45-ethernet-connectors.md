@@ -27,6 +27,7 @@ PCB-mount variants cover vertical (upright), horizontal, and right-angle orienta
 - Main Variants
 - Sourcing from China: What to Look For
 - Common Issues
+- How this shows up in our work
 
 ---
 
@@ -34,7 +35,7 @@ PCB-mount variants cover vertical (upright), horizontal, and right-angle orienta
 
 - [inspection](https://china-sourcing-agents.com/services/inspection/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [managed PoE switches](https://china-sourcing-agents.com/products/managed-poe-switch/)
-- [industrial gateways](https://china-sourcing-agents.com/products/industrial-iot-gateway/)
+- [managed PoE switches](https://china-sourcing-agents.com/products/electronics/managed-poe-switch/)
+- [industrial gateways](https://china-sourcing-agents.com/products/industrial-iot/industrial-iot-gateway/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/rj45-ethernet-connectors/)
 

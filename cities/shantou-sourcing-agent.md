@@ -28,6 +28,7 @@ Shantou is eastern Guangdong's primary coastal industrial city, located 470 km e
 - Seasonal Sourcing Calendar for Festive Goods
 - Shantou vs Yiwu for Toy and Festive Supply Sourcing
 - Practical Notes
+- What we watch when sourcing here
 
 ---
 
@@ -35,7 +36,7 @@ Shantou is eastern Guangdong's primary coastal industrial city, located 470 km e
 
 - [sourcing services](https://china-sourcing-agents.com/services/sourcing/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [RC cars](https://china-sourcing-agents.com/products/rc-car-wholesale/)
-- [building block sets](https://china-sourcing-agents.com/products/building-blocks-set/)
+- [RC cars](https://china-sourcing-agents.com/products/toys-games/rc-car-wholesale/)
+- [building block sets](https://china-sourcing-agents.com/products/toys-games/building-blocks-set/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/shantou-sourcing-agent/)
 

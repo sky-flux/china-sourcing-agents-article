@@ -30,9 +30,9 @@ Most Chinese soundbar OEM factories build around one of two amplifier topologies
 
 ## Further reading
 
+- [Bluetooth speaker OEM](https://china-sourcing-agents.com/products/electronics/bluetooth-speaker-oem/)
 - [supplier sourcing engagement](https://china-sourcing-agents.com/services/sourcing/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [private-label management engagement](https://china-sourcing-agents.com/services/private-label/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/soundbar-oem/)
 

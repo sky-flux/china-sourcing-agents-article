@@ -27,14 +27,15 @@ Contact material (standard): copper alloy, tin-plated. Gold-plated contacts avai
 - Main Circular Connector Variants
 - Sourcing Waterproof Connectors from China: Quality Control & Counterfeits
 - Common Quality Issues with Chinese Aviation Connectors
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
+- [LED lighting systems](https://china-sourcing-agents.com/industries/led-lighting/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [outdoor security cameras](https://china-sourcing-agents.com/products/outdoor-bullet-camera/)
+- [outdoor security cameras](https://china-sourcing-agents.com/products/security-systems/outdoor-bullet-camera/)
 - [inspection](https://china-sourcing-agents.com/services/inspection/)
-- [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/waterproof-circular-connectors/)
 

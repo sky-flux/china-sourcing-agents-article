@@ -18,7 +18,7 @@ EU industrial automation integrator sources IEC 61850 gateways direct from China
 
 ---
 
-A German industrial automation integrator — 45 employees, active in automotive and food processing — had been buying industrial IoT gateways from the same Hong Kong distributor for three years. The gateways handled protocol bridging: Modbus RTU/TCP on the plant floor side, OPC-UA and MQTT on the network side, with LTE Cat-4 fallback. The procurement team had accepted the pricing without probing the upstream source.
+A German industrial automation integrator — 45 employees, active in automotive and food processing — had been buying industrial IoT gateways from the same Hong Kong distributor for three years. The gateways handled protocol bridging: Modbus RTU/TCP on the plant floor side, OPC-UA and MQTT on the network side, with LTE Cat-4 fallback — the same class of hardware covered in our industrial IoT gateway sourcing guide. The procurement team had accepted the pricing without probing the upstream source.
 
 The integrator configured, installed, and supported complete monitoring systems for end customers on 10-year maintenance contracts. A silent hardware revision, firmware gap, or unannounced component substitution could generate field service calls they would be liable for.
 
@@ -40,9 +40,9 @@ The procurement manager found what looked like identical hardware on Alibaba at 
 
 ## Further reading
 
+- [industrial IoT gateway sourcing guide](https://china-sourcing-agents.com/products/industrial-iot/industrial-iot-gateway/)
+- [4G/5G industrial routers](https://china-sourcing-agents.com/products/industrial-iot/4g-5g-industrial-router/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [guide to verifying Chinese suppliers](https://china-sourcing-agents.com/guides/how-to-verify-chinese-supplier/)
-- [sourcing process](https://china-sourcing-agents.com/services/sourcing/)
-- [on-site factory audits](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cases/eu-industrial-iot-gateway/)
 

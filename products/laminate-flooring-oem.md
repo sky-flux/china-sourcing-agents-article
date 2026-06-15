@@ -30,9 +30,9 @@ The **click joint system** matters for installation and for your legal liability
 
 ## Further reading
 
+- [SPC vinyl plank line](https://china-sourcing-agents.com/products/building-materials/spc-lvt-flooring/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [sourcing engagement](https://china-sourcing-agents.com/services/sourcing/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
-- [smart home sourcing practice](https://china-sourcing-agents.com/industries/smart-home/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/laminate-flooring-oem/)
 

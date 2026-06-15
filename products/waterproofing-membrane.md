@@ -31,8 +31,8 @@ The four mainstream membrane types available from Chinese factories serve differ
 ## Further reading
 
 - [sourcing engagement](https://china-sourcing-agents.com/services/sourcing/)
+- [silicone sealant supplier](https://china-sourcing-agents.com/products/building-materials/silicone-sealant/)
 - [inspection](https://china-sourcing-agents.com/services/inspection/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [smart home sourcing team](https://china-sourcing-agents.com/industries/smart-home/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/waterproofing-membrane/)
 

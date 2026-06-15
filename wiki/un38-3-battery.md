@@ -12,11 +12,11 @@ UN 38.3 lithium battery testing for air freight from China. 8 mandatory tests, a
 
 ---
 
-UN 38.3 is not a product safety certification — it is a transport qualification test for lithium batteries and cells. Any lithium metal or lithium-ion battery or cell transported by air must have passed UN 38.3 testing, documented in a summary test report that can be produced on request by airlines, freight forwarders, and customs authorities. Without it, airlines will refuse your shipment, and cargo agents can be held liable for undeclared dangerous goods.
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
+UN 38.3 is not a product safety certification — it is a transport qualification test for lithium batteries and cells. Any lithium metal or lithium-ion battery or cell transported by air must have passed UN 38.3 testing, documented in a summary test report that can be produced on request by airlines, freight forwarders, and customs authorities — a requirement that shapes your air versus sea freight cost decision for any battery-bearing shipment. Without it, airlines will refuse your shipment, and cargo agents can be held liable for undeclared dangerous goods.
 
 UN 38.3 refers to Section 38.3 of the **UN Manual of Tests and Criteria** (UN ST/SG/AC.10/11/Rev.7 and subsequent revisions), published by the United Nations. It defines transport tests for lithium metal and lithium-ion cells and batteries.
-
-The requirement enters regulation through:
 
 ---
 
@@ -33,9 +33,9 @@ The requirement enters regulation through:
 
 ## Further reading
 
-- [LiFePO4 battery packs requiring UN 38.3](https://china-sourcing-agents.com/products/lifepo4-battery/)
-- [18650 / 21700 lithium cells](https://china-sourcing-agents.com/products/18650-21700-battery-cell/)
-- [lithium pouch cells](https://china-sourcing-agents.com/products/lithium-pouch-cell/)
-- [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
+- [freight forwarders](https://china-sourcing-agents.com/services/logistics/)
+- [air versus sea freight cost decision](https://china-sourcing-agents.com/guides/china-shipping-air-vs-sea-cost/)
+- [LiPo](https://china-sourcing-agents.com/wiki/lipo-battery-cells/)
+- [LiFePO4 battery packs requiring UN 38.3](https://china-sourcing-agents.com/products/power-electronics/lifepo4-battery/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/un38-3-battery/)
 

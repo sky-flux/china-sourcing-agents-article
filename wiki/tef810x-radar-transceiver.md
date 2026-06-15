@@ -28,14 +28,15 @@ This split differs from the Texas Instruments AWR family, where the radar front-
 - Sourcing the TEF810X from China
 - Common Issues
 - Certifications Required
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
 - [77GHz radar sensor modules](https://china-sourcing-agents.com/wiki/adas-77ghz-radar/)
+- [PCB assembly and SMT](https://china-sourcing-agents.com/industries/pcb-assembly/)
 - [ISO 26262 functional safety](https://china-sourcing-agents.com/wiki/iso-26262-functional-safety/)
-- [X-ray inspection](https://china-sourcing-agents.com/services/inspection/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [PCB substrate materials](https://china-sourcing-agents.com/wiki/pcb-materials/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/tef810x-radar-transceiver/)
 

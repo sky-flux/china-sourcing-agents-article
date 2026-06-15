@@ -29,15 +29,15 @@ The cluster's anchor is Ninestar Group (纳思达 / Apex Technology), headquarte
 - Manufacturing Equipment Sourcing
 - Logistics via the HKZMB and Gaolan Port
 - Zhuhai vs. Shenzhen for Electronics Sourcing
-- Practical Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
 - [factory audit process](https://china-sourcing-agents.com/services/factory-audit/)
-- [FDM 3D printers](https://china-sourcing-agents.com/products/fdm-3d-printer/)
-- [CNC router machines](https://china-sourcing-agents.com/products/cnc-router-machine/)
-- [fiber laser cutters](https://china-sourcing-agents.com/products/fiber-laser-cutter/)
+- [PCB assembly](https://china-sourcing-agents.com/industries/pcb-assembly/)
+- [PCB assembly guide](https://china-sourcing-agents.com/guides/pcb-assembly-china/)
+- [FDM 3D printers](https://china-sourcing-agents.com/products/machinery-equipment/fdm-3d-printer/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/zhuhai-sourcing-agent/)
 

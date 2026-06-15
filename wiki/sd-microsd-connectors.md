@@ -12,7 +12,7 @@ SD and microSD connectors from China: push-push vs push-pull actuation, mating c
 
 ---
 
-SD and microSD connectors are among the most substituted components in Chinese electronics manufacturing. A designer specifies a Molex or Amphenol part, the factory sources a visually identical clone from a Shenzhen distributor, and the product ships with an eject force that is 40% below specification. Six months later, cards are popping out of field units under vibration. The connector is a $0.08 part on a $150 device and it causes the most inbound support tickets. Specifying correctly and verifying on incoming inspection prevents this.
+SD and microSD connectors are among the most substituted components in Chinese electronics manufacturing. A designer specifies a Molex or Amphenol part, the factory sources a visually identical clone from a Shenzhen distributor, and the product ships with an eject force that is 40% below specification. Six months later, cards are popping out of field units under vibration. The connector is a $0.08 part on a $150 device and it causes the most inbound support tickets. Specifying correctly and verifying on incoming inspection prevents this, the same discipline you apply when sourcing electronics from China across any component class.
 
 SD connectors accept SD Association-specified memory cards. The physical interface is defined by the SD Physical Layer Simplified Specification (available from the SD Association). The standard defines contact count, contact arrangement, card dimensions, insertion force, and minimum mating cycle life. What the standard does not define is the quality of any particular manufacturer's spring steel, contact plating, or housing tolerance — that is where sourcing decisions matter.
 
@@ -27,14 +27,15 @@ Full-size SD cards (32 mm × 24 mm × 2.1 mm) are used in dash cams, data logger
 - Main Variants
 - Sourcing from China: What to Look For
 - Common Issues
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [dash cams](https://china-sourcing-agents.com/products/dash-cam/)
+- [sourcing electronics from China](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
+- [dash cams](https://china-sourcing-agents.com/products/automotive/dash-cam/)
 - [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/sd-microsd-connectors/)
 

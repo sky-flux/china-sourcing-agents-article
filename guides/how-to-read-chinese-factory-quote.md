@@ -12,11 +12,11 @@ What the line items on a Chinese supplier quotation actually mean, the red flags
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 A quote from a Chinese electronics factory looks nothing like a quote from a Western contract manufacturer. The line items are different, the terminology is different, and the things that matter are buried or missing entirely. Here's how to read one without getting surprised later. If an abbreviation in your quote is unclear, the China electronics glossary defines the terms factories use every day.
 
 Most Chinese electronics factories built their quoting process around domestic buyers who already understand the conventions. When they quote international buyers, they often use the same format — which means a Western buyer gets a document that assumes knowledge they don't have.
-
-The other factor is that many quotes are produced by salespeople, not engineers. The sales contact knows the price they're supposed to hit; they may not fully understand the cost structure behind it. That gap creates quotes that are internally inconsistent in ways that only become visible when you ask the right questions.
 
 ---
 

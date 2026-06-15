@@ -33,7 +33,7 @@ For mass-market straighteners at the $15–30 retail price point, PTC is the cor
 
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [private label service](https://china-sourcing-agents.com/services/private-label/)
-- [CE and FCC certification guide](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/hair-styling-tool-oem/)
 

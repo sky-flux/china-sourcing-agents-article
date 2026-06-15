@@ -25,11 +25,11 @@ Most FPC specialists are clustered in the Pearl River Delta near Shenzhen and Do
 - What to Specify When Quoting a Flexible PCB
 - Common Pitfall: Confusing FPC with FFC
 - Typical Buyer Profile
+- Sourcing notes from the floor
 - Recommended Next Steps
 - Flex Circuit Board Bend Radius Design Rules
 - ZIF vs. FFC Connector Pitch Compatibility
 - Static Flex vs. Dynamic Flex Material Selection
-- Coverlay vs. Solder Mask Trade-off
 
 ---
 
@@ -37,7 +37,7 @@ Most FPC specialists are clustered in the Pearl River Delta near Shenzhen and Do
 
 - [wearable devices](https://china-sourcing-agents.com/industries/wearables/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [multilayer PCB](https://china-sourcing-agents.com/products/pcb-assembly/multilayer-pcb/)
 - [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
-- [PCB assembly in China](https://china-sourcing-agents.com/guides/pcb-assembly-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/flexible-pcb/)
 

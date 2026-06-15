@@ -12,7 +12,7 @@ Partner with a reliable OEM fitness tracker manufacturer in China. Custom smart 
 
 ---
 
-An OEM fitness tracker — also called a smart band or activity bracelet — is a low-cost wrist-worn device that records steps, heart rate, sleep, and blood oxygen, then syncs to a white-label companion app. It is a common first hardware project for fitness apps, corporate wellness providers, and Amazon sellers because MOQs start around 500 units and the product category has mature reference designs. Most buyers source these from factories in the Shenzhen–Dongguan corridor, where sensor module suppliers and silicone-strap molders cluster.
+An OEM fitness tracker — also called a smart band or activity bracelet — is a low-cost wrist-worn device that records steps, heart rate, sleep, and blood oxygen, then syncs to a white-label companion app. It is a common first hardware project for fitness apps, corporate wellness providers, and Amazon sellers because MOQs start around 500 units and the product category has mature reference designs — a step below a full OEM smartwatch in cost and complexity. Most buyers source these from factories in the Shenzhen–Dongguan corridor, where sensor module suppliers and silicone-strap molders cluster.
 
 Typical specs to confirm before quoting include display type and resolution (0.96" OLED or 1.3" TFT), sensor set (PPG HR, SpO2, accelerometer), Bluetooth version, battery life under typical usage, water-resistance rating, strap material, and whether the factory offers a white-label iOS/Android app with HealthKit or Health Connect support.
 
@@ -27,15 +27,16 @@ Optical wrist PPG is the standard technology in custom fitness bands and smart b
 - Step Counter Algorithm Tuning
 - OEM App Integration: HealthKit, Google Fit, and SDK Handoff
 - Silicone Strap Skin Allergy Compliance: REACH SVHC
+- Sourcing notes from the floor
 - Common Pitfall and Recommended Next Step
 
 ---
 
 ## Further reading
 
+- [OEM smartwatch](https://china-sourcing-agents.com/products/wearables/smartwatch-oem/)
 - [Shenzhen–Dongguan corridor](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [wearable devices](https://china-sourcing-agents.com/industries/wearables/)
-- [wearable manufacturing guide](https://china-sourcing-agents.com/guides/wearable-manufacturing-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/fitness-band-oem/)
 

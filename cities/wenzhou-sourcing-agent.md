@@ -27,6 +27,7 @@ Wenzhou holds the title of "city of valves" (阀门之城). The valve and pipe f
 - Auto parts: 4,000+ suppliers, agile SME structure
 - Promotional bags and stationery
 - Bathroom accessories and household hardware
+- What we watch when sourcing here
 - Practical notes
 - Frequently asked questions
 
@@ -34,9 +35,9 @@ Wenzhou holds the title of "city of valves" (阀门之城). The valve and pipe f
 
 ## Further reading
 
-- [Brass faucet mixer taps](https://china-sourcing-agents.com/products/brass-faucet-mixer-tap/)
-- [shower systems](https://china-sourcing-agents.com/products/shower-system/)
-- [stainless bolts sets](https://china-sourcing-agents.com/products/stainless-bolts-set/)
+- [Brass faucet mixer taps](https://china-sourcing-agents.com/products/building-materials/brass-faucet-mixer-tap/)
+- [shower systems](https://china-sourcing-agents.com/products/sanitary-bathroom/shower-system/)
+- [stainless bolts sets](https://china-sourcing-agents.com/products/hardware-fasteners/stainless-bolts-set/)
 - [Automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/wenzhou-sourcing-agent/)
 

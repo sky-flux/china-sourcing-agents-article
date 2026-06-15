@@ -36,7 +36,7 @@ It's crucial to understand that rated capacity is not the same as usable capacit
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
+- [CE, FCC, and RoHS documentation](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [private label service](https://china-sourcing-agents.com/services/private-label/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/branded-power-bank/)
 

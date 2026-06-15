@@ -26,15 +26,16 @@ For electronics buyers, the practical advantage is integration. A smart downligh
 - Key industrial zones and what they produce
 - Sourcing advantages and caveats
 - Typical client profile
+- What we watch when sourcing here
 - How we work in Zhongshan
 
 ---
 
 ## Further reading
 
-- [LED PAR stage lights](https://china-sourcing-agents.com/products/led-par-stage-light/)
-- [tri-proof lights](https://china-sourcing-agents.com/products/tri-proof-light/)
-- [E40 LED retrofit lamps](https://china-sourcing-agents.com/products/e40-led-retrofit-lamp/)
-- [electric kettles](https://china-sourcing-agents.com/products/electric-kettle-oem/)
+- [LED PAR stage lights](https://china-sourcing-agents.com/products/lighting/led-par-stage-light/)
+- [tri-proof lights](https://china-sourcing-agents.com/products/lighting/tri-proof-light/)
+- [E40 LED retrofit lamps](https://china-sourcing-agents.com/products/lighting/e40-led-retrofit-lamp/)
+- [electric kettles](https://china-sourcing-agents.com/products/home-appliances/electric-kettle-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/zhongshan-sourcing-agent/)
 

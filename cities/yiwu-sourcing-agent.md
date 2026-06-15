@@ -25,6 +25,7 @@ Yiwu International Trade Market (义乌国际商贸城) is the world's largest w
 - What We Source in Yiwu
 - Key Industrial Zones
 - Yiwu vs. Shenzhen: When to Choose Each
+- What we watch when sourcing here
 - Practical Notes
 
 ---
@@ -32,8 +33,8 @@ Yiwu International Trade Market (义乌国际商贸城) is the world's largest w
 ## Further reading
 
 - [Consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [LED digital clocks](https://china-sourcing-agents.com/products/led-digital-clock-oem/)
-- [quartz watches](https://china-sourcing-agents.com/products/quartz-watch-oem/)
+- [LED digital clocks](https://china-sourcing-agents.com/products/watches-clocks/led-digital-clock-oem/)
+- [quartz watches](https://china-sourcing-agents.com/products/watches-clocks/quartz-watch-oem/)
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/yiwu-sourcing-agent/)
 

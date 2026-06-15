@@ -26,6 +26,7 @@ The limiting thermal resistance is the dielectric layer bonded between the coppe
 - Dielectric Thickness and Voltage Isolation Trade-off
 - MCPCB vs FR4 + Heatsink vs Ceramic (AlN) Substrates
 - Chinese Supplier Landscape and Incoming Quality Control
+- Sourcing notes from the floor
 
 ---
 
@@ -33,7 +34,7 @@ The limiting thermal resistance is the dielectric layer bonded between the coppe
 
 - [PCB sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [PCB assembly industry page](https://china-sourcing-agents.com/industries/pcb-assembly/)
-- [PCB assembly in China](https://china-sourcing-agents.com/guides/pcb-assembly-china/)
+- [multilayer FR4 PCB](https://china-sourcing-agents.com/products/pcb-assembly/multilayer-pcb/)
+- [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/aluminum-pcb-mcpcb/)
 

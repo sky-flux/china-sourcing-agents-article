@@ -16,7 +16,7 @@ A commercial blender is a high-torque food-service appliance designed for repeat
 
 Most buyers focus on motor wattage, but the full spec sheet determines whether the unit will pass inspection and survive commercial abuse. Confirm the following before you request quotes:
 
-Factories in the Foshan and Shunde appliance cluster build a large share of China's small kitchen appliances, including blender motors and control assemblies. If your project combines blenders with other small appliances, consolidating production in that region can cut freight and audit costs.
+Factories in the Foshan and Shunde appliance cluster build a large share of China's small kitchen appliances, including blender motors and control assemblies. If your project combines blenders with other kitchenware lines such as a stainless steel cookware set, consolidating production in that region can cut freight and audit costs.
 
 ---
 
@@ -28,6 +28,7 @@ Factories in the Foshan and Shunde appliance cluster build a large share of Chin
 - Tritan vs. Polycarbonate Jars & Motor Thermal Protection in Heavy-Duty Blenders
 - Common Quality Pitfalls
 - Who Should Source Commercial Blenders from China?
+- Sourcing notes from the floor
 - Recommended Next Steps
 
 ---
@@ -35,8 +36,8 @@ Factories in the Foshan and Shunde appliance cluster build a large share of Chin
 ## Further reading
 
 - [Foshan](https://china-sourcing-agents.com/cities/foshan-sourcing-agent/)
+- [stainless steel cookware set](https://china-sourcing-agents.com/products/kitchenware/stainless-cookware-set/)
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/commercial-blender/)
 

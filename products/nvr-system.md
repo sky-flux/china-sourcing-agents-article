@@ -16,7 +16,7 @@ A Network Video Recorder (NVR) is a dedicated embedded computer that receives vi
 
 NVRs (Network Video Recorders) are complex embedded systems where the software stack matters just as much as the hardware. The distinction between an OEM barebones unit and a fully camera-matched bundle is significant when sourcing security systems from a Chinese manufacturer.
 
-**Camera Compatibility Matrix & ONVIF Standards.** Closed-ecosystem network video recorders (similar to Hikvision or Dahua styles) often use proprietary protocols for enhanced features like smart motion detection, facial recognition, and two-way audio. While ONVIF Profile S and Profile T compatibility usually exists, it may limit functionality to basic video streaming. This is particularly important for industrial IoT and smart home deployments where IP camera interoperability is critical. Always clarify which CCTV cameras your PoE NVR must fully support before finalizing the firmware specifications.
+**Camera Compatibility Matrix & ONVIF Standards.** Closed-ecosystem network video recorders (similar to Hikvision or Dahua styles) often use proprietary protocols for enhanced features like smart motion detection, facial recognition, and two-way audio. While ONVIF Profile S and Profile T compatibility usually exists, it may limit functionality to basic video streaming. This is particularly important for industrial IoT and smart home deployments where IP camera interoperability is critical. Always clarify which CCTV cameras your PoE NVR must fully support before finalizing the firmware specifications — if you are bundling cameras, pair the recorder with outdoor PoE IP cameras you have validated against the same ONVIF profiles.
 
 ---
 
@@ -38,6 +38,6 @@ NVRs (Network Video Recorders) are complex embedded systems where the software s
 - [sourcing security systems](https://china-sourcing-agents.com/services/sourcing/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
-- [quality inspection](https://china-sourcing-agents.com/services/inspection/)
+- [outdoor PoE IP cameras](https://china-sourcing-agents.com/products/security-systems/outdoor-bullet-camera/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/nvr-system/)
 

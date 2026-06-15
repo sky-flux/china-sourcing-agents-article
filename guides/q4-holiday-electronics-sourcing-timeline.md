@@ -12,11 +12,11 @@ Work backwards from Black Friday and Christmas to find the exact weeks you need 
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Most electronics buyers start thinking about Q4 in September. By then, the window for ocean freight to the US is closing and sample approval is long overdue. The actual planning deadline for a Christmas or Black Friday product launch is in May or June of the same year — not October.
 
 This article works backwards from the key retail dates to give you the exact weeks that matter, with specific numbers for each stage.
-
-For a standard consumer electronics product (Bluetooth speaker, smart home device, TWS earphones) ordered on ocean freight from China to the US or EU, the minimum realistic timeline is:
 
 ---
 

@@ -32,8 +32,8 @@ The deeper limitation is convergence speed. With cells that have significant cap
 ## Further reading
 
 - [Dongguan](https://china-sourcing-agents.com/cities/dongguan-sourcing-agent/)
+- [12V LiFePO4 battery](https://china-sourcing-agents.com/products/automotive/12v-lifepo4-battery/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [Pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/ev-bms-module/)
 

@@ -28,15 +28,16 @@ The depth of the cluster is what sets Yuyao apart from other plastics manufactur
 - Automotive Plastic Components
 - Smart Home and Electrical Accessories
 - Yuyao–Ningbo Supply Chain Integration
+- What we watch when sourcing here
 - Practical Notes for Buyers
 
 ---
 
 ## Further reading
 
-- [injection molding machines](https://china-sourcing-agents.com/products/injection-molding-machine/)
-- [storage containers](https://china-sourcing-agents.com/products/storage-container-oem/)
-- [smart tubular motors](https://china-sourcing-agents.com/products/smart-tubular-motor/)
-- [electric kettles](https://china-sourcing-agents.com/products/electric-kettle-oem/)
+- [injection molding machines](https://china-sourcing-agents.com/products/machinery-equipment/injection-molding-machine/)
+- [storage containers](https://china-sourcing-agents.com/products/household-goods/storage-container-oem/)
+- [automotive electronics supply chain](https://china-sourcing-agents.com/industries/automotive-electronics/)
+- [smart tubular motors](https://china-sourcing-agents.com/products/smart-home/smart-tubular-motor/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/yuyao-sourcing-agent/)
 

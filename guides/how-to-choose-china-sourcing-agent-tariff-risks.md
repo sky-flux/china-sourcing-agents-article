@@ -12,11 +12,11 @@ US-China electronics tariffs hit ~35% in 2026. 7 criteria to vet whether your so
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Until 2024, choosing a China sourcing agent came down to three things: supplier network depth, quality control capability, and English fluency. Those still matter. But in 2026, with US-China tariffs stacked at roughly 35% for most electronics categories, your sourcing agent's trade compliance literacy has become equally critical — and most agents have not updated their knowledge past 2022.
 
 This guide covers the seven criteria that now determine whether a sourcing agent will cost you money or save it, and the specific questions to ask before committing to a relationship.
-
-For the current tariff rate structure and landed cost formula, see our China Electronics Tariffs 2026 guide. This guide assumes you already understand the landscape and focuses on how to find an agent who can navigate it.
 
 ---
 
@@ -36,6 +36,6 @@ For the current tariff rate structure and landed cost formula, see our China Ele
 - [quality control capability](https://china-sourcing-agents.com/services/inspection/)
 - [China Electronics Tariffs 2026 guide](https://china-sourcing-agents.com/guides/import-electronics-china-usa/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [Electronics Supply Chain Risk](https://china-sourcing-agents.com/guides/supply-chain-risk-management-china-sourcing/)
+- [PCB and SMT assembly sourcing](https://china-sourcing-agents.com/industries/pcb-assembly/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/how-to-choose-china-sourcing-agent-tariff-risks/)
 

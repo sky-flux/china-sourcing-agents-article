@@ -12,7 +12,7 @@ Wholesale 1kVA-10kVA online double-conversion UPS systems from China. Zero trans
 
 ---
 
-The IEC 62040-3 standard defines Uninterruptible Power Supply (UPS) topology classes: VFI (Voltage and Frequency Independent), VI (Voltage Independent), and VFD (Voltage and Frequency Dependent). Online double-conversion is VFI-SS-111 — the highest protection class available. Our professional sourcing service helps enterprise buyers specify the exact correct topology for their application, because mismatching UPS topology to the specific load type is the single most common procurement mistake in wholesale UPS projects targeting industrial IoT, server rooms, and massive data center deployments.
+The IEC 62040-3 standard defines Uninterruptible Power Supply (UPS) topology classes: VFI (Voltage and Frequency Independent), VI (Voltage Independent), and VFD (Voltage and Frequency Dependent). Online double-conversion is VFI-SS-111 — the highest protection class available. Our professional sourcing service helps enterprise buyers specify the exact correct topology for their application, because mismatching UPS topology to the specific load type is the single most common procurement mistake in wholesale UPS projects targeting industrial IoT, server rooms, and massive data center deployments. For broader backup and conversion hardware beyond AC UPS, see our power electronics sourcing coverage.
 
 **Online Double-Conversion (VFI).** All load power flows through the internal rectifier and inverter continuously: AC in → rectifier → DC bus → battery float charge → inverter → AC out. The critical load is always powered directly from the inverter, never directly from the utility grid input. The transfer time is 0ms (true zero) because there is no mechanical or static switching event — the inverter never stops running. Input power quality issues (voltage sags, surges, harmonic distortion, frequency drift) are completely isolated from the clean output. Output voltage and frequency are perfectly synthesized by the pure sine wave inverter independently of the dirty input grid.
 
@@ -25,6 +25,7 @@ The IEC 62040-3 standard defines Uninterruptible Power Supply (UPS) topology cla
 - Online Double-Conversion UPS Topology vs. Line-Interactive — What Wholesale Buyers Need to Know
 - Battery Sizing, VRLA vs LiFePO4 Lithium, and Rack-Mount Replacement Access
 - SNMP Network Management and Remote IT Monitoring Integration
+- Sourcing notes from the floor
 
 ---
 
@@ -32,7 +33,7 @@ The IEC 62040-3 standard defines Uninterruptible Power Supply (UPS) topology cla
 
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [power electronics sourcing](https://china-sourcing-agents.com/industries/power-electronics/)
 - [guide to sourcing electronics from China](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/online-ups/)
 

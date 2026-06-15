@@ -38,6 +38,6 @@ LoRa deployments use different frequency bands depending on region, and each ban
 - [sourcing IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
 - [CE and FCC certification for Chinese electronics](https://china-sourcing-agents.com/guides/ce-fcc-certification-china/)
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [nRF52840 BLE module](https://china-sourcing-agents.com/products/iot-modules/ble-module-nrf52840/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/lora-module-sx1262/)
 

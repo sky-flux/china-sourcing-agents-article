@@ -29,14 +29,15 @@ Typical link budget: 154–157 dB with SX1262. Maximum range in open terrain: 10
 - Common Issues
 - Practical Buyer Guidance
 - Certifications Required
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
+- [sourcing work](https://china-sourcing-agents.com/services/sourcing/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [multi-protocol IoT gateways](https://china-sourcing-agents.com/products/multi-mode-gateway/)
-- [SX1262 LoRa modules ready to source](https://china-sourcing-agents.com/products/lora-module-sx1262/)
-- [CE marking reference](https://china-sourcing-agents.com/wiki/ce-marking/)
+- [multi-protocol IoT gateways](https://china-sourcing-agents.com/products/smart-home/multi-mode-gateway/)
+- [SX1262 LoRa modules ready to source](https://china-sourcing-agents.com/products/iot-modules/lora-module-sx1262/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/lora-modules/)
 

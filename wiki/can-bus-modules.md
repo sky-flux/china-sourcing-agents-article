@@ -12,7 +12,7 @@ Complete guide to sourcing CAN bus transceivers and interface modules from China
 
 ---
 
-The CAN (Controller Area Network) bus remains the resilient backbone of modern automotive electronics and industrial automation. Since the global OBD-II mandates (2008 in the US, 2004 in the EU), the CAN protocol has been the primary diagnostic and communication network for vehicle powertrain, body, and chassis systems. Today, sourcing reliable CAN bus transceiver modules and interface boards from China is a highly practical strategy for developing aftermarket diagnostics (such as OBD2 scanners, fleet telematics devices, industrial IoT gateways, and custom vehicle controllers. However, navigating the Chinese electronics market requires close attention to critical details: IC authenticity, strict AEC-Q100 automotive grading, and rigorous PCB layout quality for high-speed signal integrity.
+The CAN (Controller Area Network) bus remains the resilient backbone of modern automotive electronics and industrial automation. Since the global OBD-II mandates (2008 in the US, 2004 in the EU), the CAN protocol has been the primary diagnostic and communication network for vehicle powertrain, body, and chassis systems. Today, sourcing reliable CAN bus transceiver modules and interface boards from China is a highly practical strategy for developing aftermarket diagnostics (such as OBD2 scanners, fleet GPS trackers and telematics devices, industrial IoT gateways, and custom vehicle controllers. However, navigating the Chinese electronics market requires close attention to critical details: IC authenticity, strict AEC-Q100 automotive grading, and rigorous PCB layout quality for high-speed signal integrity.
 
 A CAN bus transceiver sits between a microcontroller's CAN controller (which outputs digital CANH/CANL logic) and the physical two-wire differential bus. It handles the differential voltage drive (dominant: CANH ~3.5V, CANL ~1.5V; recessive: both ~2.5V), bus fault protection, and line termination interface. The transceiver does not interpret protocol — that is handled by the CAN controller inside the MCU or a separate CAN controller IC such as the Microchip MCP2515 (SPI-attached) or NXP TJA1050.
 
@@ -28,14 +28,15 @@ ISO 11898-2 defines the physical layer for high-speed CAN (up to 1 Mbps). ISO 11
 - Crucial Quality Checks When Sourcing CAN Modules from China
 - Common Defects and Technical Issues to Avoid
 - Mandatory Certifications and Industry Standards
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [OBD2 scanners](https://china-sourcing-agents.com/products/obd2-scanner/)
+- [OBD-II mandates](https://china-sourcing-agents.com/wiki/obd2-modules/)
+- [OBD2 scanners](https://china-sourcing-agents.com/products/automotive/obd2-scanner/)
+- [fleet GPS trackers](https://china-sourcing-agents.com/products/automotive/gps-4g-vehicle-tracker/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/can-bus-modules/)
 

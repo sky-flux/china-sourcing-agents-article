@@ -32,8 +32,8 @@ Wire standard selection is the first critical decision in any automotive wiring 
 ## Further reading
 
 - [Changchun](https://china-sourcing-agents.com/cities/changchun-sourcing-agent/)
+- [EV BMS module](https://china-sourcing-agents.com/products/automotive/ev-bms-module/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/automotive-wiring-harness/)
 

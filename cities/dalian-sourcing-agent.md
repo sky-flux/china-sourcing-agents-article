@@ -29,6 +29,7 @@ The supplier ecosystem produces components in several categories accessible to i
 - The Japanese Business Ecosystem and Quality Management
 - Dalian Port as a Northeast Asia Supply Chain Hub
 - Practical Procurement Notes
+- What we watch when sourcing here
 
 ---
 

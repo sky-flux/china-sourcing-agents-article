@@ -28,14 +28,15 @@ The core sourcing categories in Shaoxing are textiles in their various forms. Th
 - Shaoxing vs. Nantong for Home Textiles
 - Certification for Fabric Exports
 - Practical Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [custom tote bags](https://china-sourcing-agents.com/products/custom-tote-bag/)
-- [canvas backpacks](https://china-sourcing-agents.com/products/canvas-backpack-oem/)
-- [camping tents](https://china-sourcing-agents.com/products/camping-tent-wholesale/)
-- [hardshell spinner luggage](https://china-sourcing-agents.com/products/hardshell-spinner-luggage-oem/)
+- [Hangzhou](https://china-sourcing-agents.com/cities/hangzhou-sourcing-agent/)
+- [Ningbo](https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/)
+- [Wuxi](https://china-sourcing-agents.com/cities/wuxi-sourcing-agent/)
+- [custom tote bags](https://china-sourcing-agents.com/products/gifts-promotional/custom-tote-bag/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/shaoxing-sourcing-agent/)
 

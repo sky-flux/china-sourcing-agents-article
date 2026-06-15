@@ -25,6 +25,7 @@ European markets are significantly more heterogeneous. While 24VAC systems exist
 - 24VAC vs 12V DC Solenoid Valve Systems: Market Compatibility
 - Smart Irrigation WiFi Certification, IoT Platforms, and App Backend
 - Integrating Soil Moisture Sensors for Smart Watering
+- Sourcing notes from the floor
 
 ---
 

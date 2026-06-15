@@ -26,6 +26,7 @@ Magnetic levitation (maglev) designs, used in premium handles, use opposing magn
 - IPX7 vs. IPX8 Waterproofing for White Label Electric Toothbrushes
 - Handle Customization and Brush Head Sourcing for OEM Toothbrushes
 - Sourcing Checklist for Custom Sonic Toothbrushes
+- Sourcing notes from the floor
 
 ---
 
@@ -33,7 +34,7 @@ Magnetic levitation (maglev) designs, used in premium handles, use opposing magn
 
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [OEM hair styling tools](https://china-sourcing-agents.com/products/personal-care/hair-styling-tool-oem/)
 - [private label service](https://china-sourcing-agents.com/services/private-label/)
-- [audit service](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/electric-toothbrush-oem/)
 

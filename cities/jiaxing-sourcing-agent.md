@@ -27,14 +27,15 @@ Haining City, 40 kilometers east of central Jiaxing, is China's largest producti
 - Down Products Supply Chain
 - Electronics Procurement: Shanghai's Supply Chain Satellite
 - Strategic Logistics and Supply Chain Operations
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
+- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [Power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
 - [PCB assembly](https://china-sourcing-agents.com/industries/pcb-assembly/)
-- [NEMA stepper motors](https://china-sourcing-agents.com/products/machinery-equipment/nema-stepper-motor/)
-- [VFD frequency inverters](https://china-sourcing-agents.com/products/industrial-iot/vfd-frequency-inverter/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/jiaxing-sourcing-agent/)
 

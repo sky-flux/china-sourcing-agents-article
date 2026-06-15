@@ -37,7 +37,7 @@ For procurement professionals seeking to diversify their supply chains or source
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [PCB assembly](https://china-sourcing-agents.com/industries/pcb-assembly/)
+- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
-- [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/)
 

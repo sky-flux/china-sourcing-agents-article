@@ -28,14 +28,15 @@ Changhong is the organizing fact of Mianyang's electronics industry. Founded in 
 - Mianyang–Europe Rail Freight Logistics
 - Combining Mianyang and Chengdu Sourcing
 - Practical Logistics & Procurement Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [LED grow lights](https://china-sourcing-agents.com/products/led-grow-light/)
-- [LED emergency lights](https://china-sourcing-agents.com/products/led-emergency-light/)
-- [LED PAR stage lights](https://china-sourcing-agents.com/products/led-par-stage-light/)
-- [E40 LED retrofit lamps](https://china-sourcing-agents.com/products/e40-led-retrofit-lamp/)
+- [private-label consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [smart home device suppliers](https://china-sourcing-agents.com/industries/smart-home/)
+- [LED grow lights](https://china-sourcing-agents.com/products/agricultural-machinery/led-grow-light/)
+- [LED emergency lights](https://china-sourcing-agents.com/products/lighting/led-emergency-light/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/mianyang-sourcing-agent/)
 

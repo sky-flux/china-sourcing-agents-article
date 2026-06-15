@@ -12,11 +12,11 @@ Five verification levels that separate real factories from trading companies and
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Most buyers who lose money to Chinese suppliers don't lose it to outright fraud. They lose it to factories that look legitimate, communicate well, and simply cannot deliver what they promised. The problem isn't detecting scams — it's detecting mismatches between what a factory claims and what they actually do.
 
 Factory verification has five levels. Most buyers stop at level one. This guide walks through all five, with specific checks you can run from your desk before wiring any money.
-
-**Level 1 — Document verification** (30 minutes, free)
 
 ---
 
@@ -37,7 +37,7 @@ Factory verification has five levels. Most buyers stop at level one. This guide 
 
 - [RoHS](https://china-sourcing-agents.com/wiki/rohs-compliance/)
 - [Alibaba vs. 1688](https://china-sourcing-agents.com/guides/alibaba-vs-1688/)
-- [electronics buyers](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [IoT device](https://china-sourcing-agents.com/industries/iot-modules/)
+- [Shenzhen factory](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [Dongguan supplier](https://china-sourcing-agents.com/cities/dongguan-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/how-to-verify-chinese-supplier/)
 

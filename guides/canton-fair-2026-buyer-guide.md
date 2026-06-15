@@ -12,11 +12,11 @@ Canton Fair 2026: which phase covers electronics, how to register, and how to us
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Canton Fair is the largest trade fair in China and one of the largest in the world. It runs twice a year in Guangzhou, draws over 200,000 overseas buyers per session, and covers nearly every product category manufactured in China. For electronics buyers specifically, it is a concentrated opportunity to meet factory representatives, handle physical samples, and build relationships that are difficult to replicate through Alibaba messaging.
 
 It is also easy to waste entirely if you walk in without a plan.
-
-The official name is the China Import and Export Fair. It is held at the Pazhou Convention and Exhibition Complex in Guangzhou, about 40 minutes from Shenzhen by high-speed rail and directly accessible from Guangzhou metro line 8 (Pazhou station).
 
 ---
 
@@ -35,9 +35,9 @@ The official name is the China Import and Export Fair. It is held at the Pazhou 
 
 ## Further reading
 
+- [Canton Fair](https://china-sourcing-agents.com/guides/canton-fair/)
 - [Guangzhou](https://china-sourcing-agents.com/cities/guangzhou-sourcing-agent/)
 - [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/canton-fair-2026-buyer-guide/)
 

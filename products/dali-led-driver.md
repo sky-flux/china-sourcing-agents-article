@@ -26,6 +26,7 @@ The single most common sourcing mistake for DALI LED drivers is confusing "DALI 
 - Dimming Curves, Arc Levels, and Eliminating Flicker at Low Dim
 - Emergency Lighting Compliance: DALI Part 301 and Battery Backup Integration
 - Top DALI-2 Chinese Manufacturers and Advanced Incoming QC Protocols
+- Sourcing notes from the floor
 
 ---
 
@@ -34,6 +35,6 @@ The single most common sourcing mistake for DALI LED drivers is confusing "DALI 
 - [smart lighting](https://china-sourcing-agents.com/industries/led-lighting/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [incoming inspection](https://china-sourcing-agents.com/services/inspection/)
-- [Chinese manufacturers](https://china-sourcing-agents.com/guides/top-led-light-manufacturers-china/)
+- [LED emergency lights and exit signs](https://china-sourcing-agents.com/products/lighting/led-emergency-light/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/dali-led-driver/)
 

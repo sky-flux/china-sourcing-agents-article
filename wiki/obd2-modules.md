@@ -28,14 +28,15 @@ The OBD-II connector provides access to one or more of five physical-layer proto
 - Common Applications and Sourcing Scenarios
 - Regulatory Requirements
 - Common Issues
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [professional OBD2 scanners](https://china-sourcing-agents.com/products/obd2-scanner/)
-- [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
-- [inspection](https://china-sourcing-agents.com/services/inspection/)
+- [Data Link Connector](https://china-sourcing-agents.com/wiki/automotive-connectors/)
+- [professional OBD2 scanners](https://china-sourcing-agents.com/products/automotive/obd2-scanner/)
+- [SAE J1939](https://china-sourcing-agents.com/wiki/j1939-protocol/)
+- [CAN bus](https://china-sourcing-agents.com/wiki/can-bus-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/obd2-modules/)
 

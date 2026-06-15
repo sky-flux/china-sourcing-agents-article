@@ -27,6 +27,7 @@ Fuzhou's electronics manufacturing base is not self-organized around general-pur
 - Fuzhou Port & Logistics: Jiangdao Container Terminal
 - Building Materials: Fujian Stone and Granite
 - Practical Notes for Fuzhou Sourcing
+- What we watch when sourcing here
 
 ---
 

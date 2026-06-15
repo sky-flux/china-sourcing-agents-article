@@ -36,8 +36,8 @@ The most expensive mistake we see is a factory dropping a 4,000 KV motor into a 
 ## Further reading
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [wholesale building blocks set](https://china-sourcing-agents.com/products/toys-games/building-blocks-set/)
 - [Shantou sourcing agent](https://china-sourcing-agents.com/cities/shantou-sourcing-agent/)
 - [sourcing RC cars](https://china-sourcing-agents.com/services/sourcing/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/rc-car-wholesale/)
 

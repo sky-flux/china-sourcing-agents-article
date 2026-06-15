@@ -29,7 +29,7 @@ Hardware sourcing advisory covers the decisions that come before a purchase orde
 - Sourcing Consulting Deliverables
 - When to Use This Service
 - What Engineer-Led China Sourcing Consultant Looks Like
-- Typical Timeline & Milestones
+- What a typical consulting engagement looks like
 
 ---
 

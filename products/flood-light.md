@@ -25,14 +25,15 @@ LED flood lights cover a wide range of outdoor area illumination applications, d
 - Sourcing High-Wattage Commercial Lighting Fixtures
 - Key Specifications to Specify
 - Common Issues with LED Flood Lights
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
+- [LED high bay fixtures](https://china-sourcing-agents.com/products/lighting/high-bay-light/)
+- [LED lighting sourcing](https://china-sourcing-agents.com/industries/led-lighting/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [power electronics page](https://china-sourcing-agents.com/industries/power-electronics/)
-- [audit service](https://china-sourcing-agents.com/services/factory-audit/)
-- [inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/flood-light/)
 

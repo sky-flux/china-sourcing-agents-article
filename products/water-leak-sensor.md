@@ -38,6 +38,6 @@ The action item: confirm the leak event can drive a valve actuator with the inte
 - [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
 - [gateway](https://china-sourcing-agents.com/products/smart-home/multi-mode-gateway/)
 - [Tuya reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
-- [Shenzhen electronics hub](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [smart smoke detector](https://china-sourcing-agents.com/products/smart-home/smart-smoke-detector/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/water-leak-sensor/)
 

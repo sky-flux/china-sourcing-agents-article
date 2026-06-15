@@ -25,6 +25,7 @@ Video doorbells are high-visibility smart home and consumer electronics products
 - What to Check When Sourcing Video Doorbells
 - Common Issues with Video Doorbells
 - Sourcing Video Doorbells for Saudi Arabia & the GCC
+- Sourcing notes from the floor
 
 ---
 

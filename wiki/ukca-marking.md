@@ -12,11 +12,11 @@ Navigate UKCA marking for electronics imported from China. Learn the post-Brexit
 
 ---
 
-UKCA (UK Conformity Assessed) marking was introduced after the UK left the European Union single market, serving as the replacement for CE marking for products placed on the Great Britain (England, Wales, and Scotland) market. For consumer electronics importers sourcing from China — from electric kettles to TWS earphones — UKCA creates a distinct compliance obligation separate from the EU's CE.
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
 
-While the technical requirements and safety standards largely mirror their EU directive counterparts, the legal framework, responsible body recognition, and market surveillance are entirely separate. Note that Northern Ireland remains under EU CE rules under the Windsor Framework.
+UKCA (UK Conformity Assessed) marking was introduced after the UK left the European Union single market, serving as the replacement for CE marking for products placed on the Great Britain (England, Wales, and Scotland) market. For consumer electronics importers sourcing from China — from electric kettles to TWS earphones — UKCA creates a distinct compliance obligation separate from the EU's CE marking.
 
-UKCA was established under the Product Safety and Metrology etc. (Amendment etc.) (EU Exit) Regulations 2019 and subsequent instruments. The UK government's Office for Product Safety and Standards (OPSS) is the policy owner; enforcement is by Trading Standards authorities in each UK nation.
+While the technical requirements and safety standards largely mirror their EU directive counterparts, the legal framework, responsible body recognition, and market surveillance are entirely separate. If you ship the same product to several regions, treat UKCA as one entry in a wider multi-market certification plan that also covers FCC, CE, and PSE. Note that Northern Ireland remains under EU CE rules under the Windsor Framework.
 
 ---
 
@@ -34,8 +34,8 @@ UKCA was established under the Product Safety and Metrology etc. (Amendment etc.
 ## Further reading
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [electric kettles](https://china-sourcing-agents.com/products/electric-kettle-oem/)
-- [TWS earphones](https://china-sourcing-agents.com/products/tws-earphones-oem/)
-- [inspection](https://china-sourcing-agents.com/services/inspection/)
+- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
+- [electric kettles](https://china-sourcing-agents.com/products/home-appliances/electric-kettle-oem/)
+- [TWS earphones](https://china-sourcing-agents.com/products/wearables/tws-earphones-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/ukca-marking/)
 

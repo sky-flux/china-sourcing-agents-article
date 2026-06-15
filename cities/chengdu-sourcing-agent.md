@@ -23,6 +23,7 @@ These primary facilities are not directly accessible to independent internationa
 ## What this covers
 
 - Electronics Manufacturing: The Intel, Foxconn, and BOE Ecosystem
+- What we watch when sourcing here
 - Automotive: Navigating the IATF 16949 Supply Chain
 - Chengdu–Europe Rail Freight: The Logistics Differentiator
 - Sichuan Food and Condiment Sourcing

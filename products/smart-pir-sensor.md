@@ -33,8 +33,8 @@ The passive infrared sensor comprises two subsystems: the pyroelectric element (
 ## Further reading
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
+- [door and window contact sensor](https://china-sourcing-agents.com/products/smart-home/door-window-sensor/)
 - [quality inspection services](https://china-sourcing-agents.com/services/inspection/)
 - [private-label programs](https://china-sourcing-agents.com/services/private-label/)
-- [smart home sourcing overview](https://china-sourcing-agents.com/industries/smart-home/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-pir-sensor/)
 

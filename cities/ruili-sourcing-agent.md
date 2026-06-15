@@ -27,14 +27,15 @@ Jade and rough gemstones dominate Ruili's inbound trade in value terms. Myanmar'
 - Frontier Trade Zone Import & Export Strategies
 - Sourcing Jade & Gemstones in Ruili
 - Practical Border Trade Procurement Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
+- [freight and logistics coordination](https://china-sourcing-agents.com/services/logistics/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [electric scooters](https://china-sourcing-agents.com/products/electric-scooter/)
-- [electric bicycles](https://china-sourcing-agents.com/products/electric-bicycle/)
+- [electric scooters](https://china-sourcing-agents.com/products/electric-vehicles/electric-scooter/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/ruili-sourcing-agent/)
 

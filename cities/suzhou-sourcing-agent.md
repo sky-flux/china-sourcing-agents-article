@@ -35,9 +35,9 @@ Suzhou packs three distinct sourcing ecosystems into one metro area: precision e
 
 ## Further reading
 
-- [collaborative robots](https://china-sourcing-agents.com/products/collaborative-robot-cobot/)
-- [machine vision cameras](https://china-sourcing-agents.com/products/machine-vision-camera/)
-- [NEMA stepper motors](https://china-sourcing-agents.com/products/nema-stepper-motor/)
-- [blood glucose meters](https://china-sourcing-agents.com/products/blood-glucose-meter-oem/)
+- [collaborative robots](https://china-sourcing-agents.com/products/industrial-iot/collaborative-robot-cobot/)
+- [machine vision cameras](https://china-sourcing-agents.com/products/industrial-iot/machine-vision-camera/)
+- [NEMA stepper motors](https://china-sourcing-agents.com/products/machinery-equipment/nema-stepper-motor/)
+- [Ningbo](https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/suzhou-sourcing-agent/)
 

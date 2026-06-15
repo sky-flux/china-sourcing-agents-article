@@ -29,14 +29,15 @@ For global sourcing buyers, the immediate opportunity is not purchasing the fini
 - Jinan as Shandong's Master Logistics Hub
 - The Jinan–Qingdao Sourcing Corridor Strategy
 - Practical Procurement Notes and Quality Control
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [CNC router machines](https://china-sourcing-agents.com/products/cnc-router-machine/)
-- [fiber laser cutters](https://china-sourcing-agents.com/products/fiber-laser-cutter/)
-- [angle grinders](https://china-sourcing-agents.com/products/angle-grinder/)
-- [diode laser engravers](https://china-sourcing-agents.com/products/diode-laser-engraver/)
+- [structured factory audits](https://china-sourcing-agents.com/services/factory-audit/)
+- [industrial IoT sourcing guide](https://china-sourcing-agents.com/guides/industrial-iot-hardware-sourcing/)
+- [CNC router machines](https://china-sourcing-agents.com/products/machinery-equipment/cnc-router-machine/)
+- [fiber laser cutters](https://china-sourcing-agents.com/products/machinery-equipment/fiber-laser-cutter/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/jinan-sourcing-agent/)
 

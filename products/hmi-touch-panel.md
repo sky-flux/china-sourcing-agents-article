@@ -37,7 +37,7 @@ When sourcing an industrial HMI panel for an industrial IoT project, touch techn
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [PLC (Programmable Logic Controller)](https://china-sourcing-agents.com/products/industrial-iot/industrial-plc/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [Shenzhen sourcing agent](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/hmi-touch-panel/)
 

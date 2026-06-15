@@ -29,14 +29,15 @@ Because Manzhouli is primarily a logistics and transit hub rather than a manufac
 - Manzhouli Comprehensive Free Trade Zone
 - Manzhouli vs. Erlian and Suifenhe: Corridor Comparison
 - Practical Notes for Supply Chain Operations
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [air purifiers](https://china-sourcing-agents.com/products/air-purifier/)
-- [electric bicycles](https://china-sourcing-agents.com/products/electric-bicycle/)
-- [electric scooters](https://china-sourcing-agents.com/products/electric-scooter/)
-- [electric motorcycles](https://china-sourcing-agents.com/products/electric-motorcycle-oem/)
+- [freight and logistics service](https://china-sourcing-agents.com/services/logistics/)
+- [Inspecting Russian raw materials](https://china-sourcing-agents.com/services/inspection/)
+- [industrial IoT gateways and sensors](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [power electronics like chargers and BMS](https://china-sourcing-agents.com/industries/power-electronics/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/manzhouli-sourcing-agent/)
 

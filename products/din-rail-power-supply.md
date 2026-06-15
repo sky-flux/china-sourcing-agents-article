@@ -26,6 +26,7 @@ Two UL marks frequently appear on DIN rail power supplies, and they are absolute
 - Navigating Derating Curves in High-Temperature Industrial Environments
 - Optimizing Hold-Up Time for PLC Applications and Automation Systems
 - Verifying MTBF for Reliable DIN Rail PSU Performance
+- Sourcing notes from the floor
 - Sourcing Next Steps
 
 ---
@@ -35,6 +36,6 @@ Two UL marks frequently appear on DIN rail power supplies, and they are absolute
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
-- [inspection service](https://china-sourcing-agents.com/services/inspection/)
+- [Programmable Logic Controller](https://china-sourcing-agents.com/products/industrial-iot/industrial-plc/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/din-rail-power-supply/)
 

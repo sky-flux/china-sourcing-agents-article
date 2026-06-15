@@ -12,7 +12,7 @@ Source 11oz/15oz custom ceramic mugs from China. Sublimation & reactive glaze pr
 
 ---
 
-An OEM custom ceramic mug is a blank or decorated drinking vessel produced to a buyer's artwork, glaze specification, and packaging. It is one of the most common promotional products for coffee brands, corporate gifting programs, and subscription-box merchants because the unit cost is low, decoration options are flexible, and the product ships flat in standard sea cartons. Buyers typically source stoneware for everyday price-point lines and porcelain for premium, thinner-wall designs.
+An OEM custom ceramic mug is a blank or decorated drinking vessel produced to a buyer's artwork, glaze specification, and packaging. It is one of the most common promotional products for coffee brands, corporate gifting programs, and subscription-box merchants because the unit cost is low, decoration options are flexible, and the product ships flat in standard sea cartons. Buyers typically source stoneware for everyday price-point lines and porcelain for premium, thinner-wall designs, and often pair mugs with a matching borosilicate glass bottle for a complete branded drinkware set.
 
 The three dominant print methods for custom ceramic mugs and bulk printed coffee mugs differ in durability, cost, and regulatory footprint. Our private label service helps you evaluate the right print method for your promotional drinkware price point and volume, and manages the entire branding process from artwork approval to production sampling.
 
@@ -35,9 +35,9 @@ The three dominant print methods for custom ceramic mugs and bulk printed coffee
 
 ## Further reading
 
+- [borosilicate glass bottle](https://china-sourcing-agents.com/products/ceramics-glassware/borosilicate-bottle-oem/)
 - [private label service](https://china-sourcing-agents.com/services/private-label/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/ceramic-mug-oem/)
 

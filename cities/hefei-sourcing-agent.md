@@ -28,14 +28,15 @@ Sourcing automotive electronics, battery systems, and connected appliances invol
 - Key Industrial Zones & Factory Locations
 - Hefei vs. Changzhou for NEV Supply Chain
 - Practical Notes for Supply Chain Management
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
+- [shipping and freight](https://china-sourcing-agents.com/services/logistics/)
+- [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [Power Electronics](https://china-sourcing-agents.com/industries/power-electronics/)
 - [Industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [mini split AC inverters](https://china-sourcing-agents.com/products/home-appliances/mini-split-ac-inverter/)
-- [pool cleaning robots](https://china-sourcing-agents.com/products/home-appliances/pool-cleaning-robot/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/hefei-sourcing-agent/)
 

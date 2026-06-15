@@ -25,6 +25,7 @@ European vehicle type approval is mandatory for road-legal custom electric motor
 - EU L1e vs. L3e Type Approval: What It Means for Wholesale E-Motorcycle Importers
 - Battery Packs for Custom E-Mopeds: LiFePO4 vs. NMC
 - Hub Motor vs. Mid-Drive: OEM Procurement Decisions
+- Sourcing notes from the floor
 
 ---
 

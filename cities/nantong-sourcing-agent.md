@@ -28,14 +28,15 @@ Dieshiqiao (叠石桥) in Haimen District hosts more than 10,000 home textile bu
 - Electronics Manufacturing: PCB Assembly and IoT
 - When to Source Textiles and Electronics from Nantong
 - Practical Sourcing Notes and Supply Chain Operations
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
 - [Shaoxing](https://china-sourcing-agents.com/cities/shaoxing-sourcing-agent/)
-- [submersible pumps](https://china-sourcing-agents.com/products/submersible-pump/)
-- [explosion-proof lights](https://china-sourcing-agents.com/products/explosion-proof-light/)
-- [gas detector transmitters](https://china-sourcing-agents.com/products/gas-detector-transmitter/)
+- [submersible pumps](https://china-sourcing-agents.com/products/agricultural-machinery/submersible-pump/)
+- [explosion-proof lights](https://china-sourcing-agents.com/products/lighting/explosion-proof-light/)
+- [gas detector transmitters](https://china-sourcing-agents.com/products/industrial-iot/gas-detector-transmitter/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/nantong-sourcing-agent/)
 

@@ -34,6 +34,6 @@ When sourcing an injection molding machine from a Chinese manufacturer for indus
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [Chinese manufacturer](https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [CNC router for tooling](https://china-sourcing-agents.com/products/machinery-equipment/cnc-router-machine/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/injection-molding-machine/)
 

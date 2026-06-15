@@ -27,14 +27,15 @@ The connector itself is a ZIF (Zero Insertion Force) surface-mount FPC connector
 - Main Variants
 - Sourcing from China: What to Look For
 - Common Issues
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
+- [FPC connectors](https://china-sourcing-agents.com/wiki/fpc-ffc-connectors/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [IP cameras](https://china-sourcing-agents.com/products/ip-camera/)
-- [machine vision systems](https://china-sourcing-agents.com/products/machine-vision-camera/)
-- [inspection](https://china-sourcing-agents.com/services/inspection/)
+- [IP cameras](https://china-sourcing-agents.com/products/smart-home/ip-camera/)
+- [machine vision systems](https://china-sourcing-agents.com/products/industrial-iot/machine-vision-camera/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/mipi-camera-fpc-connectors/)
 

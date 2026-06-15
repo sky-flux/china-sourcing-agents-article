@@ -12,11 +12,11 @@ A buyer's guide to the actual Chinese OEM electronics manufacturers behind Weste
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 If you searched "top Chinese electronics companies" hoping to find a factory that can make your product, you've already run into the central confusion of Chinese electronics sourcing: the companies that dominate consumer brand lists and the companies that actually manufacture products for Western brands are almost completely different entities operating in parallel worlds.
 
 Huawei, Xiaomi, DJI, and BYD are the top Chinese electronics companies by revenue and brand recognition. None of them will make your product. They're product companies — they design and sell electronics under their own brand, and they use their own factories or contracted production for that purpose. What you're actually looking for are OEM and ODM manufacturers: factories that exist specifically to make products for other companies' brands. This article is about that second category.
-
-Chinese electronics manufacturing has two distinct layers that are easy to conflate from the outside.
 
 ---
 
@@ -35,9 +35,9 @@ Chinese electronics manufacturing has two distinct layers that are easy to confl
 
 ## Further reading
 
+- [Chinese electronics manufacturing](https://china-sourcing-agents.com/guides/china-electronics-industry-overview/)
 - [OEM vs ODM guide](https://china-sourcing-agents.com/guides/oem-vs-odm-electronics-china/)
 - [CE marking](https://china-sourcing-agents.com/wiki/ce-marking/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [electronics inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/top-chinese-electronics-manufacturers/)
 

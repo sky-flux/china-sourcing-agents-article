@@ -29,7 +29,7 @@ Smart locks are both a security product and an IoT device — they have mechanic
 - Typical specs to confirm before sampling
 - A common pitfall: optical fingerprint sensors fooled by photographs
 - Buyer profile: US rental-property manager
-- Recommended next steps
+- Sourcing notes from the floor
 
 ---
 

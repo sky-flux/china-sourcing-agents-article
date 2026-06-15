@@ -12,11 +12,11 @@ A comparison of China electronics sourcing platforms — what each is for, who u
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 There are six main platforms buyers encounter when they start sourcing electronics from China. They look similar from the outside — product listings, supplier profiles, contact buttons — but they serve fundamentally different buyer types with different supply bases. Using the wrong one costs you money; using the right one for the wrong stage costs you time.
 
 This article maps out what each platform actually is, who should use it, and what the common mistakes look like in practice.
-
-The table above is the answer most buyers need. The rest of this article explains the reasoning behind it.
 
 ---
 
@@ -36,8 +36,8 @@ The table above is the answer most buyers need. The rest of this article explain
 ## Further reading
 
 - [LoRa modules](https://china-sourcing-agents.com/wiki/lora-modules/)
-- [BLE modules](https://china-sourcing-agents.com/products/ble-module-nrf52840/)
-- [WiFi modules](https://china-sourcing-agents.com/products/wifi-module-esp32/)
-- [smartwatches](https://china-sourcing-agents.com/products/smartwatch-oem/)
+- [BLE modules](https://china-sourcing-agents.com/products/iot-modules/ble-module-nrf52840/)
+- [WiFi modules](https://china-sourcing-agents.com/products/iot-modules/wifi-module-esp32/)
+- [smartwatches](https://china-sourcing-agents.com/products/wearables/smartwatch-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/china-electronics-market-websites/)
 

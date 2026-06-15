@@ -12,11 +12,11 @@ How to find Chinese alternative parts on LCSC, 1688, Alibaba and Huaqiangbei: pi
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Searching for alternative electronic components in China is not merely a cost-cutting measure. Supply disruption, EOL (End-of-Life) notices, lead times that spike suddenly — against these real procurement risks, China's electronics sourcing ecosystem offers the largest pool of alternative candidates in the world.
 
 From 2024 to 2026, the major semiconductor makers (Texas Instruments, Analog Devices, STMicroelectronics, Infineon) issued EOL notices on more than 3,800 general-purpose ICs in total. For a Japanese company with products that use these parts, there are only three options: a last-time buy (high cost, inventory risk), a redesign (6 to 18 months, several hundred thousand to several million yen in NRE costs), or finding a pin-compatible Chinese alternative.
-
-There are three reasons China's electronic-component ecosystem is the primary field for alternative-part searches.
 
 ---
 
@@ -35,9 +35,9 @@ There are three reasons China's electronic-component ecosystem is the primary fi
 
 ## Further reading
 
-- [China's electronics sourcing ecosystem](https://china-sourcing-agents.com/services/sourcing/)
-- [MLCC capacitors](https://china-sourcing-agents.com/products/mlcc-capacitor/)
-- [crystal oscillators](https://china-sourcing-agents.com/products/crystal-oscillator/)
-- [DC-DC converter modules](https://china-sourcing-agents.com/products/dc-dc-converter-module/)
+- [electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
+- [MLCC capacitors](https://china-sourcing-agents.com/products/electronics/mlcc-capacitor/)
+- [crystal oscillators](https://china-sourcing-agents.com/products/electronics/crystal-oscillator/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/china-alternative-electronic-components-search/)
 

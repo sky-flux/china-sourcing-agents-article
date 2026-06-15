@@ -31,9 +31,9 @@ The wholesale prismatic LFP cell (Lithium Iron Phosphate) market in China operat
 
 ## Further reading
 
+- [energy storage systems](https://china-sourcing-agents.com/products/power-electronics/home-energy-storage-system/)
 - [quality inspection service](https://china-sourcing-agents.com/services/inspection/)
 - [cell sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit and verification service](https://china-sourcing-agents.com/services/factory-audit/)
-- [Ningde](https://china-sourcing-agents.com/cities/ningde-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/prismatic-lfp-cell/)
 

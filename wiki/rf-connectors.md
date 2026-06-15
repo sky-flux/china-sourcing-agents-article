@@ -27,13 +27,14 @@ Standard SMA is the most common RF connector in electronics, used for antennas, 
 - Main Variants
 - Sourcing from China: What to Look For
 - Common Issues
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
-- [wireless products](https://china-sourcing-agents.com/products/wifi6-access-point/)
-- [LoRa modules](https://china-sourcing-agents.com/products/lora-module-sx1262/)
+- [wireless products](https://china-sourcing-agents.com/products/electronics/wifi6-access-point/)
+- [LoRa modules](https://china-sourcing-agents.com/products/iot-modules/lora-module-sx1262/)
 - [inspection](https://china-sourcing-agents.com/services/inspection/)
 - [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/rf-connectors/)

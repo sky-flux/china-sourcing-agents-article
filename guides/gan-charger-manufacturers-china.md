@@ -12,11 +12,11 @@ Compare 8 GaN charger manufacturers in China by chip platform, certifications, M
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 China's GaN charger supply base splits into two very different pools: finished-brand factories like UGREEN and Baseus that also white-label, and smaller ODM shops that design and build chargers for Amazon sellers, mobile accessory brands, and regional distributors. Most buyers do not need a household name; they need a factory that can pick the right GaN chip platform, keep thermal design honest, and ship a cert-ready product.
 
 The real risk in this category is not the chip itself — it is the gap between the chip and the finished product. A supplier can claim "Navitas inside" but use an undersized transformer, skip proper insulation, or submit a certification report that covers a different SKU. Our GaN charger OEM guide walks through the technical checks; this list focuses on the manufacturers that can actually execute them.
-
-I have sorted the field by production scale and OEM openness. Any uncertain specification is left blank in the factory profile rather than invented.
 
 ---
 
@@ -34,8 +34,8 @@ I have sorted the field by production scale and OEM openness. Any uncertain spec
 ## Further reading
 
 - [GaN charger OEM guide](https://china-sourcing-agents.com/guides/gan-charger-oem-china/)
-- [USB-C PD adapters](https://china-sourcing-agents.com/wiki/usb-c-connectors/)
-- [bill of materials](https://china-sourcing-agents.com/wiki/bom-management/)
-- [GaN power IC](https://china-sourcing-agents.com/wiki/gan-charger-ic/)
+- [USB-C hubs](https://china-sourcing-agents.com/products/electronics/usb-c-hub/)
+- [power banks](https://china-sourcing-agents.com/products/electronics/portable-power-bank/)
+- [private-label](https://china-sourcing-agents.com/services/private-label/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/gan-charger-manufacturers-china/)
 

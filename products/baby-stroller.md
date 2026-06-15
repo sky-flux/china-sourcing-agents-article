@@ -28,6 +28,7 @@ EN 1888-1:2018 replaced the previous EN 1888:2012 standard for wheeled child con
 - Aluminum Frame Weld Quality and Export Packaging for Wholesale Prams
 - Common pitfall: certificates that do not match the ordered SKU
 - Who should source OEM baby strollers from China?
+- Sourcing notes from the floor
 - Recommended next steps
 
 ---

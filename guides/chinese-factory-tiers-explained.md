@@ -12,11 +12,11 @@ How to evaluate Chinese factory quality tiers — what separates export-grade OE
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Not all Chinese factories are equal, and "factory size" is a poor proxy for quality. A 200-person focused operation running a single product category can outperform a 2,000-person general factory on almost every metric that matters: defect rate, documentation, communication, and delivery reliability. What actually differentiates quality levels is process maturity — and that's visible if you know where to look.
 
 These are the operations built specifically to serve international buyers. Observable characteristics:
-
-The price premium over the next tier is typically 15–25% on assembly cost. For electronics going into consumer products, industrial environments, or anything with a warranty obligation, that premium buys yield rate, documentation, and someone to actually talk to when something goes wrong.
 
 ---
 
@@ -37,7 +37,7 @@ The price premium over the next tier is typically 15–25% on assembly cost. For
 
 - [IPC-A-610 wiki reference](https://china-sourcing-agents.com/wiki/ipc-a-610/)
 - [PCBA](https://china-sourcing-agents.com/industries/pcb-assembly/)
+- [electronics quality control approach](https://china-sourcing-agents.com/guides/electronics-quality-control-china/)
 - [supplier verification guide](https://china-sourcing-agents.com/guides/how-to-verify-chinese-supplier/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/chinese-factory-tiers-explained/)
 

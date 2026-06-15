@@ -31,8 +31,8 @@ Two distinct evacuated tube technologies dominate the market, and the distinctio
 ## Further reading
 
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [inverter mini-split air conditioner](https://china-sourcing-agents.com/products/home-appliances/mini-split-ac-inverter/)
 - [sourcing solar water heaters](https://china-sourcing-agents.com/services/sourcing/)
 - [Rizhao solar manufacturing corridor](https://china-sourcing-agents.com/cities/rizhao-sourcing-agent/)
-- [quality inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/solar-water-heater/)
 

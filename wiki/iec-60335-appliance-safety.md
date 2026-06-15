@@ -16,7 +16,7 @@ IEC 60335 is the international safety standard for **household and similar elect
 
 The standard addresses the safety hazards of mains-powered appliances:
 
-Part 2 sections tailor these to product families — for example IEC 60335-2-40 for heat pumps, IEC 60335-2-80 for fans, or IEC 60335-2-98 for humidifiers. A test lab selects the applicable Part 2 alongside Part 1. Buyers often assume Part 1 is enough; it is not. If the factory quotes "IEC 60335" without naming the Part 2, ask for the test plan in writing.
+Part 2 sections tailor these to product families — for example IEC 60335-2-40 for heat pumps, IEC 60335-2-80 for fans, IEC 60335-2-15 for liquid-heating appliances such as an electric kettle, or IEC 60335-2-98 for humidifiers. A test lab selects the applicable Part 2 alongside Part 1. Buyers often assume Part 1 is enough; it is not. If the factory quotes "IEC 60335" without naming the Part 2, ask for the test plan in writing.
 
 ---
 
@@ -34,9 +34,9 @@ Part 2 sections tailor these to product families — for example IEC 60335-2-40 
 
 ## Further reading
 
-- [air fryers](https://china-sourcing-agents.com/products/air-fryer-oem/)
-- [robot vacuums](https://china-sourcing-agents.com/products/robot-vacuum/)
+- [air fryers](https://china-sourcing-agents.com/products/home-appliances/air-fryer-oem/)
+- [robot vacuums](https://china-sourcing-agents.com/products/home-appliances/robot-vacuum/)
+- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [SABER](https://china-sourcing-agents.com/wiki/saber-certification/)
-- [CE marking](https://china-sourcing-agents.com/wiki/ce-marking/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/iec-60335-appliance-safety/)
 

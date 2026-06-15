@@ -12,7 +12,7 @@ Bulk source reliable OBD2 Bluetooth 4.0 diagnostic scanners from China. Features
 
 ---
 
-An OBD2 Bluetooth scanner is a small plug-in adapter that reads diagnostic trouble codes (DTCs), live sensor data, and emissions readiness from a vehicle's On-Board Diagnostics port and streams the information to a phone or tablet. It is used by DIY mechanics, small repair shops, fleet operators, and aftermarket accessories brands that want a low-cost entry point into vehicle diagnostics without buying dedicated workshop hardware.
+An OBD2 Bluetooth scanner is a small plug-in adapter that reads diagnostic trouble codes (DTCs), live sensor data, and emissions readiness from a vehicle's On-Board Diagnostics port and streams the information to a phone or tablet. It is used by DIY mechanics, small repair shops, fleet operators, and aftermarket accessories brands that want a low-cost entry point into vehicle diagnostics without buying dedicated workshop hardware. Fleet buyers often pair it with a 4G GPS vehicle tracker for combined diagnostics and location telemetry.
 
 When sourcing automotive electronics from China, the internal PCBA chipset determines which vehicle makes and OBD-II protocols are supported, while the paired mobile app determines the end-user experience. Many factories in the Shenzhen electronics cluster produce these adapters, but component and firmware quality vary widely.
 
@@ -34,9 +34,9 @@ When sourcing automotive electronics from China, the internal PCBA chipset deter
 
 ## Further reading
 
+- [4G GPS vehicle tracker](https://china-sourcing-agents.com/products/automotive/gps-4g-vehicle-tracker/)
 - [sourcing automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [Shenzhen electronics cluster](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [private-label](https://china-sourcing-agents.com/services/private-label/)
-- [sourcing partner](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/obd2-scanner/)
 

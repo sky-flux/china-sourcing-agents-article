@@ -25,14 +25,15 @@ The ATEX/IECEx zone classification system divides hazardous locations by how fre
 - Understanding ATEX/IECEx Explosion-Proof LED Lighting
 - Key Specifications for Hazardous Area LED Lights
 - Common Sourcing Issues with Explosion-Proof Lighting from China
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
+- [tri-proof LED fixture](https://china-sourcing-agents.com/products/lighting/tri-proof-light/)
+- [LED lighting supply chain](https://china-sourcing-agents.com/industries/led-lighting/)
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
 - [industrial IoT page](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [power electronics page](https://china-sourcing-agents.com/industries/power-electronics/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/explosion-proof-light/)
 

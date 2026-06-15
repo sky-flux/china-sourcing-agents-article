@@ -16,7 +16,7 @@ Switchover time is the critical interval between an AC mains failure and stable 
 
 A <20ms switchover is sufficient for most network and CCTV surveillance applications. Routers, managed switches, and POE injectors carry internal output hold-up capacitors that sustain internal power rails for 20–50ms without any external battery buffer. IP cameras typically tolerate a <50ms power interruption before the image sensor resets. GPON ONUs and fiber media converters in telecom applications fall in the same range. For industrial IoT gateways running embedded Linux, a clean 20ms gap causes no packet loss and no filesystem corruption — the kernel never sees the power dropout.
 
-Industrial PLCs and SCADA RTUs are the major exception. Many require <5ms switchover, and some demand zero transfer time. For these sensitive loads, a **true online** (double-conversion) DC UPS keeps the battery pack permanently in parallel with the output bus. The AC input continuously charges the battery, and the load always draws from the battery side. Transfer time is zero by design. The main drawback is efficiency: online UPS topology dissipates heat in the continuous charge/discharge cycle even when AC is stable, typically running 5–10% less efficiently than a standard standby design at full load.
+Industrial PLCs and SCADA RTUs are the major exception. Many require <5ms switchover, and some demand zero transfer time. For these sensitive loads, a **true online** double-conversion UPS keeps the battery pack permanently in parallel with the output bus. The AC input continuously charges the battery, and the load always draws from the battery side. Transfer time is zero by design. The main drawback is efficiency: online UPS topology dissipates heat in the continuous charge/discharge cycle even when AC is stable, typically running 5–10% less efficiently than a standard standby design at full load.
 
 ---
 
@@ -31,8 +31,8 @@ Industrial PLCs and SCADA RTUs are the major exception. Many require <5ms switch
 ## Further reading
 
 - [industrial IoT gateways](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [double-conversion UPS](https://china-sourcing-agents.com/products/power-electronics/online-ups/)
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
-- [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
+- [LiFePO4 battery pack](https://china-sourcing-agents.com/products/power-electronics/lifepo4-battery/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/dc-backup-power/)
 

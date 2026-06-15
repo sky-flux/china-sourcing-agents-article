@@ -16,7 +16,7 @@ A wholesale building blocks set is a construction toy made from injection-molded
 
 Lock these down before approving tooling or mass production:
 
-The two biggest quality failures in building blocks are recycled ABS sold as virgin resin and inconsistent stud clutch force. To catch recycled resin, demand an EN 71-3 migration report covering the colored plastics and reject any lot exceeding its limits — phthalate restriction is separately enforced under EU REACH Annex XVII (DEHP, DBP, BBP, DIBP capped at 0.1% by weight). To catch weak clutch, pull 10 random bricks per color and measure stud clutch force with a calibrated push-pull gauge; reject the lot if readings fall outside the 2–8 N window (below 2 N the bricks fall apart during play, above 8 N children cannot separate them). Both issues are only detectable through sample testing, not by looking at photos.
+The two biggest quality failures in building blocks are recycled ABS sold as virgin resin and inconsistent stud clutch force. To catch recycled resin, demand an EN 71-3 migration report covering the colored plastics and reject any lot exceeding its limits — phthalate restriction is separately enforced under EU REACH Annex XVII (DEHP, DBP, BBP, DIBP capped at 0.1% by weight). To catch weak clutch, pull 10 random bricks per color and measure stud clutch force with a calibrated push-pull gauge; reject the lot if readings fall outside the 2–8 N window (below 2 N the bricks fall apart during play, above 8 N children cannot separate them). Both issues are only detectable through sample testing, not by looking at photos. In our factory audits around Shantou, we often see mixed regrind ABS stored in unmarked bins beside virgin resin; the only reliable way to confirm material composition is a melt-flow-index test on a sealed sample taken before production starts. Clutch-force drift is the defect that reaches consumers most often: a set that measured 4–6 N at sample approval can drift to 1.5–3 N by mid-run if the injection temperature is not held within ±5 °C, so we re-check clutch force during the in-process inspection.
 
 ---
 
@@ -27,11 +27,13 @@ The two biggest quality failures in building blocks are recycled ABS sold as vir
 - Common Pitfall: Recycled Resin and Weak Clutch Force
 - Typical Buyer Profile
 - Recommended Next Steps
+- Sourcing notes from the floor
 
 ---
 
 ## Further reading
 
+- [RoHS](https://china-sourcing-agents.com/wiki/rohs-compliance/)
 - [Shantou sourcing agent](https://china-sourcing-agents.com/cities/shantou-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/building-blocks-set/)
 

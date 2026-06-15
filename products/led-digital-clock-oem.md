@@ -28,6 +28,7 @@ LED alarm clocks are one of the highest-volume consumer electronics promotional 
 - Clock Movement Accuracy, Crystal Oscillators, and EMC Certification
 - Common pitfall: assuming one SKU covers all markets
 - Buyer profile: hotel chain and corporate gift programmes
+- Sourcing notes from the floor
 
 ---
 

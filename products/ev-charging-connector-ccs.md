@@ -32,7 +32,7 @@ North America, Europe, and China each mandate a different fast-charge connector 
 
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
+- [Level 2 AC charging hardware](https://china-sourcing-agents.com/products/automotive/ev-charger-level2-evse/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [EV charger manufacturers in China](https://china-sourcing-agents.com/guides/ev-charger-manufacturers-china/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/ev-charging-connector-ccs/)
 

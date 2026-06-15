@@ -28,6 +28,7 @@ The annual **China-ASEAN Expo (CAEXPO)** draws over 80,000 buyers from across AS
 - Supply Chain Logistics: Beibu Gulf Port Cluster and Vietnam Border
 - When to Use a Nanning Sourcing Agent
 - Practical Sourcing Notes
+- What we watch when sourcing here
 
 ---
 
@@ -36,6 +37,6 @@ The annual **China-ASEAN Expo (CAEXPO)** draws over 80,000 buyers from across AS
 - [Guangzhou](https://china-sourcing-agents.com/cities/guangzhou-sourcing-agent/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
-- [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [factory audits](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/nanning-sourcing-agent/)
 

@@ -25,15 +25,16 @@ For product buyers, this means a city where the quality baseline for electronics
 - What we source from Wuxi
 - Key industrial zones
 - Wuxi vs. Suzhou for electronics sourcing
+- What we watch when sourcing here
 - Practical notes
 
 ---
 
 ## Further reading
 
-- [electric bicycles](https://china-sourcing-agents.com/products/electric-bicycle/)
-- [electric scooters](https://china-sourcing-agents.com/products/electric-scooter/)
-- [electric motorcycles](https://china-sourcing-agents.com/products/electric-motorcycle-oem/)
-- [electric golf carts](https://china-sourcing-agents.com/products/electric-golf-cart/)
+- [electric bicycles](https://china-sourcing-agents.com/products/bicycles-ebikes/electric-bicycle/)
+- [electric scooters](https://china-sourcing-agents.com/products/electric-vehicles/electric-scooter/)
+- [electric motorcycles](https://china-sourcing-agents.com/products/motorcycles/electric-motorcycle-oem/)
+- [electric golf carts](https://china-sourcing-agents.com/products/electric-vehicles/electric-golf-cart/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/wuxi-sourcing-agent/)
 

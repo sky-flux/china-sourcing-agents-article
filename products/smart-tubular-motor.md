@@ -38,6 +38,6 @@ The action item: specify the exact tube diameter and the heaviest fabric/drop in
 - [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
 - [Tuya reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
 - [scene panel](https://china-sourcing-agents.com/products/smart-home/smart-scene-panel/)
-- [Foshan hardware hub](https://china-sourcing-agents.com/cities/foshan-sourcing-agent/)
+- [track-based curtain motor](https://china-sourcing-agents.com/products/smart-home/smart-curtain-motor/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-tubular-motor/)
 

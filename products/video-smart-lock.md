@@ -29,6 +29,7 @@ A rechargeable Li-ion pack with USB-C emergency charging is standard; confirm a 
 - Buyer profile: KSA villa developer
 - Recommended next steps
 - Supply-chain and inspection notes
+- Sourcing notes from the floor
 
 ---
 

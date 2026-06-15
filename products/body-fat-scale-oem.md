@@ -31,9 +31,9 @@ Smart body composition scales sold by Chinese OEM factories primarily rely on bi
 
 ## Further reading
 
+- [CE marked](https://china-sourcing-agents.com/wiki/ce-marking/)
+- [private label service](https://china-sourcing-agents.com/services/private-label/)
+- [pulse oximeter OEM](https://china-sourcing-agents.com/products/medical-devices/pulse-oximeter-oem/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [wearables](https://china-sourcing-agents.com/industries/wearables/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/body-fat-scale-oem/)
 

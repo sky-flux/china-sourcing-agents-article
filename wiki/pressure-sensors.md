@@ -35,8 +35,8 @@ From a sourcing standpoint, there are two distinct supply chains: discrete MEMS 
 ## Further reading
 
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [temperature sensors](https://china-sourcing-agents.com/products/industrial-temperature-sensor/)
-- [flow meters](https://china-sourcing-agents.com/products/flow-meter-industrial/)
-- [IoT modules](https://china-sourcing-agents.com/industries/iot-modules/)
+- [temperature sensors](https://china-sourcing-agents.com/products/industrial-iot/industrial-temperature-sensor/)
+- [flow meters](https://china-sourcing-agents.com/products/industrial-iot/flow-meter-industrial/)
+- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/pressure-sensors/)
 

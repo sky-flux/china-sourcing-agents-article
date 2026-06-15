@@ -12,11 +12,11 @@ A practical breakdown of the payment terms used in China sourcing — Telegraphi
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Payment terms are where sourcing deals go wrong. Not because of fraud (usually) — but because buyers and factories have opposite incentives, and poorly structured terms leave one side holding all the risk.
 
 This guide explains every payment method you'll encounter sourcing electronics from China, and how to structure terms so you're not the one taking all the risk. For a broader view of the full sourcing process, including how to find and qualify suppliers before payment ever comes up, see our sourcing guide.
-
-Factories want money before they spend on materials and labor. Buyers want goods before they pay in full. Neither is wrong — both have legitimate business reasons.
 
 ---
 
@@ -37,7 +37,7 @@ Factories want money before they spend on materials and labor. Buyers want goods
 
 - [full sourcing process](https://china-sourcing-agents.com/guides/how-to-source-electronics-from-china/)
 - [negotiation](https://china-sourcing-agents.com/guides/negotiate-with-chinese-suppliers/)
+- [read a factory quote line by line](https://china-sourcing-agents.com/guides/how-to-read-chinese-factory-quote/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/china-payment-terms-explained/)
 

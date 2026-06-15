@@ -16,7 +16,7 @@ Lithium polymer pouch cells offer the most flexibility of any lithium-ion format
 
 **Minimum thickness is ~3mm.** Below 3mm, the electrode stack (anode / separator / cathode layers) cannot be wound or stacked with enough mechanical stability to maintain uniform pressure across the cell face. Cells thinner than 3mm exhibit early capacity fade because electrode contact pressure is inconsistent. If your wearable device or PCB design calls for a 2mm cell, you need a solid-state cell — which is a different supply chain and cost structure entirely.
 
-**Aspect ratio limit: length:width ≤ 4:1.** A 100mm × 20mm cell (5:1 ratio) will have uneven electrolyte distribution and poor lithium-ion diffusion uniformity across the electrode width. The practical limit for reliable LiPo cells is 4:1. For oddly shaped devices, the correct approach is a battery pack with two smaller cells rather than a single extreme-ratio cell.
+**Aspect ratio limit: length:width ≤ 4:1.** A 100mm × 20mm cell (5:1 ratio) will have uneven electrolyte distribution and poor lithium-ion diffusion uniformity across the electrode width. The practical limit for reliable LiPo cells is 4:1. For oddly shaped devices, the correct approach is a battery pack with two smaller cells rather than a single extreme-ratio cell. If your device can accept a fixed cylindrical format instead of a custom pouch, an 18650 or 21700 cell is far cheaper and has no electrode tooling NRE.
 
 ---
 
@@ -31,9 +31,9 @@ Lithium polymer pouch cells offer the most flexibility of any lithium-ion format
 
 ## Further reading
 
+- [18650 or 21700 cell](https://china-sourcing-agents.com/products/power-electronics/18650-21700-battery-cell/)
 - [wearables](https://china-sourcing-agents.com/industries/wearables/)
 - [power electronics](https://china-sourcing-agents.com/industries/power-electronics/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/lithium-pouch-cell/)
 

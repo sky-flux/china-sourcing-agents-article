@@ -12,11 +12,11 @@ OEM and ODM mean different things for IoT sensors, gadgets, and industrial hardw
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Most OEM vs ODM articles give you the same explanation: OEM means you bring the design, ODM means you use the factory's design. That's technically correct, and it's almost useless for making an actual decision.
 
 The part those articles leave out is that the right choice depends heavily on what you're building. An IoT sensor almost always needs OEM — the firmware and calibration are your core IP. A Bluetooth speaker often makes more sense as ODM — the acoustic design is already solved, and your differentiation is somewhere else. Industrial equipment is case by case, and the answer matters because the wrong choice costs you either 12 weeks or your IP.
-
-This guide gives you a framework by product category rather than a generic definition.
 
 ---
 
@@ -35,8 +35,8 @@ This guide gives you a framework by product category rather than a generic defin
 ## Further reading
 
 - [BOM](https://china-sourcing-agents.com/wiki/bom-management/)
-- [Dongguan](https://china-sourcing-agents.com/cities/dongguan-sourcing-agent/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
-- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
+- [sourcing](https://china-sourcing-agents.com/services/sourcing/)
+- [Yuyao injection molding supplier](https://china-sourcing-agents.com/cities/yuyao-sourcing-agent/)
+- [private-label](https://china-sourcing-agents.com/services/private-label/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/oem-vs-odm-electronics-china/)
 

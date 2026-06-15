@@ -27,14 +27,15 @@ Suifenhe is China's eastern gateway to the Russian Far East — a border city in
 - Who Uses Suifenhe for Sourcing?
 - Suifenhe Free Trade Zone
 - Practical Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
 - [sourcing services](https://china-sourcing-agents.com/services/sourcing/)
-- [agricultural drone sprayers](https://china-sourcing-agents.com/products/agricultural-drone-sprayer/)
-- [compact tractors](https://china-sourcing-agents.com/products/compact-tractor-oem/)
-- [mini combine harvesters](https://china-sourcing-agents.com/products/mini-combine-harvester/)
+- [agricultural drone sprayers](https://china-sourcing-agents.com/products/agricultural-machinery/agricultural-drone-sprayer/)
+- [compact tractors](https://china-sourcing-agents.com/products/agricultural-machinery/compact-tractor-oem/)
+- [mini combine harvesters](https://china-sourcing-agents.com/products/agricultural-machinery/mini-combine-harvester/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/suifenhe-sourcing-agent/)
 

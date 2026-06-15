@@ -37,7 +37,7 @@ The primary value of an industrial IoT edge gateway is translating legacy serial
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
+- [RS485-to-Ethernet converter](https://china-sourcing-agents.com/products/industrial-iot/rs485-ethernet-converter/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [industrial IoT sourcing guide](https://china-sourcing-agents.com/guides/industrial-iot-hardware-sourcing/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/industrial-iot-gateway/)
 

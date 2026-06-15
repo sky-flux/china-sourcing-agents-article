@@ -25,6 +25,7 @@ Tier 1 Chinese mini-split OEM factories — such as Gree, Midea, Haier, Aux, and
 - Compressor Selection and SEER2 Compliance for the US HVAC Market
 - R32 Refrigerant Handling and Market Availability
 - ETL vs UL Certification and North American Market Entry
+- Sourcing notes from the floor
 
 ---
 
@@ -32,7 +33,7 @@ Tier 1 Chinese mini-split OEM factories — such as Gree, Midea, Haier, Aux, and
 
 - [smart home](https://china-sourcing-agents.com/industries/smart-home/)
 - [Foshan–Guangzhou HVAC corridor](https://china-sourcing-agents.com/cities/foshan-sourcing-agent/)
+- [air conditioner control board](https://china-sourcing-agents.com/guides/air-conditioner-control-board-china/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
-- [factory audit process](https://china-sourcing-agents.com/services/factory-audit/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/mini-split-ac-inverter/)
 

@@ -37,7 +37,7 @@ Two Gulf-specific points decide field survival for wholesale security cameras:
 
 - [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
 - [NVR](https://china-sourcing-agents.com/products/security-systems/ptz-ip-camera-oem/)
-- [IP camera](https://china-sourcing-agents.com/products/security-systems/ip-camera/)
+- [IP camera](https://china-sourcing-agents.com/products/smart-home/ip-camera/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/outdoor-bullet-camera/)
 

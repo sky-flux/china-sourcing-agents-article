@@ -27,6 +27,7 @@ Dash cameras (or car DVRs / driving recorders) are essential video evidence devi
 - Typical Specs to Confirm for Dash Cams
 - Common Pitfall: Battery Swelling and Parking-Mode Battery Drain
 - Buyer Profile: Middle East Fleet Operator
+- Sourcing notes from the floor
 - Recommended Next Steps
 - Common OEM Dash Cam Failures and How to Prevent Them
 
@@ -37,6 +38,6 @@ Dash cameras (or car DVRs / driving recorders) are essential video evidence devi
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [Dongguan](https://china-sourcing-agents.com/cities/dongguan-sourcing-agent/)
 - [automotive electronics](https://china-sourcing-agents.com/industries/automotive-electronics/)
-- [electronics quality control guide](https://china-sourcing-agents.com/guides/electronics-quality-control-china/)
+- [4G GPS vehicle tracker](https://china-sourcing-agents.com/products/automotive/gps-4g-vehicle-tracker/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/dash-cam/)
 

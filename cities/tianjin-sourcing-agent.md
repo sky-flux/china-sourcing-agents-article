@@ -29,14 +29,15 @@ Tianjin is one of China's most strategically positioned manufacturing and export
 - E-Commerce and Industrial Robot Clusters
 - Tianjin vs. Beijing for Electronics Sourcing
 - Practical Notes
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
-- [folding bicycles](https://china-sourcing-agents.com/products/folding-bicycle/)
-- [electric bicycle](https://china-sourcing-agents.com/products/electric-bicycle/)
-- [electric motorcycles](https://china-sourcing-agents.com/products/electric-motorcycle-oem/)
-- [petrol motorcycles](https://china-sourcing-agents.com/products/petrol-motorcycle-oem/)
+- [folding bicycles](https://china-sourcing-agents.com/products/bicycles-ebikes/folding-bicycle/)
+- [electric bicycle](https://china-sourcing-agents.com/products/bicycles-ebikes/electric-bicycle/)
+- [electric motorcycles](https://china-sourcing-agents.com/products/motorcycles/electric-motorcycle-oem/)
+- [petrol motorcycles](https://china-sourcing-agents.com/products/motorcycles/petrol-motorcycle-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/tianjin-sourcing-agent/)
 

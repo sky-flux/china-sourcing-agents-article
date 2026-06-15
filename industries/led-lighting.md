@@ -38,6 +38,6 @@ Commercial fixtures sold in North America almost always need DLC listing for reb
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [China electronics market websites](https://china-sourcing-agents.com/guides/china-electronics-market-websites/)
 - [top Chinese electronics manufacturers](https://china-sourcing-agents.com/guides/top-chinese-electronics-manufacturers/)
-- [LED grow lights](https://china-sourcing-agents.com/products/agricultural-machinery/led-grow-light/)
+- [LED strip lights](https://china-sourcing-agents.com/products/lighting/led-strip-light/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/industries/led-lighting/)
 

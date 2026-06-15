@@ -12,7 +12,7 @@ Source premium OEM electric bicycles from top China manufacturers. Compliant wit
 
 ---
 
-An OEM electric bicycle is a pedal-assisted bicycle built to a buyer’s frame, motor, and battery specification, then assembled and branded at a China factory. It combines a mechanical bicycle platform with a battery-motor drive system, so sourcing it successfully means controlling both frame quality and electrical safety. Most buyers order 50–200 units for a first run, with 45–70 day lead times depending on battery cell availability and custom paint or decal work. Voltage class, motor wattage, and speed limit must match the target market from the start — retrofitting compliance after tooling is expensive.
+An OEM electric bicycle is a pedal-assisted bicycle built to a buyer’s frame, motor, and battery specification, then assembled and branded at a China factory. It combines a mechanical bicycle platform — often the same alloy frames used for a folding bicycle — with a battery-motor drive system, so sourcing it successfully means controlling both frame quality and electrical safety. Most buyers order 50–200 units for a first run, with 45–70 day lead times depending on battery cell availability and custom paint or decal work. Voltage class, motor wattage, and speed limit must match the target market from the start — retrofitting compliance after tooling is expensive.
 
 Before placing a purchase order, lock the spec sheet in writing. Confirm motor rated power (250W for EU EPAC, 500W for US Class 2), motor type (rear hub or mid-drive such as Bafang M200/M400), battery voltage and capacity (36V 10.4Ah or 48V 13Ah), cell brand (Samsung or LG), controller current limit, display type, charger safety approvals, frame alloy (6061-T6 aluminum), brake type (hydraulic disc), and wheel size. Also confirm that the supplier’s EN 15194, CE, UN 38.3, and RoHS documentation covers the exact SKU you will import, not just a generic platform.
 
@@ -33,9 +33,9 @@ The most expensive failure in custom e-bike sourcing is an undocumented battery 
 
 ## Further reading
 
+- [folding bicycle](https://china-sourcing-agents.com/products/bicycles-ebikes/folding-bicycle/)
 - [vehicle-grade electronics compliance](https://china-sourcing-agents.com/industries/automotive-electronics/)
 - [Tianjin](https://china-sourcing-agents.com/cities/tianjin-sourcing-agent/)
 - [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
-- [inspection](https://china-sourcing-agents.com/services/inspection/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/electric-bicycle/)
 

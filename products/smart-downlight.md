@@ -37,7 +37,7 @@ A smart downlight combines an LED engine, a constant-current driver, and a wirel
 
 - [SASO 2902:2023](https://china-sourcing-agents.com/wiki/saso-2902-lighting-efficiency/)
 - [Tuya platform reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
+- [smart ceiling light](https://china-sourcing-agents.com/products/lighting/smart-ceiling-light/)
 - [Zhongshan](https://china-sourcing-agents.com/cities/zhongshan-sourcing-agent/)
-- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/smart-downlight/)
 

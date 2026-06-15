@@ -16,7 +16,7 @@ Smart home devices are connected household products — smart bulbs, plugs, door
 
 The category covers a wide range of hardware, but not all of it is equally straightforward to source. Specific products we've worked with:
 
-For the underlying wireless modules used in many of these products — Zigbee SoCs, BLE 5.x modules, LoRa sensor nodes — see our IoT modules sourcing page, which covers module certification, long-term supply commitments, and counterfeit chip detection in more depth.
+For the underlying wireless modules used in many of these products — Zigbee SoCs, BLE 5.x modules, LoRa sensor nodes — see our IoT modules sourcing page, which covers module certification, long-term supply commitments, and counterfeit chip detection in more depth. For a gateway-grade example with industrial certification requirements, see our industrial IoT gateway project.
 
 ---
 

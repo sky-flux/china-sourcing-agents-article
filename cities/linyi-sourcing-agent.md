@@ -26,14 +26,15 @@ Accessing Linyi’s massive commodity markets requires local expertise. A procur
 - What Linyi Is Built For: Key Procurement Categories
 - Linyi vs. Yiwu: Value vs. Variety in Wholesale Sourcing
 - Practical Notes for Supply Chain Management
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
 - [sourcing services](https://china-sourcing-agents.com/services/sourcing/)
+- [On-site factory audits](https://china-sourcing-agents.com/services/factory-audit/)
+- [Pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
-- [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [laminate flooring](https://china-sourcing-agents.com/products/laminate-flooring-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/linyi-sourcing-agent/)
 

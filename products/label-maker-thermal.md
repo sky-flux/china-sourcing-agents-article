@@ -36,7 +36,7 @@ EPL (Eltron Programming Language) is another legacy Zebra standard that is still
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
 - [logistics](https://china-sourcing-agents.com/services/logistics/)
-- [thermal printing device](https://china-sourcing-agents.com/products/thermal-pos-printer/)
+- [thermal printing device](https://china-sourcing-agents.com/products/electronics/thermal-pos-printer/)
 - [Chinese factories](https://china-sourcing-agents.com/guides/how-to-verify-chinese-supplier/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/label-maker-thermal/)
 

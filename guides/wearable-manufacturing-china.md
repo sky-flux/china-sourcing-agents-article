@@ -12,11 +12,11 @@ How to manufacture wearables in China — factory selection, FPC sourcing, batte
 
 ---
 
+import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
+
 Wearables are harder to manufacture than generic consumer electronics. Not marginally harder — structurally harder, because three problems compound on each other: FPC complexity drives yield loss, multi-jurisdiction certification adds 3–5 months to your timeline, and battery transport rules create logistics constraints that most first-time buyers don't discover until they're ready to ship.
 
 This guide covers all three, plus design-for-assembly considerations that separate a 0.4% defect rate from a 6% one. If you're considering sourcing wearables from China, read this before you contact a single factory.
-
-If Europe is a target market, also review IFA Berlin before the trip — it shows which wearable categories EU retailers are prioritizing for the next season.
 
 ---
 
@@ -32,9 +32,9 @@ If Europe is a target market, also review IFA Berlin before the trip — it show
 
 ## Further reading
 
+- [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [sourcing wearables from China](https://china-sourcing-agents.com/industries/wearables/)
+- [IFA Berlin](https://china-sourcing-agents.com/guides/ifa-berlin/)
 - [fitness band OEM production](https://china-sourcing-agents.com/products/wearables/fitness-band-oem/)
-- [TWS earphones](https://china-sourcing-agents.com/products/wearables/tws-earphones-oem/)
-- [wireless charger pads](https://china-sourcing-agents.com/products/electronics/wireless-charger-pad/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/wearable-manufacturing-china/)
 

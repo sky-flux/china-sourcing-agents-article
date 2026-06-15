@@ -28,6 +28,7 @@ The drive system is the most significant performance and cost variable when sour
 - CNC Spindle: Water Cooling vs. Air Cooling
 - Factory Acceptance Test (FAT) Requirements for Wholesale CNC Machines
 - Typical Buyer Profile and Sourcing Region
+- Sourcing notes from the floor
 - Action Recommendation
 
 ---
@@ -35,8 +36,8 @@ The drive system is the most significant performance and cost variable when sour
 ## Further reading
 
 - [sourcing](https://china-sourcing-agents.com/services/sourcing/)
+- [NEMA 23 stepper motors](https://china-sourcing-agents.com/products/machinery-equipment/nema-stepper-motor/)
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [industrial IoT page](https://china-sourcing-agents.com/industries/industrial-iot/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/cnc-router-machine/)
 

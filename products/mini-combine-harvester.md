@@ -12,7 +12,7 @@ Wholesale mini combine harvesters direct from China factories. 60–120HP diesel
 
 ---
 
-When sourcing wholesale agricultural machinery, the threshing system determines crop compatibility, grain loss rate, and maintenance complexity. Chinese OEM mini combine harvester manufacturers have largely standardized on axial-flow for the 60–120HP segment, but tangential drum designs remain in production for specific crop conditions like wheat and rice.
+When sourcing wholesale agricultural machinery — whether a harvester or a companion rotary tiller and cultivator for the same fields — the threshing system determines crop compatibility, grain loss rate, and maintenance complexity. Chinese OEM mini combine harvester manufacturers have largely standardized on axial-flow for the 60–120HP segment, but tangential drum designs remain in production for specific crop conditions like wheat and rice.
 
 **Axial-flow single-drum.** The crop is fed longitudinally through a single helical rotor that simultaneously threshes and separates. The rotor diameter is typically 500–600mm; length 1,200–1,800mm. Advantages: compact packaging (shorter machine body vs tangential), lower grain damage rate on fragile crops like soybean and sunflower, better performance in wet straw conditions. Grain loss rate at rated capacity: ≤1.5% on dry wheat, ≤2% on wet paddy rice per ISO 8210 protocols. The axial design is the basis for AGCO Gleaner and Case IH Axial-Flow architecture — Chinese factories have produced functional copies of this geometry for 15+ years.
 
@@ -31,9 +31,9 @@ When sourcing wholesale agricultural machinery, the threshing system determines 
 
 ## Further reading
 
+- [rotary tiller and cultivator](https://china-sourcing-agents.com/products/agricultural-machinery/rotary-tiller-cultivator/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [pre-shipment inspection](https://china-sourcing-agents.com/services/inspection/)
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/mini-combine-harvester/)
 

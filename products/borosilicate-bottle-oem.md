@@ -35,8 +35,8 @@ Factories sometimes substitute soda-lime glass with a similar visual appearance 
 ## Further reading
 
 - [private label service](https://china-sourcing-agents.com/services/private-label/)
+- [material test certificate (MTC)](https://china-sourcing-agents.com/guides/how-to-verify-chinese-supplier/)
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [inspection service](https://china-sourcing-agents.com/services/inspection/)
-- [Guangzhou](https://china-sourcing-agents.com/cities/guangzhou-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/borosilicate-bottle-oem/)
 

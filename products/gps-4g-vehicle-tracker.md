@@ -25,6 +25,7 @@ Cellular category determines data throughput, module cost, power draw, and which
 - LTE Category Selection for Vehicle Trackers: Cat-1 vs Cat-4 vs Cat-M1 vs NB-IoT
 - GNSS Accuracy in GPS Trackers: Chipset Quality, Urban Canyons, and Dead Reckoning
 - OBD-II vs. Hardwired Installation: Power Architecture and CAN Bus Data for Fleet Telematics
+- Sourcing notes from the floor
 - Firmware Customization and Fleet Management Platform Integration
 
 ---

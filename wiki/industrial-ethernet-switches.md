@@ -29,14 +29,15 @@ Beyond environmental hardening, industrial switches add network features relevan
 - Sourcing from China: What to Look For
 - Common Issues
 - Certifications Required
+- How this shows up in our work
 
 ---
 
 ## Further reading
 
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [industrial gateways](https://china-sourcing-agents.com/products/industrial-iot-gateway/)
-- [managed PoE switches](https://china-sourcing-agents.com/products/managed-poe-switch/)
-- [factory audit](https://china-sourcing-agents.com/services/factory-audit/)
+- [industrial gateways](https://china-sourcing-agents.com/products/industrial-iot/industrial-iot-gateway/)
+- [managed PoE switches](https://china-sourcing-agents.com/products/electronics/managed-poe-switch/)
+- [DIN-rail power supply](https://china-sourcing-agents.com/products/industrial-iot/din-rail-power-supply/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/wiki/industrial-ethernet-switches/)
 

@@ -32,7 +32,7 @@ The British Hypertension Society (BHS) protocol uses a similar paired measuremen
 
 - [sourcing service](https://china-sourcing-agents.com/services/sourcing/)
 - [factory audit service](https://china-sourcing-agents.com/services/factory-audit/)
-- [wearables industry page](https://china-sourcing-agents.com/industries/wearables/)
-- [factory audit checklist](https://china-sourcing-agents.com/guides/factory-audit-checklist/)
+- [EU MDR](https://china-sourcing-agents.com/wiki/ce-marking/)
+- [fingertip pulse oximeter OEM](https://china-sourcing-agents.com/products/medical-devices/pulse-oximeter-oem/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/blood-pressure-monitor-oem/)
 

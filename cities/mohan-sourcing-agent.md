@@ -27,14 +27,15 @@ The China-Laos Railway (中老铁路) runs 1,035 kilometers from Kunming south t
 - Logistics Routing and Distribution from Mohan
 - Mohan-Boten Border Economic Cooperation Zone
 - Practical Logistics & Procurement Tips
+- What we watch when sourcing here
 
 ---
 
 ## Further reading
 
+- [freight forwarding coordination](https://china-sourcing-agents.com/services/logistics/)
 - [consumer electronics](https://china-sourcing-agents.com/industries/consumer-electronics/)
 - [industrial IoT](https://china-sourcing-agents.com/industries/industrial-iot/)
-- [electric bicycles](https://china-sourcing-agents.com/products/electric-bicycle/)
-- [electric scooters](https://china-sourcing-agents.com/products/electric-scooter/)
+- [electric bicycles](https://china-sourcing-agents.com/products/bicycles-ebikes/electric-bicycle/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/cities/mohan-sourcing-agent/)
 

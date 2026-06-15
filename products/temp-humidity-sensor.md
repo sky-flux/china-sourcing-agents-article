@@ -16,7 +16,7 @@ A temperature and humidity sensor reports room climate and triggers HVAC or dehu
 
 The sensing element determines accuracy, drift, and repeatability:
 
-An LCD or e-ink readout adds standalone value; e-ink holds the reading without battery drain. Battery life depends on Zigbee poll interval — ask for a measured average-current test. Zigbee 3.0 binds to a local hub; Tuya Wi-Fi uses the Tuya app with Arabic support (Tuya reference).
+An LCD or e-ink readout adds standalone value; e-ink holds the reading without battery drain. Battery life depends on Zigbee poll interval — ask for a measured average-current test. Zigbee 3.0 binds to a local hub; Tuya Wi-Fi uses the Tuya app with Arabic support (Tuya reference). Most integrators pair this sensor with a smart thermostat so threshold-triggered alerts can drive HVAC scenes automatically.
 
 ---
 
@@ -29,6 +29,7 @@ An LCD or e-ink readout adds standalone value; e-ink holds the reading without b
 - Buyer profile: KSA HVAC integrator
 - Recommended next steps
 - Supply-chain and inspection notes
+- Sourcing notes from the floor
 
 ---
 
@@ -36,7 +37,7 @@ An LCD or e-ink readout adds standalone value; e-ink holds the reading without b
 
 - [CST](https://china-sourcing-agents.com/guides/saso-saber-certification-china-electronics/)
 - [Tuya reference](https://china-sourcing-agents.com/wiki/tuya-smart-platform/)
+- [smart thermostat](https://china-sourcing-agents.com/products/smart-home/smart-thermostat/)
 - [Shenzhen electronics hub](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
-- [sourcing smart home devices for Saudi Arabia](https://china-sourcing-agents.com/guides/sourcing-smart-home-devices-saudi-arabia/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/products/temp-humidity-sensor/)
 

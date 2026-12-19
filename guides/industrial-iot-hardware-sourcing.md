@@ -14,7 +14,7 @@ How to source IIoT hardware from China — industrial gateways, DIN rail devices
 
 import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
 
-Written by Martin Wang, founder and sourcing engineer at Sky Flux.
+Written by Dylan Huang, Lead Sourcing Engineer at Sky Flux.
 
 Industrial IoT hardware sourcing is materially different from sourcing consumer electronics. The compliance bar is higher, the product lifecycle is measured in decades rather than months, and a field failure doesn't mean a customer returns a gadget — it means a factory line goes down or a substation loses monitoring. This guide covers the four areas where industrial buyers consistently run into trouble: compliance verification, temperature-range validation, protocol documentation, and long-term supply security.
 

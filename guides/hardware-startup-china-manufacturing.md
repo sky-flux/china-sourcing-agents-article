@@ -14,7 +14,7 @@ What happens after crowdfunding succeeds — a sourcing agent's breakdown of eve
 
 import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
 
-Written by Martin Wang, founder and sourcing engineer at Sky Flux.
+Written by Dylan Huang, Lead Sourcing Engineer at Sky Flux.
 
 Most hardware crowdfunding campaigns don't fail at the fundraising stage. They fail in the four to eight months that follow — specifically in the transition from "working prototype" to "factory-ready design." A sourcing agent with an engineering background changes this equation because they catch design-for-manufacture (DFM) issues before tooling is cut, before the money is committed.
 

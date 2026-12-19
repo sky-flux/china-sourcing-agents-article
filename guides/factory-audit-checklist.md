@@ -14,7 +14,7 @@ Factory audit checklist for electronics buyers sourcing from China in 2026. 47 o
 
 import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
 
-Written by Martin Wang, founder and sourcing engineer at Sky Flux.
+Written by Dylan Huang, Lead Sourcing Engineer at Sky Flux.
 
 Factory audits intimidate most buyers because they don't know what to look for. This checklist covers 47 specific things to verify — with explanations of why each matters. If you're earlier in the process, start with our complete sourcing guide before diving into audit specifics. If you need to verify a supplier's legitimacy before scheduling a visit — checking their business registration, cross-referencing certifications, and running online lookups — see how to verify a Chinese supplier first.
 

@@ -16,7 +16,7 @@ import WhatsAppCTA from '@/components/WhatsAppCTA.astro';
 
 Importing electronics from China to Australia in 2026 means getting three layers right before goods leave the factory: ChAFTA tariff treatment and 10% GST, RCM/EESS electrical and EMC compliance, and Australian Border Force (ABF) customs clearance. Miss any one and you face port delays, unexpected duty bills, or product recalls. Get them right and the route from Shenzhen or Dongguan to Sydney, Melbourne, or Brisbane is one of the shorter and more predictable China–ocean lanes.
 
-I'm Martin Wang, founder and sourcing engineer. My team sources and ships electronics to Australia across consumer, IoT, and industrial categories. This guide is what we actually do on the ground — with the numbers, documents, and common mistakes we see when buyers import electronics from China to Australia.
+I'm Dylan Huang, Lead Sourcing Engineer at China Sourcing Agents. My team sources and ships electronics to Australia across consumer, IoT, and industrial categories. This guide is what we actually do on the ground — with the numbers, documents, and common mistakes we see when buyers import electronics from China to Australia.
 
 ---
 

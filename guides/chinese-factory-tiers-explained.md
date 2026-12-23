@@ -29,7 +29,7 @@ These are the operations built specifically to serve international buyers. Obser
 - Common mistakes in tier selection
 - How factory tier should affect your sourcing strategy
 - Factory tier scorecard
-- Tier progression and supplier lifecycle
+- 2026–2027 Field Verification: SAMR Checks & All-Category Audits
 
 ---
 

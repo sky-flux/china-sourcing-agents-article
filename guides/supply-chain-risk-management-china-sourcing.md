@@ -29,7 +29,7 @@ Most consumer electronics and IoT sourcing disasters are not surprises. They are
 - Scenario 5: Unauthorized component substitution
 - Scenario 6: Logistics and port disruption
 - Scenario 7: Currency and foreign-exchange exposure
-- Turning this into a plan: the one-page risk register
+- 2026–2027 Risk Additions: Tariff Origin Audits, EU CBAM & CNY 2027
 
 ---
 

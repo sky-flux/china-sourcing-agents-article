@@ -1,10 +1,10 @@
 ---
-title: "10 LiFePO4 Battery Manufacturers in China (2026)"
+title: "10 LiFePO4 Battery Manufacturers in China (2026–2027)"
 description: "Compare 10 LiFePO4 battery manufacturers in China. Cell giants vs pack assemblers, certifications, MOQ hints, and the B-grade cell risk to avoid."
 canonical_url: "https://china-sourcing-agents.com/guides/lifepo4-battery-manufacturers-china/"
 ---
 
-# 10 LiFePO4 Battery Manufacturers in China (2026)
+# 10 LiFePO4 Battery Manufacturers in China (2026–2027)
 
 > **Read the full guide**: [https://china-sourcing-agents.com/guides/lifepo4-battery-manufacturers-china/](https://china-sourcing-agents.com/guides/lifepo4-battery-manufacturers-china/)
 
@@ -27,6 +27,7 @@ The cell-making tier is concentrated in Fujian (CATL in Ningde), Guangdong (BYD 
 - The top 10 manufacturers
 - How to verify any supplier on this list
 - Frequently asked questions
+- 2026–2027 Regional Audit & Dangerous-Goods Port Update
 - Final word
 
 ---
@@ -34,8 +35,8 @@ The cell-making tier is concentrated in Fujian (CATL in Ningde), Guangdong (BYD 
 ## Further reading
 
 - [power electronics sourcing](https://china-sourcing-agents.com/industries/power-electronics/)
-- [battery cell manufacturers](https://china-sourcing-agents.com/products/power-electronics/18650-21700-battery-cell/)
 - [Ningde](https://china-sourcing-agents.com/cities/ningde-sourcing-agent/)
 - [UL 1973](https://china-sourcing-agents.com/wiki/ul-certification/)
+- [Shenzhen](https://china-sourcing-agents.com/cities/shenzhen-sourcing-agent/)
 - [Full guide on China Sourcing Agent](https://china-sourcing-agents.com/guides/lifepo4-battery-manufacturers-china/)
 

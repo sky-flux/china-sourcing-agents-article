@@ -1,6 +1,6 @@
 ---
 title: "Hong Kong Trading Company vs China Sourcing Agents Compared"
-description: "Hong Kong trading company vs China Sourcing Agents: a markup-adding middleman vs transparent direct-factory electronics sourcing with engineering audits."
+description: "Hong Kong trading company vs China Sourcing Agents: opaque middleman markups vs transparent 5–8% direct-factory sourcing, on-site audits & AQL 2.5 QC."
 canonical_url: "https://china-sourcing-agents.com/alternatives/china-sourcing-agent-vs-hk-trader/"
 ---
 
@@ -8,7 +8,7 @@ canonical_url: "https://china-sourcing-agents.com/alternatives/china-sourcing-ag
 
 > **Read the full guide**: [https://china-sourcing-agents.com/alternatives/china-sourcing-agent-vs-hk-trader/](https://china-sourcing-agents.com/alternatives/china-sourcing-agent-vs-hk-trader/)
 
-Hong Kong trading company vs China Sourcing Agents: a markup-adding middleman vs transparent direct-factory electronics sourcing with engineering audits.
+Hong Kong trading company vs China Sourcing Agents: opaque middleman markups vs transparent 5–8% direct-factory sourcing, on-site audits & AQL 2.5 QC.
 
 ---
 

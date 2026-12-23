@@ -1,14 +1,14 @@
 ---
-title: "Shanghai Sourcing Agent — Trade, R&D & Manufacturing Hub"
-description: "Engineer-led sourcing in Shanghai. Automotive supply chain, personal care R&D, medical device manufacturing, and Yangshan Deep Water Port logistics."
+title: "Shanghai Sourcing Agent — Medical, Auto & Yangshan FCL"
+description: "Direct China sourcing agent in Shanghai: medical devices, automotive parts, precision machinery, accredited testing labs, and Yangshan Port FCL export."
 canonical_url: "https://china-sourcing-agents.com/cities/shanghai-sourcing-agent/"
 ---
 
-# Shanghai Sourcing Agent — Trade, R&D & Manufacturing Hub
+# Shanghai Sourcing Agent — Medical, Auto & Yangshan FCL
 
 > **Read the full guide**: [https://china-sourcing-agents.com/cities/shanghai-sourcing-agent/](https://china-sourcing-agents.com/cities/shanghai-sourcing-agent/)
 
-Engineer-led sourcing in Shanghai. Automotive supply chain, personal care R&D, medical device manufacturing, and Yangshan Deep Water Port logistics.
+Direct China sourcing agent in Shanghai: medical devices, automotive parts, precision machinery, accredited testing labs, and Yangshan Port FCL export.
 
 ---
 

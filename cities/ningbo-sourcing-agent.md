@@ -1,14 +1,14 @@
 ---
-title: "Ningbo Sourcing Agent: Stationery, Tools, Electronics & QC"
-description: "Your expert Ningbo sourcing agent. Manage procurement for stationery (Deli/Beifa), precision tools, injection molds, PCB assembly, and port logistics."
+title: "Ningbo Sourcing Agent — Appliances, Molds & Port FCL"
+description: "Direct Ningbo sourcing agent covering Cixi home appliances, molds, hardware, and Ningbo-Zhoushan Port multi-factory FCL consolidation with AQL 2.5 QC."
 canonical_url: "https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/"
 ---
 
-# Ningbo Sourcing Agent: Stationery, Tools, Electronics & QC
+# Ningbo Sourcing Agent — Appliances, Molds & Port FCL
 
 > **Read the full guide**: [https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/](https://china-sourcing-agents.com/cities/ningbo-sourcing-agent/)
 
-Your expert Ningbo sourcing agent. Manage procurement for stationery (Deli/Beifa), precision tools, injection molds, PCB assembly, and port logistics.
+Direct Ningbo sourcing agent covering Cixi home appliances, molds, hardware, and Ningbo-Zhoushan Port multi-factory FCL consolidation with AQL 2.5 QC.
 
 ---
 

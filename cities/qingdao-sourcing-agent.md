@@ -1,14 +1,14 @@
 ---
-title: "Qingdao Sourcing Agent — Home Appliances & Industrial Base"
-description: "Engineer-led sourcing in Qingdao. Haier & Hisense supply chain for appliances, smart-home electronics, and industrial mfg. Top-10 container port."
+title: "Qingdao Sourcing Agent — Appliances, Machinery & Port FCL"
+description: "Direct Qingdao sourcing agent covering home appliances, commercial refrigeration, industrial & agricultural machinery, steel hardware & Qingdao Port FCL."
 canonical_url: "https://china-sourcing-agents.com/cities/qingdao-sourcing-agent/"
 ---
 
-# Qingdao Sourcing Agent — Home Appliances & Industrial Base
+# Qingdao Sourcing Agent — Appliances, Machinery & Port FCL
 
 > **Read the full guide**: [https://china-sourcing-agents.com/cities/qingdao-sourcing-agent/](https://china-sourcing-agents.com/cities/qingdao-sourcing-agent/)
 
-Engineer-led sourcing in Qingdao. Haier & Hisense supply chain for appliances, smart-home electronics, and industrial mfg. Top-10 container port.
+Direct Qingdao sourcing agent covering home appliances, commercial refrigeration, industrial & agricultural machinery, steel hardware & Qingdao Port FCL.
 
 ---
 

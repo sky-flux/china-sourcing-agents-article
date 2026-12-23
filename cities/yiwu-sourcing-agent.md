@@ -1,14 +1,14 @@
 ---
-title: "Yiwu Sourcing Agent — World's Largest Commodities Market"
-description: "China sourcing agent in Yiwu. Electronics accessories, USB cables, private label OEM, cross-border e-commerce fulfillment. 75,000 wholesale stalls."
+title: "Yiwu Sourcing Agent — Wholesale Market & FCL Consolidation"
+description: "Direct Yiwu sourcing agent (2h HSR from our Nanjing desk). Source home goods, hardware, packaging & private-label SKUs with AQL 2.5 QC and Ningbo FCL."
 canonical_url: "https://china-sourcing-agents.com/cities/yiwu-sourcing-agent/"
 ---
 
-# Yiwu Sourcing Agent — World's Largest Commodities Market
+# Yiwu Sourcing Agent — Wholesale Market & FCL Consolidation
 
 > **Read the full guide**: [https://china-sourcing-agents.com/cities/yiwu-sourcing-agent/](https://china-sourcing-agents.com/cities/yiwu-sourcing-agent/)
 
-China sourcing agent in Yiwu. Electronics accessories, USB cables, private label OEM, cross-border e-commerce fulfillment. 75,000 wholesale stalls.
+Direct Yiwu sourcing agent (2h HSR from our Nanjing desk). Source home goods, hardware, packaging & private-label SKUs with AQL 2.5 QC and Ningbo FCL.
 
 ---
 

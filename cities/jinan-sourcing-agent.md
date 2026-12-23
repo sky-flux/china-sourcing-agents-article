@@ -1,14 +1,14 @@
 ---
-title: "Jinan Sourcing Agent | Heavy Machinery & IT"
-description: "Expert China sourcing agent in Jinan. Access Sinotruk and Inspur supply chains with B2B procurement, factory audits, and machinery QC."
+title: "Jinan Sourcing Agent — Agricultural & Industrial Machinery"
+description: "Direct Jinan sourcing agent for agricultural machinery, PTO implements, CNC equipment & heavy truck OEMs. On-site steel/weld QC and Qingdao FCL shipping."
 canonical_url: "https://china-sourcing-agents.com/cities/jinan-sourcing-agent/"
 ---
 
-# Jinan Sourcing Agent | Heavy Machinery & IT
+# Jinan Sourcing Agent — Agricultural & Industrial Machinery
 
 > **Read the full guide**: [https://china-sourcing-agents.com/cities/jinan-sourcing-agent/](https://china-sourcing-agents.com/cities/jinan-sourcing-agent/)
 
-Expert China sourcing agent in Jinan. Access Sinotruk and Inspur supply chains with B2B procurement, factory audits, and machinery QC.
+Direct Jinan sourcing agent for agricultural machinery, PTO implements, CNC equipment & heavy truck OEMs. On-site steel/weld QC and Qingdao FCL shipping.
 
 ---
 

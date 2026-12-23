@@ -1,14 +1,14 @@
 ---
-title: "Nanjing Sourcing Agent | Semiconductors & Auto"
-description: "Work with an expert Nanjing sourcing agent. Tap into semiconductors, automotive electronics, advanced PCB assembly, and Yangtze port logistics."
+title: "Nanjing Sourcing Agent — East China HQ & Factory Audits"
+description: "Our East China sourcing headquarters in Nanjing — 1–3.5h HSR to Zhejiang, Shanghai, Jiangsu & Shandong factories for direct audits, AQL QC & FCL export."
 canonical_url: "https://china-sourcing-agents.com/cities/nanjing-sourcing-agent/"
 ---
 
-# Nanjing Sourcing Agent | Semiconductors & Auto
+# Nanjing Sourcing Agent — East China HQ & Factory Audits
 
 > **Read the full guide**: [https://china-sourcing-agents.com/cities/nanjing-sourcing-agent/](https://china-sourcing-agents.com/cities/nanjing-sourcing-agent/)
 
-Work with an expert Nanjing sourcing agent. Tap into semiconductors, automotive electronics, advanced PCB assembly, and Yangtze port logistics.
+Our East China sourcing headquarters in Nanjing — 1–3.5h HSR to Zhejiang, Shanghai, Jiangsu & Shandong factories for direct audits, AQL QC & FCL export.
 
 ---
 
